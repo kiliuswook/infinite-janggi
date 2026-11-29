@@ -30383,10 +30383,10 @@ p=b.b
 s-=p
 return A.a([r,A.E(o,A.bQ(A.aI(A.bD(B.h,A.d9(a,B.n,B.H,s*0.7,s*0.1),B.Z,o),o,o),!0,o),s*0.84,o,q.a-200,o,p,400)],t.p)},
 fv(a,b,c,d,e,f){return A.bp(new A.bv(e,a,null,d,b/c,null),c,f)},
-a7f(a,b){var s=B.bR.h(0,a)
+a7f(a,b,c){var s=B.bR.h(0,a)
 s=s==null?null:s.h(0,"close")
 if(s==null)s=B.fb
-return A.aJ(new A.bv("btn_sub","\ub2eb\uae30",null,b,0.37777777777777777,null),s)},
+return A.aJ(new A.bv("btn_sub",c,null,b,0.37777777777777777,null),s)},
 lw(a,b,c,d){var s=null
 return A.E(s,new A.bv("btn_sub","\ub2eb\uae30",s,new A.aPY(a),0.3695652173913043,s),92,s,b,s,c,d)},
 aQ_(a){var s=null,r=a.ct(12)
@@ -96968,7 +96968,7 @@ g=A.a([],g)
 for(s=i.length,o=0;o<i.length;i.length===s||(0,A.y)(i),++o)g.push(new A.bw(B.td,n.abx(i[o]),l))
 f.push(A.aJ(A.hW(A.yh(g,l,new A.uu("ach_"+j,t.aM),B.az,l,l,B.aq),B.o),e))
 f.push(A.aJ(B.h6,n.gql().ct(20)))
-f.push(A.a7f("achieve",n.gacg()))
+f.push(A.a7f("achieve",n.gacg(),"\ub2eb\uae30"))
 g=n.gio().h(0,"claim_all")
 if(g==null)g=B.a8E
 e=h>0
@@ -100790,8 +100790,10 @@ b2=A.b9(50)
 b3=A.bk(B.rv,2)
 B.b.F(a,A.a([a1,A.ax(B.h,A.A(""+b6,b9,b9,b9,A.K(b9,b9,B.p,b9,b9,b9,b9,b9,b9,b9,b9,b7*0.8,b9,b9,b9,b9,1,!0,b9,b9,b9,b9,b9,b9,b9,b9),b9,b9,b9),B.i,b9,new A.aa(34,1/0,0,1/0),new A.a8(B.rb,b9,b3,b2,b9,b9,B.y),b9,34,b9,b9,new A.ap(5,0,5,0),b9,b9,b9)],d))}c.push(A.E(b9,A.cn(new A.iL(A.bt(b9,new A.dA("btn_corner",new A.bw(new A.ap(12,0,12,0),A.bD(B.h,A.aR(a,B.m,B.q,B.V),B.Z,b9),b9),b9,b9),B.F,!1,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b,b9,b9,b9),b9),s*e),50,b9,530,b9,175,165))}if(r&&!b8.a.e){if(b8.k3==="new"){s=B.nP.h(0,b8.k2)
 s="\uc0c8 \ub9d0("+(s==null?"":s)+")\uc744 \ube48\uc790\ub9ac\ub85c \ub04c\uc5b4 \ub193\uc73c\uc138\uc694\n\ub2e4\ub978 \ub9d0 \uc790\ub9ac\ub294 \ubc14\uafc0 \uc218 \uc5c6\uc5b4\uc694"}else s="\ub9d0\uc744 \ub04c\uc5b4 \uc790\ub9ac\ub97c \uc815\ud558\uc138\uc694\n\uc5ec\uae30\uc11c \uc815\ud55c \uc790\ub9ac\ub85c \ubaa8\ub4e0 \uc2f8\uc6c0\uc744 \uc2dc\uc791\ud574\uc694"
-c.push(A.E(b9,A.bQ(A.d9(s,B.n,B.rF,A.S("play._PlayState.build.2",30,!1),8),!0,b9),b9,b9,0,0,l.b+174*m,b9))}if(b8.a.e){s=b8.iE===1?c2:c3
-c.push(A.a7f(s,b8.gatN()))}if(r&&b8.a.e){s=b8.ael()
+c.push(A.E(b9,A.bQ(A.d9(s,B.n,B.rF,A.S("play._PlayState.build.2",30,!1),8),!0,b9),b9,b9,0,0,l.b+174*m,b9))}s=b8.a
+if(s.e){e=b8.iE===1?c2:c3
+s=s.f?"\uc774\uc804":"\ub2eb\uae30"
+c.push(A.a7f(e,b8.gatN(),s))}if(r&&b8.a.e){s=b8.ael()
 e=B.bR.h(0,b8.iE===1?c2:c3).h(0,"start")
 e.toString
 b=b8.a.f
@@ -103727,7 +103729,7 @@ o.push(A.aJ(A.aI(A.bD(B.h,A.d9("\ubaa8\ub4e0 \uc7a5\uc218\uc758 \ucd5c\uace0 \uc
 for(s=[-1,1],r=0;r<2;++r){q=s[r]<0?20:670
 o.push(new A.c3(q,216,p,p,30,120,new A.fE(!0,A.ch("assets/ui/kit/rank_tassel.webp",B.h,p,p,p,B.K,B.D,!1,p,p,p),p),p))}o.push(A.aJ(B.Tj,B.EQ))
 B.b.F(o,this.apC(a))
-o.push(A.a7f("ranking",new A.aHA(a)))
+o.push(A.a7f("ranking",new A.aHA(a),"\ub2eb\uae30"))
 o.push(A.aJ(new A.bv("btn_main","\ubb34\ud55c \ubaa8\ub4dc \ub3c4\uc804",p,new A.aHB(a),0.42,p),B.ed))
 return A.yP(!1,A.o8(p,p,A.an(B.t,o,B.o,B.z),p),new A.aHC(a),t.K)},
 apC(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f="wave",e=4285225536,d=$.fX
@@ -104340,7 +104342,7 @@ s.toString
 r=A.a([],t.s)
 for(q=A.aUj(),p=q.length,o=0;o<q.length;q.length===p||(0,A.y)(q),++o)r.push(q[o].b)
 k.push(A.aJ(A.SE(r,B.b.tJ(A.aUj(),new A.aL3(n)),new A.aL4(n),m,m,24),s))
-k.push(A.a7f(B.jp[B.f.R(n.gi8(),0,3)],new A.aL5(a)))
+k.push(A.a7f(B.jp[B.f.R(n.gi8(),0,3)],new A.aL5(a),"\ub2eb\uae30"))
 if(n.gi8()===0)B.b.F(k,n.acV())
 if(n.gi8()===1)B.b.F(k,n.Xh("board"))
 if(n.gi8()===2)B.b.F(k,n.Xh("pieces"))
@@ -105144,7 +105146,7 @@ o=d.x
 g=d.r
 r.push(A.b8(0,A.bQ(A.rC(new A.fF(d.ak2(g),new A.co(p+":"+o+":"+g,t.kK)),B.iZ,A.wv(),new A.aLp()),!0,c)))
 r.push(A.aJ(B.h6,A.b1i()))
-r.push(A.a7f("map",new A.aLq(a)))
+r.push(A.a7f("map",new A.aLq(a),"\ub2eb\uae30"))
 r.push(A.aJ(d.akU(),B.ed))
 if(d.cx>=0&&!d.ax)r.push(A.E(c,A.bQ(new A.dn(q,new A.aLr(d),c,c,t.j3),!0,c),c,c,0,0,1098,c))
 r.push(A.b8(0,A.bQ(A.a8h(B.Qh,B.cV,B.mq,d.ax?1:0),!0,c)))
