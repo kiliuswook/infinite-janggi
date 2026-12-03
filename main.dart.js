@@ -27928,8 +27928,8 @@ a1=e?1:0
 a2=j?3:1
 if(s.n(i,f))a3="done"
 else a3=e?b1:b2
-a4=j?0.42:0.785
-a5=j?0.36:0.26
+a4=j?0.42:0.72
+a5=j?0.36:0.3
 b3.push(new A.i_(r+f,d+" \uc81c"+k+"\uad00 "+c+"\ud3c9\uc815",a0,"assets/ui/ach/"+a+"_"+q+".webp",a1,1,a2,a3,k,a4,a5))}break
 case"spend":s=$.jB.h(0,"ads")
 a6=A.aU(s==null?0:s)
