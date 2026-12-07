@@ -101341,7 +101341,7 @@ m=i.b
 if(m.b===1&&m.a==="king"){m=i.a
 h=$.eS()
 g=$.eR()
-f.Gf(new A.dH(d,0,B.ab,B.aY,B.ab,A.a([new A.R(A.c6(A.cM(new A.f(h.a+(44+m.a*88)*g,h.b+(42+m.b*82.5)*g),62),new A.af(62,62)),B.fW)],n),e,"\uc800 !\uc655!\uc744 \uc7a1\uc73c\uc138\uc694",f.mv("say_mid",B.f9),"",!1))}}}},
+f.Gf(new A.dH(d,0,B.ab,B.aY,B.ab,A.a([new A.R(A.c6(A.cM(new A.f(h.a+(44+m.a*88)*g,h.b+(42+m.b*82.5)*g),62),new A.af(62,62)),B.fW)],n),e,"\uc0c1\ub300\uc758 !\uc655!\uc744 \uc7a1\uc73c\uc138\uc694",f.mv("say_mid",B.f9),"",!1))}}}},
 aFU(){return this.Pv(!1)},
 aFK(){var s,r,q,p,o,n,m,l,k=this,j=A.a([],t.T),i=k.z.h(0,k.cI)
 if((i==null?null:i.b)===1)j.push(k.cI)
@@ -101638,46 +101638,48 @@ if(q>=0)if(q<7){s=o.b
 s=s>=0&&s<9}}if(!s)break
 if(this.z.aa(o))n=o
 o=new A.F(o.a+r,o.b+p)}return n},
-asM(a,b){var s,r,q=this,p="#\ucd08\ub85d \uc810#\uc744 \ub204\ub974\uc138\uc694",o="*\uc0c1*\uc73c\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694",n="t_shield",m="say_item",l=q.cI,k=q.jA,j=q.fr.j(0,l),i=l.b,h=new A.aGH(q,k,j,l,b,Math.min(i,k.b)),g=new A.aGI(q,a,b),f=l.a,e=new A.f(f<=2?455:265,600),d=new A.F(f,i-2),c=q.d1
-if("move"===c)return h.$1(j?p:"*\ub9d0*\uc744 \ub204\ub974\uc138\uc694")
-if("take"===c)return h.$1("!\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694")
-if("horseMove"===c)return h.$1(j?p:"*\ub9c8*\ub97c \ub204\ub974\uc138\uc694")
-if("elephantMove"===c)return h.$1(j?p:"*\uc0c1*\uc744 \ub204\ub974\uc138\uc694")
-if("horseTake"===c)return h.$1("*\ub9c8*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694")
-if("elephant2"===c)return h.$1(j?o:"*\uc0c1*\uc73c\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694")
-if("elephantTake"===c)return h.$1(o)
-if("chariot"===c)return h.$3$at$lane("*\ucc28*\ub85c \uace7\uac8c \ub05d\uae4c\uc9c0 \uac00\uc138\uc694",e,q.Ge(l,k))
-if("chariot2"===c){i=j?"*\ucc28*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694":"*\ucc28*\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694"
-return h.$3$at$lane(i,e,q.Ge(l,k))}if("cannon"===c){s=q.a58(l,k)
-i=q.Ge(l,k)
-g=A.a([],t.g)
-if(s.a>=0){f=q.bb(s)
-g.push(new A.R(A.c6(A.cM($.eS().M(0,f.Y(0,$.eR())),54),new A.af(54,54)),B.D))}return h.$4$at$lane$more("*\ud3ec*\ub85c \ub9d0 \ud558\ub098\ub97c \ub118\uc73c\uc138\uc694",e,i,g)}if("cannon2"===c){s=q.a58(l,k)
-i=j?"*\ud3ec*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694":"*\ud3ec*\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694"
-g=q.Ge(l,k)
+asM(a,a0){var s,r,q,p=this,o="#\ucd08\ub85d \uc810#\uc744 \ub204\ub974\uc138\uc694",n="*\uc0c1*\uc73c\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694",m="t_shield",l="say_item",k=p.cI,j=p.jA,i=p.fr.j(0,k),h=k.b,g=new A.aGH(p,j,i,k,a0,Math.min(h,j.b)),f=new A.aGI(p,a,a0),e=k.a,d=new A.f(e<=2?455:265,600),c=new A.F(e,h-2),b=p.d1
+if("move"===b)return g.$1(i?o:"*\ub9d0*\uc744 \ub204\ub974\uc138\uc694")
+if("take"===b)return g.$1("!\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694")
+if("horseMove"===b)return g.$1(i?o:"*\ub9c8*\ub97c \ub204\ub974\uc138\uc694")
+if("elephantMove"===b)return g.$1(i?o:"*\uc0c1*\uc744 \ub204\ub974\uc138\uc694")
+if("horseTake"===b)return g.$1("*\ub9c8*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694")
+if("elephant2"===b)return g.$1(i?n:"*\uc0c1*\uc73c\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694")
+if("elephantTake"===b)return g.$1(n)
+if("chariot"===b)return g.$3$at$lane("*\ucc28*\ub85c \uace7\uac8c \ub05d\uae4c\uc9c0 \uac00\uc138\uc694",d,p.Ge(k,j))
+if("chariot2"===b){h=i?"*\ucc28*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694":"*\ucc28*\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694"
+f=i?null:d
+return g.$3$at$lane(h,f,p.Ge(k,j))}if("cannon"===b){s=p.a58(k,j)
+h=p.Ge(k,j)
 f=A.a([],t.g)
-if(s.a>=0){r=q.bb(s)
-f.push(new A.R(A.c6(A.cM($.eS().M(0,r.Y(0,$.eR())),54),new A.af(54,54)),B.D))}return h.$4$at$lane$more(i,e,g,f)}if("peek"===c){h=q.bb(l)
+if(s.a>=0){e=p.bb(s)
+f.push(new A.R(A.c6(A.cM($.eS().M(0,e.Y(0,$.eR())),54),new A.af(54,54)),B.D))}return g.$4$at$lane$more("*\ud3ec*\ub85c \ub9d0 \ud558\ub098\ub97c \ub118\uc73c\uc138\uc694",d,h,f)}if("cannon2"===b){s=p.a58(k,j)
+h=i?"*\ud3ec*\ub85c !\ube68\uac04 \uc6d0!\uc758 \ub9d0\uc744 \uc7a1\uc73c\uc138\uc694":"*\ud3ec*\ub85c !\ud55c \ubc88 \ub354! \uc7a1\uc73c\uc138\uc694"
+f=i?null:d
+e=p.Ge(k,j)
+r=A.a([],t.g)
+if(s.a>=0){q=p.bb(s)
+r.push(new A.R(A.c6(A.cM($.eS().M(0,q.Y(0,$.eR())),54),new A.af(54,54)),B.D))}return g.$4$at$lane$more(h,f,e,r)}if("peek"===b){g=p.bb(k)
+f=$.eS()
+e=$.eR()
+g=A.a([A.c6(A.cM(f.M(0,g.Y(0,e)),58),new A.af(58,58))],t.Q)
+r=A.a([new A.R(A.c6(A.cM(f.M(0,p.bb(k).Y(0,e)),56),new A.af(56,56)),B.fW)],t.g)
+e=f.M(0,p.bb(k).Y(0,e)).M(0,B.hC)
+return new A.dH("peek",0.62,g,a0,B.ab,r,e,"!\uc801 \ub9d0!\uc744 \ub20c\ub7ec \uac08 \uacf3\uc744 \ubcf4\uc138\uc694",h>=4?p.mv("say",B.hD):B.AZ,"",!0)}if("pass"===b){h=p.bb(k)
+g=$.eS()
+e=$.eR()
+return f.$4("pass","t_pass","\ud55c \uc218 \uc26c\uba70 *\uae30\ub2e4\ub9ac\uc138\uc694*",A.a([A.c6(A.cM(g.M(0,h.Y(0,e)),54),new A.af(54,54)),A.c6(A.cM(g.M(0,p.bb(c).Y(0,e)),54),new A.af(54,54))],t.Q))}if("passTake"===b||"shieldTake"===b)return g.$1("\uc774\uc81c !\uc7a1\uc73c\uc138\uc694!")
+if("shield"===b){if(p.dx==="shield"){h=p.bb(k)
 g=$.eS()
 f=$.eR()
-h=A.a([A.c6(A.cM(g.M(0,h.Y(0,f)),58),new A.af(58,58))],t.Q)
-r=A.a([new A.R(A.c6(A.cM(g.M(0,q.bb(l).Y(0,f)),56),new A.af(56,56)),B.fW)],t.g)
-f=g.M(0,q.bb(l).Y(0,f)).M(0,B.hC)
-return new A.dH("peek",0.62,h,b,B.ab,r,f,"!\uc801 \ub9d0!\uc744 \ub20c\ub7ec \uac08 \uacf3\uc744 \ubcf4\uc138\uc694",i>=4?q.mv("say",B.hD):B.AZ,"",!0)}if("pass"===c){i=q.bb(l)
-h=$.eS()
-f=$.eR()
-return g.$4("pass","t_pass","\ud55c \uc218 \uc26c\uba70 *\uae30\ub2e4\ub9ac\uc138\uc694*",A.a([A.c6(A.cM(h.M(0,i.Y(0,f)),54),new A.af(54,54)),A.c6(A.cM(h.M(0,q.bb(d).Y(0,f)),54),new A.af(54,54))],t.Q))}if("passTake"===c||"shieldTake"===c)return h.$1("\uc774\uc81c !\uc7a1\uc73c\uc138\uc694!")
-if("shield"===c){if(q.dx==="shield"){i=q.bb(l)
-h=$.eS()
-g=$.eR()
-i=A.c6(A.cM(h.M(0,i.Y(0,g)),58),new A.af(58,58))
-f=a.h(0,n)
-f.toString
-return new A.dH("shield2",0.62,A.a([i,A.c6(f,new A.af(12,12))],t.Q),b,B.ab,A.a([new A.R(A.c6(A.cM(h.M(0,q.bb(l).Y(0,g)),56),new A.af(56,56)),B.Nd)],t.g),h.M(0,q.bb(l).Y(0,g)).M(0,B.hC),"*\uc9c0\ud0ac \ub9d0*\uc744 \ub204\ub974\uc138\uc694",q.mv(m,B.os),"",!0)}i=q.bb(d)
-return g.$4("shield1",n,"\uc704\ud5d8\ud558\uba74 *\ubc29\ud328*\ub97c \uc4f0\uc138\uc694",A.a([A.c6(A.cM($.eS().M(0,i.Y(0,$.eR())),54),new A.af(54,54))],t.Q))}if("shieldMove"===c)return h.$2$at("\ud55c \ubc88\uc740 \ub9c9\uc73c\ub2c8 \ub098\uac00\uc138\uc694",q.mv(m,B.os))
-i=A.a([],t.Q)
-if(k.a>=0){h=q.bb(k)
-i.push(A.c6(A.cM($.eS().M(0,h.Y(0,$.eR())),54),new A.af(54,54)))}return g.$4("undo","t_undo","\ud55c \uc218 *\ub418\ub3cc\ub9ac\uc138\uc694*",i)},
+h=A.c6(A.cM(g.M(0,h.Y(0,f)),58),new A.af(58,58))
+e=a.h(0,m)
+e.toString
+return new A.dH("shield2",0.62,A.a([h,A.c6(e,new A.af(12,12))],t.Q),a0,B.ab,A.a([new A.R(A.c6(A.cM(g.M(0,p.bb(k).Y(0,f)),56),new A.af(56,56)),B.Nd)],t.g),g.M(0,p.bb(k).Y(0,f)).M(0,B.hC),"*\uc9c0\ud0ac \ub9d0*\uc744 \ub204\ub974\uc138\uc694",p.mv(l,B.os),"",!0)}h=p.bb(c)
+return f.$4("shield1",m,"\uc704\ud5d8\ud558\uba74 *\ubc29\ud328*\ub97c \uc4f0\uc138\uc694",A.a([A.c6(A.cM($.eS().M(0,h.Y(0,$.eR())),54),new A.af(54,54))],t.Q))}if("shieldMove"===b)return g.$2$at("\ud55c \ubc88\uc740 \ub9c9\uc73c\ub2c8 \ub098\uac00\uc138\uc694",p.mv(l,B.os))
+h=A.a([],t.Q)
+if(j.a>=0){g=p.bb(j)
+h.push(A.c6(A.cM($.eS().M(0,g.Y(0,$.eR())),54),new A.af(54,54)))}return f.$4("undo","t_undo","\ud55c \uc218 *\ub418\ub3cc\ub9ac\uc138\uc694*",h)},
 asR(){var s,r=null,q=new A.aGM(),p=new A.aGO().$4(438,"\ub808\ubca8 "+A.dU($.dr)+" \ub2ec\uc131",A.Y("play._PlayState._tutRewardPop.3",40,!0),B.D),o=t.p
 q=A.M(r,A.b5(A.a([q.$3(B.LI,2700,"\uc5fd\uc804"),q.$3(A.aE("assets/ui/pass_icon.png",B.f,r,B.z,72,72),1,"\ud55c \uc218 \uc27c"),q.$3(A.aE("assets/ui/undo_icon.png",B.f,r,B.z,72,72),1,"\ubb34\ub974\uae30"),q.$3(A.aE("assets/ui/shield_icon.png",B.f,r,B.z,72,72),1,"\ubc29\ud328")],o),B.n,B.jV,B.C),r,r,67,r,504,586)
 s=A.bz(14)
@@ -101747,7 +101749,7 @@ case 5:if(p.c==null||n!==p.S){s=1
 break}p.R3(!0)
 s=1
 break
-case 4:p.h3((m?!0:o.f>=o.e)?"\ubcf4\uc2a4 \uaca9\ud30c!":"\uc2b9\ub9ac!")
+case 4:if(m?!0:o.f>=o.e)p.h3("\ubcf4\uc2a4 \uaca9\ud30c!")
 p.go="clear"
 o=p.a.d
 m=p.y
