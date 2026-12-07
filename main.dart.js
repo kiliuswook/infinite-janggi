@@ -101997,16 +101997,18 @@ return A.m(q.eO(0.45),$async$rr)
 case 4:q.aD()
 return A.u(null,r)}})
 return A.v($async$rr,r)},
-R_(a){var s,r,q,p=this,o=new A.a4u(a)
-p.ae.push(o)
-s=new A.MY(a)
-p.aj.push(s)
-r=t.H
-q=t.y
-p.iv(0.1,new A.aIf(s)).b3(new A.aIg(p,s),r).b3(new A.aIh(p,s),q)
-p.zb(0.55,new A.aIi(o),0.07).b3(new A.aIj(p,o),q)
-p.n_(a,B.e2,22,280)
-p.zb(0.01,new A.aIk(),0.4).b3(new A.aIl(p,a),r)},
+R_(a){var s,r,q,p,o=this
+A.ag("shield_break",40,1)
+s=new A.a4u(a)
+o.ae.push(s)
+r=new A.MY(a)
+o.aj.push(r)
+q=t.H
+p=t.y
+o.iv(0.1,new A.aIf(r)).b3(new A.aIg(o,r),q).b3(new A.aIh(o,r),p)
+o.zb(0.55,new A.aIi(s),0.07).b3(new A.aIj(o,s),p)
+o.n_(a,B.e2,22,280)
+o.zb(0.01,new A.aIk(),0.4).b3(new A.aIl(o,a),q)},
 aFB(a){var s,r,q,p,o,n,m,l=this,k="\ud568\uc815\uc5d0 \uac78\ub838\ub2e4!"
 B.b.C(l.ad,a)
 s=l.z.h(0,a)
