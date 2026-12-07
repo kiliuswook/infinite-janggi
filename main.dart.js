@@ -28053,7 +28053,7 @@ o=B.a2f.h(0,r)
 q=p<10?B.uT[p]:""+q
 l=B.a2e.h(0,r)
 k=m>=n?b1:b2
-b3.push(new A.ia("kill:"+r,A.l(o)+" \ucc98\uce58 "+q,"\uc0c1\ub300 "+A.l(l)+" \uc7a1\uc544\uc694 \xb7 \ub204\uc801 "+m,"assets/ui/ach/kill_"+r+".webp",m,n,1,k,"",0.5,0.3))}break
+b3.push(new A.ia("kill:"+r,A.l(o)+" \ucc98\uce58 "+q,"\uc0c1\ub300 "+A.l(l)+" \uc7a1\uc2b5\ub2c8\ub2e4 \xb7 \ub204\uc801 "+m,"assets/ui/ach/kill_"+r+".webp",m,n,1,k,"",0.5,0.3))}break
 case"clear":case"flaw":j=b4==="flaw"
 i=A.Cf(j?"flawClaim":"clearClaim")
 for(s=J.aA(i),r=b4+":",h=0;h<3;++h)for(q=""+h,o=q+":",l=h===0,g=1;g<=10;++g){k=""+g
@@ -28066,7 +28066,7 @@ b=A.aVT(h)[B.h.R(g,1,10)-1].a
 a=$.bI
 if(a==null)a=$.aO==="han"?"han":"chu"
 if(a==="han"){a=A.fJ(b,"\ud55c\ub098\ub77c","\ucd08\ub098\ub77c")
-b=A.fJ(a,"\ud55c\uad70","\ucd08\uad70")}a0=j?b+" \xb7 \ub9d0\uc744 \ud558\ub098\ub3c4 \uc783\uc9c0 \uc54a\uace0 \uae68\uc694":b+" \xb7 \ucc98\uc74c \uae68\uc694"
+b=A.fJ(a,"\ud55c\uad70","\ucd08\uad70")}a0=j?b+" \xb7 \ub9d0\uc744 \ud558\ub098\ub3c4 \uc783\uc9c0 \uc54a\uace0 \ud3c9\uc815\ud569\ub2c8\ub2e4":b+" \xb7 \ucc98\uc74c \ud3c9\uc815\ud569\ub2c8\ub2e4"
 a=j?"flaw":"clear"
 a1=e?1:0
 a2=j?3:1
@@ -28090,7 +28090,7 @@ b0=s?B.uF[a9]:B.b.gaj(B.uF)+(a9-8+1)*500
 r=A.baa(a9)
 s=s?B.ZX[a9]:25
 q=a8>=b0?b1:b2
-b3.push(new A.ia("spend","\uae08\uc6d0\ubcf4 \uc0ac\uc6a9 "+r,"\uae08\uc6d0\ubcf4\ub97c \ubaa8\ub450 "+b0+"\uac1c \uc368\uc694 \xb7 \ub204\uc801 "+a8,"assets/ui/ingot.png",a8,b0,s,q,"",0.5,0.3))
+b3.push(new A.ia("spend","\uae08\uc6d0\ubcf4 \uc0ac\uc6a9 "+r,"\uae08\uc6d0\ubcf4\ub97c \ubaa8\ub450 "+b0+"\uac1c \uc501\ub2c8\ub2e4 \xb7 \ub204\uc801 "+a8,"assets/ui/ingot.png",a8,b0,s,q,"",0.5,0.3))
 break}s=A.y(t.N,t.S)
 for(r=A.jy(b3,0,t.Rv),q=J.aP(r.a),r=r.b,o=new A.ig(q,r);o.q();){l=o.c
 l=l>=0?new A.R(r+l,q.gI()):A.a2(A.cc())
@@ -29231,11 +29231,11 @@ B.b.cW(a,new A.an4())
 s=a.length
 if(s>100)B.b.FV(a,100,s)},
 bew(a){var s,r,q=B.e.nu(a),p=q.length
-if(p<2||p>8)return"\ub2c9\ub124\uc784\uc740 2~8 \uae00\uc790\ub85c \ud574 \uc8fc\uc138\uc694"
+if(p<2||p>8)return"\ub2c9\ub124\uc784\uc740 2~8 \uae00\uc790\ub85c \ud574 \uc8fc\uc2ed\uc2dc\uc624"
 p=A.d7("^[\uac00-\ud7a3a-zA-Z0-9]+$",!0,!1)
-if(!p.b.test(q))return"\ud55c\uae00\xb7\uc601\uc5b4\xb7\uc22b\uc790\ub9cc \uc4f8 \uc218 \uc788\uc5b4\uc694"
+if(!p.b.test(q))return"\ud55c\uae00\xb7\uc601\uc5b4\xb7\uc22b\uc790\ub9cc \uc4f8 \uc218 \uc788\uc2b5\ub2c8\ub2e4"
 s=q.toLowerCase()
-for(r=0;r<15;++r)if(B.e.n(s,B.Xn[r]))return"\uc4f8 \uc218 \uc5c6\ub294 \ub0b1\ub9d0\uc774 \ub4e4\uc5b4 \uc788\uc5b4\uc694"
+for(r=0;r<15;++r)if(B.e.n(s,B.Xn[r]))return"\uc4f8 \uc218 \uc5c6\ub294 \ub0b1\ub9d0\uc774 \ub4e4\uc5b4 \uc788\uc2b5\ub2c8\ub2e4"
 return null},
 ang(a0){var s=0,r=A.w(t.C),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b,a
 var $async$ang=A.r(function(a1,a2){if(a1===1){o.push(a2)
@@ -29243,7 +29243,7 @@ s=p}for(;;)switch(s){case 0:c=B.e.nu(a0)
 b=A.bew(c)
 if(b!=null){q=b
 s=1
-break}if(!$.uK||A.hc().length===0){q="\uc778\ud130\ub137\uc5d0 \uc5f0\uacb0\ub418\uba74 \uc815\ud560 \uc218 \uc788\uc5b4\uc694"
+break}if(!$.uK||A.hc().length===0){q="\uc778\ud130\ub137\uc5d0 \uc5f0\uacb0\ub418\uba74 \uc815\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4"
 s=1
 break}if(J.c(c,$.jG)){q=null
 s=1
@@ -29256,7 +29256,7 @@ A.c_(i,$.dB(),!0)
 s=7
 return A.m(A.ic(new A.cu(i)).z3(new A.ani(n,c,m),t.y),$async$ang)
 case 7:l=a2
-if(l){q="\uc774\ubbf8 \ub204\uac00 \uc4f0\uace0 \uc788\uc5b4\uc694"
+if(l){q="\uc774\ubbf8 \ub204\uac00 \uc4f0\uace0 \uc788\uc2b5\ub2c8\ub2e4"
 s=1
 break}$.jG=c
 for(j=$.mp,h=j.length,g=0;g<j.length;j.length===h||(0,A.x)(j),++g){k=j[g]
@@ -29278,7 +29278,7 @@ s=6
 break
 case 4:p=3
 a=o.pop()
-q="\uc7a0\uc2dc \ub4a4\uc5d0 \ub2e4\uc2dc \ud574 \uc8fc\uc138\uc694"
+q="\uc7a0\uc2dc \ub4a4\uc5d0 \ub2e4\uc2dc \ud574 \uc8fc\uc2ed\uc2dc\uc624"
 s=1
 break
 s=6
@@ -30061,7 +30061,7 @@ b1H(){var s=Date.now(),r=$.bY
 return s<r?B.c.fk((r-Date.now())/864e5):0},
 b1y(){var s,r=!B.b.dw(B.nI,new A.aqG())
 if(r)$.e8="default"
-if(!B.b.dw(B.hf,new A.aqH())){$.dF="default"
+if(!B.b.dw(B.hg,new A.aqH())){$.dF="default"
 r=!0}if(Date.now()<$.bY){if(A.aVz()?!0:r)A.bi()
 return}if($.zr){$.zr=!1
 r=!0}s=$.e8
@@ -30658,7 +30658,7 @@ break A}return s},
 bkh(a,b,c){var s,r,q=null
 if(a.a<=0&&a.b<=0)return B.aD
 if(a.z)return A.aS(A.bk(B.f,A.BS("VIP \ubcf4\uc0c1 2\ubc30 \uc801\uc6a9",28,B.D,q,1.15),B.T,q),q,q)
-if(a.y)return A.aS(A.bk(B.f,A.BS("\ubcf4\uc0c1\uc744 2\ubc30\ub85c \ubc1b\uc558\uc5b4\uc694",28,B.NR,q,1.15),B.T,q),q,q)
+if(a.y)return A.aS(A.bk(B.f,A.BS("\ubcf4\uc0c1\uc744 2\ubc30\ub85c \ubc1b\uc558\uc2b5\ub2c8\ub2e4",28,B.NR,q,1.15),B.T,q),q,q)
 s=A.aD("assets/ui/ad_icon.png",B.f,q,B.z,44,44)
 r=c?"\uad11\uace0 \ubcf4\uace0 2\ubc30":"\uad11\uace0 \ubcf4\uace0 \uacb0\uacfc \ubcf4\uc0c1 2\ubc30"
 return A.bp("btn_price",A.b4(A.a([s,B.dG,A.C(r,q,q,q,A.L(q,q,B.I,q,q,q,q,q,q,q,q,A.Y("clear_screen.ClearData.KitButton.1",30,!1),q,q,q,q,1.1,!0,q,q,q,q,q,q,q,q),q,q,q)],t.p),B.n,B.t,B.V),q,b,q,B.f,q,0.5)},
@@ -30736,7 +30736,7 @@ if(a1.y){j=8*B.cM[J.fd($.fu().a,0,2)]
 i=A.bz(8)
 h=A.bL(B.N7,1.5)
 k.push(new A.h4(B.cy,b,b,A.b1(b,A.BS("\xd72",20,B.q,b,1.1),B.k,b,b,new A.an(B.QG,b,h,i,b,b,B.E),b,b,b,new A.al(j,2,j,2),b,b,b),b))}l.push(q.$2("label",A.ah(B.p,k,B.m,B.u)))
-l.push(q.$2("cards",a.length===0?A.aS(A.BS("\uc774\ubc88\uc5d0\ub294 \ubc1b\uc740 \ubcf4\uc0c1\uc774 \uc5c6\uc5b4\uc694",28,B.Pk,b,1.15),b,b):new A.dO(new A.aQh(a,a1),b)))
+l.push(q.$2("cards",a.length===0?A.aS(A.BS("\uc774\ubc88\uc5d0\ub294 \ubc1b\uc740 \ubcf4\uc0c1\uc774 \uc5c6\uc2b5\ub2c8\ub2e4",28,B.Pk,b,1.15),b,b):new A.dO(new A.aQh(a,a1),b)))
 if(o)l.push(q.$2("levelup",A.ah(B.p,A.a([A.aD("assets/ui/kit/levelup_laurel.webp",B.f,b,B.z,b,b),A.aS(A.tR(B.f,A.bk(B.f,A.BS("\ub808\ubca8 "+A.dV($.ds)+" \ub2ec\uc131!",34,B.PM,b,1.15),B.z,b),0.62,0.62),b,b)],m),B.m,B.aY)))
 l.push(q.$2("level",A.aS(new A.L6(a0,b),b,b)))
 return A.K(b,A.ah(B.p,l,B.k,B.u),s.d-n,b,r,b,n,s.c-r)},
@@ -31101,7 +31101,7 @@ break A}s="assets/skins/pieces_"+a+"/e_king_boss.png"
 break A}return s},
 ao9(a,b,c,d,e,f){return new A.l8(f,c,b,e,d,a,!1,null)},
 b3x(a){var s
-A:{if(0===a){s=B.a85
+A:{if(0===a){s=B.a84
 break A}if(1===a){s=B.a8k
 break A}if(2===a){s=B.a8l
 break A}if(3===a){s=B.a8m
@@ -31947,7 +31947,7 @@ case"vip":s=p[1]
 if(s==="king")s=(o==="han"?"\ud55c\ub098\ub77c":"\ucd08\ub098\ub77c")+" \uc655"
 else s=A.Ee(s,o)+" \uc7a5\uc218"
 return"\uae08\uc7a5 "+s
-case"piece":r=A.ua(new A.ac(B.hf,new A.a9S(p),t.B0))
+case"piece":r=A.ua(new A.ac(B.hg,new A.a9S(p),t.B0))
 s=r==null?null:r.b
 if(s==null)s=""
 q=o==="han"?"\u6f22":"\u695a"
@@ -32043,7 +32043,7 @@ Mv:function Mv(){},
 b6g(a){A.ag("button",40,1)
 return A.a89(B.bS,new A.aSW(),a,t.H)},
 b3J(){var s=A.Z(B.Y7,t.eR)
-s.push(B.a83)
+s.push(B.a82)
 return s},
 aSW:function aSW(){},
 wC:function wC(a){this.a=a},
@@ -32108,9 +32108,9 @@ this.b=b},
 aLL:function aLL(a,b){this.a=a
 this.b=b},
 aWI(){var s=A.a([B.a8z],t.Ot)
-s.push(B.a7F)
-s.push(B.a86)
-s.push(B.a80)
+s.push(B.a7E)
+s.push(B.a85)
+s.push(B.a7Z)
 return s},
 bjb(a,b,c){return a==="default"?"assets/pieces/"+b+"_"+c+".png":"assets/skins/pieces_"+a+"/"+b+"_"+c+".png"},
 aa8(a){var s
@@ -61907,7 +61907,7 @@ r.toString
 a.$1(r)}},
 afp(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.dT$,f=g.h(0,B.cx)
 A:{if(f instanceof A.J){f=new A.R(c.$2(f,a),b.$2(f,a))
-break A}if(f==null){f=B.a8_
+break A}if(f==null){f=B.a7Y
 break A}f=h}s=f.a
 r=h
 q=f.b
@@ -73000,7 +73000,7 @@ break A}a0=l
 g=a0
 if(a0){a0=B.a8x
 break A}a0=!1===g
-if(a0){a0=B.a88
+if(a0){a0=B.a87
 break A}a0=a}f=a0.a
 e=a
 d=a0.b
@@ -91717,7 +91717,7 @@ case 2:s=B.a8j
 break
 case 3:s=B.a8d
 break
-case 1:s=B.a8c
+case 1:s=B.a8b
 break
 default:s=null}r=s.a
 q=null
@@ -97523,9 +97523,9 @@ m(){var s=this.e
 if(s!=null)s.aI()
 this.aw()},
 G(a){var s,r=null,q=A.bL(B.t6,6),p=A.bz(10),o=this.d,n=o>0
-o=A.K(r,A.C(n?""+o+"\ucd08 \ub4a4 \ubcf4\uc0c1\uc744 \ubc1b\uc744 \uc218 \uc788\uc5b4\uc694":"\ub2e4 \ubd24\uc5b4\uc694!",r,r,r,B.aia,B.o,r,r),r,r,0,0,360,r)
+o=A.K(r,A.C(n?""+o+"\ucd08 \ub4a4 \ubcf4\uc0c1\uc744 \ubc1b\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4":"\ub2e4 \ubcf4\uc558\uc2b5\ub2c8\ub2e4!",r,r,r,B.aia,B.o,r,r),r,r,0,0,360,r)
 s=t.p
-return A.e1(!1,B.U,!0,r,A.ah(B.p,A.a([A.K(r,A.b1(r,A.ah(B.p,A.a([B.a6Z,B.a6S,o,A.K(r,A.dh("\ubcf4\uc0c1 \ubc1b\uae30",32,92,n?r:new A.aEl(a),"btn_main",280),r,r,140,r,440,r)],s),B.m,B.u),B.k,r,r,new A.an(B.rt,r,q,p,r,r,B.E),r,r,r,r,r,r,r),560,r,80,r,300,560),A.K(r,A.dh("\ub2eb\uae30",32,92,new A.aEm(a),"btn_sub",240),r,r,240,r,900,r)],s),B.m,B.u),B.k,r,0,r,r,r,r,r,B.b1)}}
+return A.e1(!1,B.U,!0,r,A.ah(B.p,A.a([A.K(r,A.b1(r,A.ah(B.p,A.a([B.a6Y,B.a79,o,A.K(r,A.dh("\ubcf4\uc0c1 \ubc1b\uae30",32,92,n?r:new A.aEl(a),"btn_main",280),r,r,140,r,440,r)],s),B.m,B.u),B.k,r,r,new A.an(B.rt,r,q,p,r,r,B.E),r,r,r,r,r,r,r),560,r,80,r,300,560),A.K(r,A.dh("\ub2eb\uae30",32,92,new A.aEm(a),"btn_sub",240),r,r,240,r,900,r)],s),B.m,B.u),B.k,r,0,r,r,r,r,r,B.b1)}}
 A.aEo.prototype={
 $1(a){var s=this.a
 s.N(new A.aEn(s))
@@ -98423,14 +98423,14 @@ case 1:return A.u(q,r)}})
 return A.v($async$fG,r)}}
 A.AI.prototype={
 G(a){var s=null,r=this.c,q=t.p,p=A.a([A.C(r.b,s,s,s,A.L(s,s,B.D,s,s,s,s,s,s,s,s,A.Y("store._ConfirmDialog.build.1",38,!1),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s)],q),o=r.c
-if(o.length!==0||r.e>0){if(r.r)o=o+"\n\ubc14\ub85c \uae08\uc6d0\ubcf4 "+r.e+"\uac1c \xb7 30\uc77c \ub4a4 \ub05d\ub098\uc694"
+if(o.length!==0||r.e>0){if(r.r)o=o+"\n\ubc14\ub85c \uae08\uc6d0\ubcf4 "+r.e+"\uac1c \xb7 30\uc77c \ub4a4 \ub05d\ub0a9\ub2c8\ub2e4"
 else o=r.f?o:"\uae08\uc6d0\ubcf4 "+r.e+"\uac1c"
 p.push(new A.bs(B.tx,A.bk(B.f,A.C(o,s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("store._ConfirmDialog.build.2",28,!1),s,s,s,s,1.35,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.T,s),s))}p.push(B.l3)
 p.push(A.C(r.gr2(),s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("store._ConfirmDialog.build.3",54,!1),s,s,s,s,1.1,!0,s,s,s,s,s,s,s,s),s,s,s))
 p.push(B.dH)
-p.push(A.C("\uad6c\ub9e4\ud560\uae4c\uc694?",s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("store._ConfirmDialog.build.4",30,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s))
+p.push(A.C("\uad6c\ub9e4\ud558\uaca0\uc2b5\ub2c8\uae4c?",s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("store._ConfirmDialog.build.4",30,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s))
 r=A.Y("store._ConfirmDialog.build.5",26,!1)
-p.push(new A.bs(new A.al(0,8,0,0),A.bk(B.f,A.C("\ud14c\uc2a4\ud2b8 \uacb0\uc81c\ub77c \uc2e4\uc81c \ub3c8\uc740 \ub098\uac00\uc9c0 \uc54a\uc544\uc694",s,s,s,A.L(s,s,A.aF(4294946976),s,s,s,s,s,s,s,s,r,s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.T,s),s))
+p.push(new A.bs(new A.al(0,8,0,0),A.bk(B.f,A.C("\ud14c\uc2a4\ud2b8 \uacb0\uc81c\ub77c \uc2e4\uc81c \ub3c8\uc740 \ub098\uac00\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",s,s,s,A.L(s,s,A.aF(4294946976),s,s,s,s,s,s,s,s,r,s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.T,s),s))
 p.push(B.l4)
 p.push(A.b4(A.a([A.dh("\ucde8\uc18c",A.Y("store._ConfirmDialog.build.6",34,!0),88,new A.aA0(a),"btn_sub",200),A.dh("\uad6c\ub9e4",A.Y("store._ConfirmDialog.build.7",34,!0),88,new A.aA1(a),"btn_main",296)],q),B.n,B.ec,B.C))
 return A.jg("pop_buy",B.FJ,A.aS(A.e1(!1,B.U,!0,s,new A.o1(600,s,B.je,A.bH(p,B.n,B.t,B.V),s),B.k,s,0,s,s,s,s,s,B.b1),s,s))}}
@@ -98442,7 +98442,7 @@ $0(){return A.ci(this.a,!1).fc(!0)},
 $S:0}
 A.Pk.prototype={
 G(a){return new A.d3($.aTh(),new A.a8H(this),null,null,t.Id)},
-adP(a){var s=null,r=A.a([A.C("\uacc4\uc815 \ub85c\uadf8\uc778\uc740 \ud734\ub300\ud3f0 \uc571\uc5d0\uc11c \uc4f8 \uc218 \uc788\uc5b4\uc694",s,s,s,$.b6p(),B.o,s,s)],t.p)
+adP(a){var s=null,r=A.a([A.C("\uacc4\uc815 \ub85c\uadf8\uc778\uc740 \ud734\ub300\ud3f0 \uc571\uc5d0\uc11c \uc4f8 \uc218 \uc788\uc2b5\ub2c8\ub2e4",s,s,s,$.b6p(),B.o,s,s)],t.p)
 return r}}
 A.a8H.prototype={
 $3(a,b,c){var s,r=null,q=A.Z(this.a.adP(a),t.l7),p=$.ba6
@@ -98621,7 +98621,7 @@ k=A.aD(l?"assets/ui/levelbox_open.png":"assets/ui/levelbox_closed.png",B.f,h,B.z
 j=A.C("\uae08\uc6d0\ubcf4 10",h,h,h,A.L(h,h,B.mj,h,h,h,h,h,h,h,h,26,h,h,h,h,1.2,!0,h,h,h,h,h,h,h,h),B.o,h,B.j)
 l=l?"\ubc1b\uc74c":""+e+" / 7"
 a.push(A.K(h,A.b1(h,A.bH(A.a([B.cT,n,B.cU,new A.fy(k,m),j,B.dI,A.C(l,h,h,h,A.L(h,h,B.bl,h,h,h,h,h,h,h,h,24,h,h,h,h,1.2,!0,h,h,h,h,h,h,h,h),B.o,h,B.j),B.dH],b),B.n,B.t,B.C),B.k,h,h,new A.an(B.cB,h,o,p,h,h,B.E),h,h,h,h,h,h,h),196,h,r.a,h,q.b,150))
-a.push(A.K(h,A.aS(A.C("\uc9c0\ub09c \ube48\uce78\uc740 \uc5fd\uc804\uc73c\ub85c \ubc1b\uc544\uc694 \xb7 7\uce78\uc744 \ucc44\uc6b0\uba74 \uae08\uc6d0\ubcf4 +10",h,h,h,A.L(h,h,B.b6,h,h,h,h,h,h,h,h,25,h,h,h,h,1.2,!0,h,h,h,h,h,h,h,h),B.o,h,B.j),h,h),h,h,16,h,708,688))
+a.push(A.K(h,A.aS(A.C("\uc9c0\ub09c \ube48\uce78\uc740 \uc5fd\uc804\uc73c\ub85c \ubc1b\uc2b5\ub2c8\ub2e4 \xb7 7\uce78\uc744 \ucc44\uc6b0\uba74 \uae08\uc6d0\ubcf4 +10",h,h,h,A.L(h,h,B.b6,h,h,h,h,h,h,h,h,25,h,h,h,h,1.2,!0,h,h,h,h,h,h,h,h),B.o,h,B.j),h,h),h,h,16,h,708,688))
 q=A.bz(11)
 r=B.c.R(e/7,0,1)
 a.push(A.K(h,A.b1(B.aS,A.tR(B.f,A.b1(h,h,B.k,h,h,new A.an(h,h,h,A.bz(11),h,B.uA,B.E),h,h,h,h,h,h,h),h,r),B.k,h,h,new A.an(B.md,h,h,q,h,h,B.E),h,h,h,h,h,h,h),22,h,120,h,748,480))
@@ -98688,7 +98688,7 @@ j=A.aD(a5?"assets/ui/levelbox_open.png":"assets/ui/levelbox_closed.png",B.f,a3,B
 h=A.C("\uae08\uc6d0\ubcf4 50",a3,a3,a3,A.L(a3,a3,B.mj,a3,a3,a3,a3,a3,a3,a3,a3,24,a3,a3,a3,a3,1.2,!0,a3,a3,a3,a3,a3,a3,a3,a3),B.o,a3,B.j)
 g=a5?"\ubc1b\uc74c":""+r+" / 4\uc8fc"
 m.push(A.bn(A.b1(a3,A.bH(A.a([B.cu,new A.fy(j,this.f),h,A.C(g,a3,a3,a3,A.L(a3,a3,B.bl,a3,a3,a3,a3,a3,a3,a3,a3,22,a3,a3,a3,a3,1.2,!0,a3,a3,a3,a3,a3,a3,a3,a3),B.o,a3,B.j)],o),B.n,B.t,B.C),B.k,a3,a3,new A.an(B.cB,a3,k,l,a3,a3,B.E),a3,a3,a3,a3,a3,a3,a3),142,128))
-return A.b1(a3,A.bH(A.a([n,B.cT,A.b4(m,B.n,B.t,B.C),B.dH,A.C("\ud55c \uc8fc\ub77c\ub3c4 7\uce78\uc744 \ubabb \ucc44\uc6b0\uba74 \ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc \uc138\uc694.\n4\uc8fc\ub97c \ucc44\uc6b0\uba74 \ubc1b\uace0 \ub2e4\uc2dc 1\uc8fc\ubd80\ud130.",a3,a3,a3,A.L(a3,a3,B.bl,a3,a3,a3,a3,a3,a3,a3,a3,24,a3,a3,a3,a3,1.2,!0,a3,a3,a3,a3,a3,a3,a3,a3),B.c0,a3,B.j)],o),B.au,B.t,B.C),B.k,a3,a3,new A.an(B.NN,a3,p,q,a3,a3,B.E),a3,a3,a3,B.SG,a3,a3,a3)},
+return A.b1(a3,A.bH(A.a([n,B.cT,A.b4(m,B.n,B.t,B.C),B.dH,A.C("\ud55c \uc8fc\ub77c\ub3c4 7\uce78\uc744 \ubabb \ucc44\uc6b0\uba74 \ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc \uc149\ub2c8\ub2e4.\n4\uc8fc\ub97c \ucc44\uc6b0\uba74 \ubc1b\uace0 \ub2e4\uc2dc 1\uc8fc\ubd80\ud130.",a3,a3,a3,A.L(a3,a3,B.bl,a3,a3,a3,a3,a3,a3,a3,a3,24,a3,a3,a3,a3,1.2,!0,a3,a3,a3,a3,a3,a3,a3,a3),B.c0,a3,B.j)],o),B.au,B.t,B.C),B.k,a3,a3,new A.an(B.NN,a3,p,q,a3,a3,B.E),a3,a3,a3,B.SG,a3,a3,a3)},
 Cg(a){return this.asE(a)},
 asE(a){var s=0,r=A.w(t.H),q,p=this,o,n
 var $async$Cg=A.r(function(b,c){if(b===1)return A.t(c,r)
@@ -98707,8 +98707,8 @@ return A.a([A.aN(0,A.bR(B.W,B.mz,B.J,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,new A.ayp(m),l
 s=A.aN(0,A.bR(B.W,B.mz,B.J,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,new A.ays(m),l,l,l),l)
 q=A.K(l,B.ba,380,l,80,l,420,560)
 p=t.p
-o=A.a([A.C("\uc9c0\ub09c \ucd9c\uc11d \ubc1b\uae30",l,l,l,A.L(l,l,B.D,l,l,l,l,l,l,l,l,34,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),B.pr,A.C("\uc5fd\uc804 "+A.a8c(B.h.k(1000),A.d7("(\\d)(?=(\\d{3})+$)",!0,!1),new A.ayt(),l)+" \uc744 \ub0b4\uace0\n"+A.il(a)+"\uc6d4 "+A.ik(a)+"\uc77c \ucd9c\uc11d \ubcf4\uc0c1(\uae08\uc6d0\ubcf4 2)\uc744 \ubc1b\uc744\uae4c\uc694?",l,l,l,A.L(l,l,B.b6,l,l,l,l,l,l,l,l,25,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),B.i5],p)
-if(!r)o.push(A.C("\uc5fd\uc804\uc774 \ubaa8\uc790\ub77c\uc694",l,l,l,A.L(l,l,B.iP,l,l,l,l,l,l,l,l,26,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j))
+o=A.a([A.C("\uc9c0\ub09c \ucd9c\uc11d \ubc1b\uae30",l,l,l,A.L(l,l,B.D,l,l,l,l,l,l,l,l,34,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),B.pr,A.C("\uc5fd\uc804 "+A.a8c(B.h.k(1000),A.d7("(\\d)(?=(\\d{3})+$)",!0,!1),new A.ayt(),l)+" \uc744 \ub0b4\uace0\n"+A.il(a)+"\uc6d4 "+A.ik(a)+"\uc77c \ucd9c\uc11d \ubcf4\uc0c1(\uae08\uc6d0\ubcf4 2)\uc744 \ubc1b\uaca0\uc2b5\ub2c8\uae4c?",l,l,l,A.L(l,l,B.b6,l,l,l,l,l,l,l,l,25,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),B.i5],p)
+if(!r)o.push(A.C("\uc5fd\uc804\uc774 \ubaa8\uc790\ub78d\ub2c8\ub2e4",l,l,l,A.L(l,l,B.iP,l,l,l,l,l,l,l,l,26,l,l,l,l,1.2,!0,l,l,l,l,l,l,l,l),B.o,l,B.j))
 o=A.K(l,A.bH(o,B.n,B.t,B.C),l,l,110,l,470,500)
 n=A.K(l,A.bp("btn_sub",l,l,new A.ayu(m),"\ucde8\uc18c",B.f,l,0.42),84,l,120,l,690,200)
 return A.a([s,q,o,n,A.K(l,A.bp(k,l,l,r?new A.ayv(m):l,"\ubc1b\uae30",B.f,l,0.42),84,l,340,l,690,260)],p)}}
@@ -98733,7 +98733,7 @@ A.ayB.prototype={
 $0(){return this.a.w=this.b},
 $S:0}
 A.ayC.prototype={
-$0(){return this.a.x="\uc544\uc9c1\uc774\uc5d0\uc694"},
+$0(){return this.a.x="\uc544\uc9c1\uc785\ub2c8\ub2e4"},
 $S:0}
 A.ayD.prototype={
 $0(){return this.a.w=this.b},
@@ -99027,16 +99027,16 @@ if(s!=null)s.y4(q,B.jF[p.a.c],10)}}s=p.c
 s.toString
 A.di(B.RP,new A.azW(p,A.ci(s,!1)),t.P)},
 G(a){var s,r,q,p,o,n=this,m=null,l=B.dy[n.a.c],k=$.b8e(),j=A.as(B.jB,k),i=A.as(B.ba,B.kv),h=A.K(m,A.aS(A.er("\u5929\u4e0b\u7d71\u4e00",B.o,B.D,B.R,A.Y(u.r,72,!1),10),m,m),m,m,40,m,346,640),g=A.Y("difficulty_dialog._CompletionState.build.2",30,!0)
-g=A.K(m,A.aS(A.C(l+" \ub09c\uc774\ub3c4 10\uac1c \uad00\ubb38\uc744\n\ubaa8\ub450 \ud3c9\uc815\ud588\uc5b4\uc694",m,m,m,A.L(m,m,A.aF(4294173632),m,m,m,m,m,m,m,m,g,m,m,m,m,1.35,!0,m,m,m,m,m,m,m,m),B.o,m,B.j),m,m),m,m,40,m,450,640)
+g=A.K(m,A.aS(A.C(l+" \ub09c\uc774\ub3c4 10\uac1c \uad00\ubb38\uc744\n\ubaa8\ub450 \ud3c9\uc815\ud588\uc2b5\ub2c8\ub2e4",m,m,m,A.L(m,m,A.aF(4294173632),m,m,m,m,m,m,m,m,g,m,m,m,m,1.35,!0,m,m,m,m,m,m,m,m),B.o,m,B.j),m,m),m,m,40,m,450,640)
 s=B.kv.gaJ()
 r=n.a.c
 s=A.K(m,new A.DH(r,120,m),m,m,s.a-60,m,560,m)
 q=A.aD("assets/ui/ingot.png",B.f,m,B.z,58,58)
-r=n.f?"\uae08\uc6d0\ubcf4 "+B.jF[r]+" \ubc1b\uc558\uc5b4\uc694":"\uc644\uc8fc \ubcf4\uc0c1 \uae08\uc6d0\ubcf4 "+B.jF[r]
+r=n.f?"\uae08\uc6d0\ubcf4 "+B.jF[r]+" \ubc1b\uc558\uc2b5\ub2c8\ub2e4":"\uc644\uc8fc \ubcf4\uc0c1 \uae08\uc6d0\ubcf4 "+B.jF[r]
 p=t.p
 r=A.K(m,A.b4(A.a([q,B.dg,A.C(r,m,m,m,A.L(m,m,B.D,m,m,m,m,m,m,m,m,A.Y("difficulty_dialog._CompletionState.build.3",32,!0),m,m,m,m,1.2,!0,m,m,m,m,m,m,m,m),m,m,B.j)],p),B.n,B.ao,B.C),m,m,40,m,700,640)
 q=n.f
-o=q?"\ubc1b\uc558\uc5b4\uc694":"\ubc1b\uae30"
+o=q?"\ubc1b\uc558\uc2b5\ub2c8\ub2e4":"\ubc1b\uae30"
 return A.e1(!1,B.U,!0,m,A.bn(A.ah(B.p,A.a([j,A.aN(0,A.jg("pop_complete",B.kv,A.ah(B.p,A.a([i,h,g,s,r,A.K(m,new A.fy(A.bp("btn_main",m,m,q?m:n.gasb(),o,B.f,m,0.42),n.e),96,m,190,m,800,340)],p),B.k,B.u)),m),A.aN(0,new A.or(A.VQ(k),n.d),m)],p),B.m,B.u),1280,720),B.k,m,0,m,m,m,m,m,B.b1)}}
 A.azV.prototype={
 $0(){return this.a.f=!0},
@@ -99045,7 +99045,7 @@ A.azW.prototype={
 $0(){if(this.a.c!=null)this.b.cs()},
 $S:8}
 A.a1U.prototype={
-G(a){var s,r,q,p,o,n,m=null,l=this.c,k=B.dy[l],j=A.as(B.ba,B.hP),i=A.lI(k+" \ub09c\uc774\ub3c4 \uc5f4\ub9bc",B.hP),h=A.K(m,new A.DH(l,132,m),m,m,B.hP.gaJ().a-66,m,418,m),g=t.p,f=A.a([],g),e=A.a(["\uc0c1\ub300\uac00 \ub354 \ub9ce\uace0 \uc138\uc838\uc694","\uccab \uc6e8\uc774\ube0c\ubd80\ud130 \ub450 \uc218 \uc55e\uc744 \ubd10\uc694"],t.s)
+G(a){var s,r,q,p,o,n,m=null,l=this.c,k=B.dy[l],j=A.as(B.ba,B.hP),i=A.lI(k+" \ub09c\uc774\ub3c4 \uc5f4\ub9bc",B.hP),h=A.K(m,new A.DH(l,132,m),m,m,B.hP.gaJ().a-66,m,418,m),g=t.p,f=A.a([],g),e=A.a(["\uc0c1\ub300\uac00 \ub354 \ub9ce\uace0 \uac15\ud574\uc9d1\ub2c8\ub2e4","\uccab \uc6e8\uc774\ube0c\ubd80\ud130 \ub450 \uc218 \uc55e\uc744 \ubd05\ub2c8\ub2e4"],t.s)
 if(l===2)e.push("6\uad00\ubd80\ud130 \ucca0\uac11 \uc655 (\ubc29\ud328 \ud55c \uacb9)")
 s=B.nF[l]
 s=s===B.c.nt(s)?""+B.c.aD(s):A.l(s)
@@ -99060,7 +99060,7 @@ o=A.Y("difficulty_dialog._NewDifficulty.build.2",27,!0)
 n=A.aF(4294173632)
 f.push(new A.bs(B.Si,A.b4(A.a([s,new A.kS(1,B.d5,A.C(p,m,m,m,new A.I(!0,n,m,m,m,m,o,m,m,m,m,m,1.3,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,B.j),m)],g),B.au,B.t,B.C),m))}f.push(B.cU)
 l=A.Y("difficulty_dialog._NewDifficulty.build.3",26,!0)
-f.push(A.C("\uc138\ub825\ub3c4 \uc704 \ud0ed\uc5d0\uc11c \ub09c\uc774\ub3c4\ub97c \ubc14\uafc0 \uc218 \uc788\uc5b4\uc694",m,m,m,A.L(m,m,A.aF(4291343510),m,m,m,m,m,m,m,m,l,m,m,m,m,1.3,!0,m,m,m,m,m,m,m,m),m,m,B.j))
+f.push(A.C("\uc138\ub825\ub3c4 \uc704 \ud0ed\uc5d0\uc11c \ub09c\uc774\ub3c4\ub97c \ubc14\uafc0 \uc218 \uc788\uc2b5\ub2c8\ub2e4",m,m,m,A.L(m,m,A.aF(4291343510),m,m,m,m,m,m,m,m,l,m,m,m,m,1.3,!0,m,m,m,m,m,m,m,m),m,m,B.j))
 return A.e1(!1,B.U,!0,m,A.bn(A.ah(B.p,A.a([A.aN(0,A.jg("pop_newdiff",B.hP,A.ah(B.p,A.a([j,i,h,A.K(m,A.bH(f,B.au,B.t,B.C),m,m,110,m,580,500),A.K(m,A.bp("btn_sub",m,m,new A.aEF(a),"\ub098\uc911\uc5d0",B.f,m,0.3695652173913043),92,m,96,m,850,200),A.K(m,A.bp("btn_main",m,m,new A.aEG(a),k+"\uc73c\ub85c",B.f,m,0.4),92,m,312,m,850,312)],g),B.k,B.u)),m)],g),B.m,B.u),1280,720),B.k,m,0,m,m,m,m,m,B.b1)}}
 A.aEF.prototype={
 $0(){return A.ci(this.a,!1).fc(!1)},
@@ -99095,15 +99095,15 @@ if(a1.c!==B.cG){a1=c.gj5()
 s=c.a
 r=a1===s.d
 a1=s}else r=!1
-switch(a1.c.a){case 2:a1=A.a(["\uace0\ub978 \ub098\ub77c\uc758 \ub9d0\xb7\uc7a5\uc218\ub85c \uc2f8\uc6cc\uc694. \uaddc\uce59\uc740 \uac19\uc544\uc694","\uc9c4\uc601\uc740 \ud504\ub85c\ud544\uc5d0\uc11c \uc5b8\uc81c\ub4e0 \ubc14\uafc0 \uc218 \uc788\uc5b4\uc694"],t.s)
+switch(a1.c.a){case 2:a1=A.a(["\uace0\ub978 \ub098\ub77c\uc758 \ub9d0\xb7\uc7a5\uc218\ub85c \uc2f8\uc6c1\ub2c8\ub2e4. \uaddc\uce59\uc740 \uac19\uc2b5\ub2c8\ub2e4","\uc9c4\uc601\uc740 \ud504\ub85c\ud544\uc5d0\uc11c \uc5b8\uc81c\ub4e0 \ubc14\uafc0 \uc218 \uc788\uc2b5\ub2c8\ub2e4"],t.s)
 break
 case 0:a1=c.gj5()==="han"?"\u6f22":"\u695a"
 s=c.a.d==="han"?"\ud55c\ub098\ub77c":"\ucd08\ub098\ub77c"
-s=A.a(["\ub9d0\xb7\uc7a5\uc218\xb7\uae43\ubc1c\uc774 "+a1+" "+a0+" \uac83\uc73c\ub85c \ubc14\ub00c\uc5b4\uc694","\ucd08\uc0c1\ub3c4 \uac19\uc740 \uc790\ub9ac \uc7a5\uc218\ub85c: "+s+" \u2192 "+a0,"\uc9c4\ud589\xb7\ubcf4\uc0c1\xb7\uc0b0 \ub9d0\uc740 \uadf8\ub300\ub85c\uc608\uc694"],t.s)
+s=A.a(["\ub9d0\xb7\uc7a5\uc218\xb7\uae43\ubc1c\uc774 "+a1+" "+a0+" \uac83\uc73c\ub85c \ubc14\ub01d\ub2c8\ub2e4","\ucd08\uc0c1\ub3c4 \uac19\uc740 \uc790\ub9ac \uc7a5\uc218\ub85c: "+s+" \u2192 "+a0,"\uc9c4\ud589\xb7\ubcf4\uc0c1\xb7\uc0b0 \ub9d0\uc740 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4"],t.s)
 a1=s
 break
 case 1:a1=($.aO==="han"?"han":a)==="han"?"\ud55c\ub098\ub77c":"\ucd08\ub098\ub77c"
-a1=A.a(["\uc774\ubc88 \ubb34\ud55c \ubaa8\ub4dc\ub9cc "+a0+"\ub85c \uc2f8\uc6cc\uc694","\ud504\ub85c\ud544 \uc9c4\uc601\xb7\ucd08\uc0c1\uc740 \uadf8\ub300\ub85c ("+a1+")"],t.s)
+a1=A.a(["\uc774\ubc88 \ubb34\ud55c \ubaa8\ub4dc\ub9cc "+a0+"\ub85c \uc2f8\uc6c1\ub2c8\ub2e4","\ud504\ub85c\ud544 \uc9c4\uc601\xb7\ucd08\uc0c1\uc740 \uadf8\ub300\ub85c ("+a1+")"],t.s)
 break
 default:a1=b}s=c.a.c
 switch(s.a){case 2:q=a0+"\ub85c \uc2dc\uc791"
@@ -99114,7 +99114,7 @@ case 1:q=r?"\uc9c0\uae08 \uc9c4\uc601":"\uc774\ubc88 \ud310 "+a0+"\ub85c"
 break
 default:q=b}p=A.as(B.ba,B.kl)
 o=t.p
-p=A.a([p,A.lI(s===B.cG?"\uc5b4\ub290 \ub098\ub77c\ub97c \uc774\ub04c\uae4c\uc694?":"\uc9c4\uc601 \ubcc0\uacbd",B.kl)],o)
+p=A.a([p,A.lI(s===B.cG?"\uc5b4\ub290 \ub098\ub77c\ub97c \uc774\ub04c\uaca0\uc2b5\ub2c8\uae4c?":"\uc9c4\uc601 \ubcc0\uacbd",B.kl)],o)
 if(c.a.c!==B.cG)p.push(A.ne(a2,56,1084,200))
 p.push(A.K(b,c.Ub(a),460,b,50,b,250,290))
 p.push(A.K(b,c.Ub("han"),460,b,380,b,250,290))
@@ -99155,7 +99155,7 @@ r=A.bz(14)
 q=A.K(n,A.aD("assets/chars/"+a+"_king_3_bust.webp",B.ap,n,B.as,n,n),380,n,0,0,0,n)
 p=A.K(n,A.aD(l?"assets/pieces/e_king.png":"assets/pieces/p_king.png",B.f,n,B.P,n,n),64,n,111,n,300,64)
 o=A.K(n,A.aS(A.er(l?"\ud55c\ub098\ub77c":"\ucd08\ub098\ub77c",B.o,B.I,B.R,40,7),n,n),n,n,0,0,372,n)
-q=A.a([q,B.a71,p,o,A.K(n,A.aS(A.C(l?"\ubd89\uc740 \u6f22 \uad70\ub300":"\ucd08\ub85d \u695a \uad70\ub300",n,n,n,B.aid,n,n,B.j),n,n),n,n,0,0,418,n)],t.p)
+q=A.a([q,B.a70,p,o,A.K(n,A.aS(A.C(l?"\ubd89\uc740 \u6f22 \uad70\ub300":"\ucd08\ub85d \u695a \uad70\ub300",n,n,n,B.aid,n,n,B.j),n,n),n,n,0,0,418,n)],t.p)
 if(m){l=A.bL(B.D,2.5)
 q.push(A.K(n,A.b1(B.f,A.lH("check",28,1,n),B.k,n,n,new A.an(B.cB,n,l,n,n,n,B.at),n,44,n,n,n,n,44),n,n,n,10,10,n))}return A.bR(B.W,A.a96(A.b1(n,A.pv(r,A.ah(B.p,q,B.m,B.u)),B.k,n,n,new A.an(n,n,h,i,s,B.VH,B.E),n,n,n,n,n,n,n),B.a7,B.dZ,j),B.J,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,new A.aB4(this,a),n,n,n)}}
 A.aB5.prototype={
@@ -99287,7 +99287,7 @@ G(a){var s=null
 return A.bn(A.ah(B.p,A.a([A.c7("assets/ui/kit/title_rod.webp",B.f,s,s,s,B.G,B.P,!1,s,s,s),A.aS(A.c7("assets/ui/kit/title_knot.webp",B.f,s,s,s,B.G,B.Jm,!1,18,s,s),s,s)],t.p),B.m,B.aY),18,s)}}
 A.o1.prototype={
 G(a){var s=this
-return A.bn(A.ah(B.p,A.a([B.a79,new A.bs(s.e,s.f,null)],t.p),B.m,B.u),s.d,s.c)}}
+return A.bn(A.ah(B.p,A.a([B.a78,new A.bs(s.e,s.f,null)],t.p),B.m,B.u),s.d,s.c)}}
 A.aS5.prototype={
 $0(){return A.ci(this.a,!1).cs()},
 $S:0}
@@ -99561,14 +99561,14 @@ q=B.b.gfL(q).Q
 q.toString
 r.ib(B.c.R(s+a*206*3,0,q),B.ax,B.eP)},
 G(a){var s,r,q,p=this,o=null,n=p.gnj(),m=p.gxf(),l=m.length>3,k=$.b8p(),j=A.as(B.jB,k),i=A.as(B.ba,B.kn),h=A.lI("\ub808\ubca8\uc5c5 \ubcf4\uc0c1",B.kn),g=A.Y("level_box._LevelBoxDialogState.build.2",26,!0)
-g=A.K(o,A.aS(A.C("\uc0c1\uc790\ub97c \ub20c\ub7ec \uc5f4\uc5b4\uc694 \xb7 \uc0c1\uc790 \ud558\ub098\uc5d0 \uae08\uc6d0\ubcf4 10",o,o,o,A.L(o,o,A.aF(4293447578),o,o,o,o,o,o,o,o,g,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),o,o,B.j),o,o),o,o,16,o,390,688)
+g=A.K(o,A.aS(A.C("\uc0c1\uc790\ub97c \ub204\ub974\uba74 \uc5f4\ub9bd\ub2c8\ub2e4 \xb7 \uc0c1\uc790 \ud558\ub098\uc5d0 \uae08\uc6d0\ubcf4 10",o,o,o,A.L(o,o,A.aF(4293447578),o,o,o,o,o,o,o,o,g,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),o,o,B.j),o,o),o,o,16,o,390,688)
 s=A.ne(a,56,858,200)
 r=l?0:Math.max(0,(608-m.length*206+10)/2)
 q=t.p
 r=A.a([i,h,g,s,A.as(A.aj2(p.f,new A.aDf(p),m.length,o,new A.al(r,0,r,0),B.qp,B.bk,new A.aDg()),B.oP)],q)
 if(l){m=B.oP.gaJ()
 r.push(A.K(o,p.SH("\u2039",new A.aDh(p)),80,o,12,o,m.b-40,40))}if(l){m=B.oP.gaJ()
-r.push(A.K(o,p.SH("\u203a",new A.aDi(p)),80,o,668,o,m.b-40,40))}n=p.gnj()>0?"\ubc1b\uc744 \uc0c1\uc790 "+p.gnj()+"\uac1c \xb7 \ubaa8\ub450 \uae08\uc6d0\ubcf4 "+n*10:"\ubaa8\ub450 \ubc1b\uc558\uc5b4\uc694"
+r.push(A.K(o,p.SH("\u203a",new A.aDi(p)),80,o,668,o,m.b-40,40))}n=p.gnj()>0?"\ubc1b\uc744 \uc0c1\uc790 "+p.gnj()+"\uac1c \xb7 \ubaa8\ub450 \uae08\uc6d0\ubcf4 "+n*10:"\ubaa8\ub450 \ubc1b\uc558\uc2b5\ub2c8\ub2e4"
 m=A.Y("level_box._LevelBoxDialogState.build.3",26,!0)
 r.push(A.K(o,A.aS(A.C(n,o,o,o,A.L(o,o,A.aF(4294173632),o,o,o,o,o,o,o,o,m,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),o,o,B.j),o,o),o,o,16,o,802,688))
 r.push(A.K(o,A.bp("btn_main",o,o,p.gnj()>0?p.gaoe():o,"\ubaa8\ub450 \ubc1b\uae30",B.f,o,0.42),92,o,272,o,858,392))
@@ -100303,11 +100303,11 @@ if(!(p<Math.max(A.LS(),r.d-16)))if(!(p>A.LS()+377.22222222222223*A.i3()+8)){p=s.
 p=p<q-12||p>q+684.4444444444445*A.i3()+12
 o=p}return o?s:null},
 a03(a){var s,r
-if(a.a==="king")return"\uc655\uc740 \ube84 \uc218 \uc5c6\uc5b4\uc694"
-if(a.w<0)return"VIP \ucc28\ub294 \ube84 \uc218 \uc5c6\uc5b4\uc694"
+if(a.a==="king")return"\uc655\uc740 \ube84 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4"
+if(a.w<0)return"VIP \ucc28\ub294 \ube84 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4"
 s=this.z
 r=A.p(s).i("aT<2>")
-if(new A.ac(new A.aT(s,r),new A.aHi(),r.i("ac<H.E>")).gE(0)<=4)return"\ub9d0 4\uac1c\ub294 \uc788\uc5b4\uc57c \ud574\uc694"
+if(new A.ac(new A.aT(s,r),new A.aHi(),r.i("ac<H.E>")).gE(0)<=4)return"\ub9d0 4\uac1c\ub294 \uc788\uc5b4\uc57c \ud569\ub2c8\ub2e4"
 return""},
 avb(a){var s,r,q,p,o,n,m=this,l=m.z.h(0,a)
 if(l==null)return
@@ -100522,7 +100522,7 @@ q.N6(q.ba(s))
 q.aE()}else if(s.a>=0){if(!q.z.aa(s)){r=q.y
 r===$&&A.b()
 r=!(r.b?!0:r.f>=r.e)}else r=!0
-q.dD(r?"\ube48\uc790\ub9ac\uc5d0\ub9cc \ub193\uc744 \uc218 \uc788\uc5b4\uc694":"\uc655 \uc6e8\uc774\ube0c\uc5d0\ub294 \uc655 \uc601\uc5ed\uc5d0 \ub193\uc744 \uc218 \uc5c6\uc5b4\uc694")}return}if(r==="setup"){r=q.Cj()
+q.dD(r?"\ube48\uc790\ub9ac\uc5d0\ub9cc \ub193\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4":"\uc655 \uc6e8\uc774\ube0c\uc5d0\ub294 \uc655 \uc601\uc5ed\uc5d0 \ub193\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4")}return}if(r==="setup"){r=q.Cj()
 if((r==null?null:r.a)==="place")return
 if(q.hM>=0){if(B.b.n(q.gSc(),s))q.aya(s)
 else q.hM=-1
@@ -100595,9 +100595,9 @@ n=A.a([],t.T)
 for(s=A.VW(o.z,o.fr),r=s.length,q=0;q<s.length;s.length===r||(0,A.x)(s),++q){p=s[q]
 if(!B.b.n(o.fx,p))n.push(p)}return n},
 a06(a){var s=A.j0(this.z,0),r=this.z.h(0,a)
-if(s&&r!=null&&r.b===1&&r.f>0)return"\ubc29\ud328\uac00 \uc788\uc5b4 \ud55c \ubc88\uc5d0 \ubabb \uc7a1\uc544\uc694\n\uc7a5\uad70\ubd80\ud130 \ud53c\ud574\uc57c \ud574\uc694"
-if(s)return"\uc7a5\uad70\uc774\uc5d0\uc694!\n\uc655\uc744 \uc9c0\ud0a4\ub294 \uc218\ub9cc \ub458 \uc218 \uc788\uc5b4\uc694"
-return"\uadf8\ub9ac \uac00\uba74 \uc655\uc774 \uc7a5\uad70\uc5d0 \uac78\ub824\uc694"},
+if(s&&r!=null&&r.b===1&&r.f>0)return"\ubc29\ud328\uac00 \uc788\uc5b4 \ud55c \ubc88\uc5d0 \ubabb \uc7a1\uc2b5\ub2c8\ub2e4\n\uc7a5\uad70\ubd80\ud130 \ud53c\ud574\uc57c \ud569\ub2c8\ub2e4"
+if(s)return"\uc7a5\uad70\uc774\uc624!\n\uc655\uc744 \uc9c0\ud0a4\ub294 \uc218\ub9cc \ub458 \uc218 \uc788\uc2b5\ub2c8\ub2e4"
+return"\uadf8\ub9ac \uac00\uba74 \uc655\uc774 \uc7a5\uad70\uc5d0 \uac78\ub9bd\ub2c8\ub2e4"},
 aF7(a){var s,r,q,p=this
 if(!p.a5a(a))return
 if(B.b.n(p.fx,a)&&p.fr.a>=0){p.pd(p.fr,a)
@@ -100929,7 +100929,7 @@ break
 case 15:a=40-p.am
 n=!1
 if(!p.ges())if(a<=10)n=a===10||a===5||a<=3
-if(n)p.dD(""+a+"\uc218 \uc548\uc5d0 \uc7a1\uc9c0 \ubabb\ud558\uba74 \ube44\uaca8\uc11c \uc838\uc694")
+if(n)p.dD(""+a+"\uc218 \uc548\uc5d0 \uc7a1\uc9c0 \ubabb\ud558\uba74 \ube44\uaca8\uc11c \ud328\ubc30\ud569\ub2c8\ub2e4")
 p.dx="player"
 if(p.hi&&A.j0(p.z,0))p.aDS()
 if(A.j0(p.z,0)){p.cx=B.O3
@@ -101221,7 +101221,7 @@ c3=c4.P
 c4.eP(0.9).b_(new A.aII(c4,c3,c1,c2),t.P)
 return!0},
 asP(){var s=null
-return this.od("pop_tutleave",B.oO,"\ud29c\ud1a0\ub9ac\uc5bc\uc5d0\uc11c \ub098\uac00\uc2dc\uaca0\uc5b4\uc694?",A.a([A.K(s,new A.fU(A.aS(A.C("\ub2e4\uc74c\uc5d0 \uc774 \uc790\ub9ac\ubd80\ud130 \uc774\uc5b4\uc11c \ud558\uc138\uc694",s,s,s,A.L(s,s,B.b6,s,s,s,s,s,s,s,s,A.Y("play._PlayState._tutLeavePop.1",32,!0),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),s),s,s,105,s,575,510),A.K(s,A.dh("\ub098\uac00\uae30",34,92,new A.aGL(this),"btn_sub",200),s,s,91,s,680,s),A.K(s,A.dh("\uacc4\uc18d\ud558\uae30",36,92,new A.aGM(this),"btn_main",322),s,s,307,s,680,s)],t.p))},
+return this.od("pop_tutleave",B.oO,"\ud29c\ud1a0\ub9ac\uc5bc\uc5d0\uc11c \ub098\uac00\uc2dc\uaca0\uc2b5\ub2c8\uae4c?",A.a([A.K(s,new A.fU(A.aS(A.C("\ub2e4\uc74c\uc5d0 \uc774 \uc790\ub9ac\ubd80\ud130 \uc774\uc5b4\uc11c \ud558\uc2ed\uc2dc\uc624",s,s,s,A.L(s,s,B.b6,s,s,s,s,s,s,s,s,A.Y("play._PlayState._tutLeavePop.1",32,!0),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),s),s,s,105,s,575,510),A.K(s,A.dh("\ub098\uac00\uae30",34,92,new A.aGL(this),"btn_sub",200),s,s,91,s,680,s),A.K(s,A.dh("\uacc4\uc18d\ud558\uae30",36,92,new A.aGM(this),"btn_main",322),s,s,307,s,680,s)],t.p))},
 eO(a){var s
 if($.aI.n(0,a))return
 if($.aI.D(0,a))A.bi()
@@ -101450,7 +101450,7 @@ if(!s||!r.ki)return
 if(a==="chariot")r.eO("chariotPick")
 if(a==="cannon")r.eO("cannonPick")
 if(r.dd===8)r.eO("itemPick")
-r.u6=!B.b.n(B.hg,a)
+r.u6=!B.b.n(B.hh,a)
 r.l1=null},
 ga0j(){var s=this.a,r=!1
 if(s.e)if(s.f)if(!s.d)if(s.c===2){s=s.w
@@ -101685,9 +101685,9 @@ h.push(A.c8(A.cN($.eH().M(0,g.Y(0,$.eG())),54),new A.af(54,54)))}return f.$4("un
 asS(){var s,r=null,q=new A.aGN(),p=new A.aGP().$4(438,"\ub808\ubca8 "+A.dV($.ds)+" \ub2ec\uc131",A.Y("play._PlayState._tutRewardPop.3",40,!0),B.D),o=t.p
 q=A.K(r,A.b4(A.a([q.$3(B.LJ,2700,"\uc5fd\uc804"),q.$3(A.aD("assets/ui/pass_icon.png",B.f,r,B.z,72,72),1,"\ud55c \uc218 \uc27c"),q.$3(A.aD("assets/ui/undo_icon.png",B.f,r,B.z,72,72),1,"\ubb34\ub974\uae30"),q.$3(A.aD("assets/ui/shield_icon.png",B.f,r,B.z,72,72),1,"\ubc29\ud328")],o),B.n,B.jV,B.C),r,r,67,r,504,586)
 s=A.bz(14)
-return new A.fU(this.od("pop_tutreward",B.FB,"\ud29c\ud1a0\ub9ac\uc5bc \uc644\ub8cc!",A.a([p,q,A.K(r,A.eX(r,new A.an(B.Qq,r,A.bL(B.NT,2),s,r,r,B.E),B.aa),128,r,95,r,694,530),B.a72,A.K(r,new A.h4(B.aS,r,r,A.bk(B.f,A.auF(A.dI(A.a([B.afq,A.dI(r,r,r,r,r,r,r,r,r,A.L(r,r,B.D,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),"\ub808\ubca8\uc5c5 \uc0c1\uc790"),B.afr],t.VO),r,r,r,r,r,r,r,r,r,r),r,A.L(r,r,B.b6,r,r,r,r,r,r,r,r,A.Y("play._PlayState._tutRewardPop.4",31,!0),r,r,r,r,1.3,!0,r,r,r,r,r,r,r,r),r,r),B.T,r),r),92,r,246,r,712,364),A.K(r,A.dh("\ubc1b\uae30",36,86,new A.aGO(this),"btn_main",350),r,r,185,r,846,r)],o)),r)},
+return new A.fU(this.od("pop_tutreward",B.FB,"\ud29c\ud1a0\ub9ac\uc5bc \uc644\ub8cc!",A.a([p,q,A.K(r,A.eX(r,new A.an(B.Qq,r,A.bL(B.NT,2),s,r,r,B.E),B.aa),128,r,95,r,694,530),B.a71,A.K(r,new A.h4(B.aS,r,r,A.bk(B.f,A.auF(A.dI(A.a([B.afq,A.dI(r,r,r,r,r,r,r,r,r,A.L(r,r,B.D,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),"\ub808\ubca8\uc5c5 \uc0c1\uc790"),B.afr],t.VO),r,r,r,r,r,r,r,r,r,r),r,A.L(r,r,B.b6,r,r,r,r,r,r,r,r,A.Y("play._PlayState._tutRewardPop.4",31,!0),r,r,r,r,1.3,!0,r,r,r,r,r,r,r,r),r,r),B.T,r),r),92,r,246,r,712,364),A.K(r,A.dh("\ubc1b\uae30",36,86,new A.aGO(this),"btn_main",350),r,r,185,r,846,r)],o)),r)},
 asM(){var s=null
-return this.od("pop_tutskip",B.oO,"\uc774\ubc88 \uc548\ub0b4\ub97c \uac74\ub108\ub6f0\uc2dc\uaca0\uc5b4\uc694?",A.a([A.K(s,new A.fU(A.aS(A.C("\ub2e4\uc74c \uc548\ub0b4\ub294 \uacc4\uc18d \ub530\ub77c \ud558\uc138\uc694",s,s,s,A.L(s,s,B.b6,s,s,s,s,s,s,s,s,A.Y("play._PlayState._tutAskPop.1",32,!0),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),s),s,s,105,s,560,510),A.K(s,A.dh("\ucde8\uc18c",34,92,new A.aGH(this),"btn_sub",200),s,s,91,s,680,s),A.K(s,A.dh("\uac74\ub108\ub6f0\uae30",36,92,this.gaFS(),"btn_main",322),s,s,307,s,680,s)],t.p))},
+return this.od("pop_tutskip",B.oO,"\uc774\ubc88 \uc548\ub0b4\ub97c \uac74\ub108\ub6f0\uc2dc\uaca0\uc2b5\ub2c8\uae4c?",A.a([A.K(s,new A.fU(A.aS(A.C("\ub2e4\uc74c \uc548\ub0b4\ub294 \uacc4\uc18d \ub530\ub77c \ud558\uc2ed\uc2dc\uc624",s,s,s,A.L(s,s,B.b6,s,s,s,s,s,s,s,s,A.Y("play._PlayState._tutAskPop.1",32,!0),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),s,s),s),s,s,105,s,560,510),A.K(s,A.dh("\ucde8\uc18c",34,92,new A.aGH(this),"btn_sub",200),s,s,91,s,680,s),A.K(s,A.dh("\uac74\ub108\ub6f0\uae30",36,92,this.gaFS(),"btn_main",322),s,s,307,s,680,s)],t.p))},
 asO(){var s,r,q,p,o,n=this,m=null,l=!1
 if(n.ges())if(!n.a.e)if(!$.aI.n(0,"off"))if(!$.aI.n(0,"again")){l=$.bx
 l=!J.c(l.h(0,"1"),!0)}else l=!0
@@ -102059,7 +102059,7 @@ if(s)return
 r.l2=a
 r.aE()},
 aBf(){var s,r,q,p=this,o=A.a([],t.s)
-for(s=0;s<14;++s){r=B.hg[s]
+for(s=0;s<14;++s){r=B.hh[s]
 if(r==="revive"){q=p.y
 q===$&&A.b()
 q=B.b.dw(q.Q,new A.aHO(p))&&A.qG(p.z,0)-1<14}else if(r==="shield_gift")q=A.Ho(p.z).length!==0
@@ -102110,11 +102110,11 @@ if(p.c==null||!k||p.dx!=="pick"){s=1
 break}s=4
 break
 case 5:if(n==="gold"){l=$.cj
-if(l<m){p.dD("\uc5fd\uc804\uc774 \ubaa8\uc790\ub77c\uc694")
+if(l<m){p.dD("\uc5fd\uc804\uc774 \ubaa8\uc790\ub78d\ub2c8\ub2e4")
 s=1
 break}$.cj=B.h.R(l+-m,0,2147483648)
 A.bi()}else{l=$.cm
-if(l<m){p.dD("\uae08\uc6d0\ubcf4\uac00 \ubaa8\uc790\ub77c\uc694")
+if(l<m){p.dD("\uae08\uc6d0\ubcf4\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4")
 s=1
 break}A.b1G($.cj,l-m,$.ds)
 A.Po(m)}case 4:++p.bD
@@ -102137,10 +102137,10 @@ if($.eF().length>=16+$.hY){m.vB(!0)
 return}r=m.uD(a)
 q=B.dA.h(0,a)
 if(q==null)q=0
-if(!A.bfG(a,b)){m.dD("\uc7ac\ud654\uac00 \ubaa8\uc790\ub77c\uc694")
+if(!A.bfG(a,b)){m.dD("\uc7ac\ud654\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4")
 m.aE()
 return}if(r>=q){A.ag("buy",40,1)
-m.dD(A.l(B.dB.h(0,a))+" \uc601\uc785! \ubc30\uce58 \uc218\uac00 \ucc28\uc11c \ub300\uae30\ud574\uc694")
+m.dD(A.l(B.dB.h(0,a))+" \uc601\uc785! \ubc30\uce58 \uc218\uac00 \ucc28\uc11c \ub300\uae30\ud569\ub2c8\ub2e4")
 if(s)m.a0k(B.y)
 m.aE()
 return}r=m.y
@@ -102160,7 +102160,7 @@ o.d=0
 m.eu(0.3,new A.aHo(o,n),B.b_)
 m.kb(m.ba(p),B.nJ,16,200,-100)
 m.xK("first",p)}if(s)m.a0k(p)
-m.dD(A.l(B.dB.h(0,a))+"\uc744(\ub97c) \uc0c0\uc5b4\uc694. \ub04c\uc5b4\uc11c \uc790\ub9ac\ub97c \uc815\ud558\uc138\uc694")
+m.dD(A.l(B.dB.h(0,a))+"\uc744(\ub97c) \uc0c0\uc2b5\ub2c8\ub2e4. \ub04c\uc5b4\uc11c \uc790\ub9ac\ub97c \uc815\ud558\uc138\uc694")
 m.aE()},
 avs(a,b){var s,r=this
 if(!r.a.e)return
@@ -102172,7 +102172,7 @@ r.aE()
 return}A:{if("undo"===a){s=A.bfJ(b)
 break A}if("pass"===a){s=A.bfF(b)
 break A}s=A.bfH(b)
-break A}r.dD(s?A.l(B.Ai.h(0,a))+"\uc744(\ub97c) \uc0c0\uc5b4\uc694":"\uc7ac\ud654\uac00 \ubaa8\uc790\ub77c\uc694")
+break A}r.dD(s?A.l(B.Ai.h(0,a))+"\uc744(\ub97c) \uc0c0\uc2b5\ub2c8\ub2e4":"\uc7ac\ud654\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4")
 A.ag(s?"buy":"deny",40,1)
 r.aE()},
 gaG8(){var s,r,q
@@ -102217,7 +102217,7 @@ break}p.oQ=!0
 o=$.f5
 A.qM(null,$.hf+1,o+1)
 A.ag("gift",40,1)
-p.dD("\ubc29\ud328 +1, \ubb34\ub974\uae30 +1 \uc744 \ubc1b\uc558\uc5b4\uc694")
+p.dD("\ubc29\ud328 +1, \ubb34\ub974\uae30 +1 \uc744 \ubc1b\uc558\uc2b5\ub2c8\ub2e4")
 p.aE()
 case 1:return A.u(q,r)}})
 return A.v($async$CB,r)},
@@ -102325,7 +102325,7 @@ l.fx=l.Oz(s)?l.vw(s):A.a([],t.T)
 l.qw=!0
 l.aE()
 return}}s=Date.now()
-if(a.e>s){l.dD("\ubd80\ud65c \uc911\uc774\ub77c \ud310\uc5d0 \uc5c6\uc5b4\uc694")
+if(a.e>s){l.dD("\ubd80\ud65c \uc911\uc774\ub77c \ud310\uc5d0 \uc5c6\uc2b5\ub2c8\ub2e4")
 return}s=a.b
 p=l.uD(s)
 o=B.dA.h(0,s)
@@ -102481,7 +102481,7 @@ n.toString
 s=3
 return A.m(A.aSS(n,a),$async$wJ)
 case 3:if(!c||p.c==null){s=1
-break}p.dD(o+"\uc744(\ub97c) \ud314\uc558\uc5b4\uc694")
+break}p.dD(o+"\uc744(\ub97c) \ud314\uc558\uc2b5\ub2c8\ub2e4")
 p.aE()
 case 1:return A.u(q,r)}})
 return A.v($async$wJ,r)},
@@ -102522,7 +102522,7 @@ r.rq()
 s=r.y
 s===$&&A.b()
 r.uv(s.a)
-r.dD("\ub9d0\uc774 \ub3cc\uc544\uc654\uc5b4\uc694")},
+r.dD("\ub9d0\uc774 \ub3cc\uc544\uc654\uc2b5\ub2c8\ub2e4")},
 BD(){var s=0,r=A.w(t.H),q,p=this,o,n
 var $async$BD=A.r(function(a,b){if(a===1)return A.t(b,r)
 for(;;)switch(s){case 0:A.ag("button",40,1)
@@ -102555,7 +102555,7 @@ n.toString
 A.dK(n,B.kT)
 s=1
 break}if(o==="mine")p.kj=0
-else if(o==="bought")p.dD("\ubcf4\uc720 \uce78\uc774 "+(16+$.hY)+"\uce78\uc774 \ub410\uc5b4\uc694")
+else if(o==="bought")p.dD("\ubcf4\uc720 \uce78\uc774 "+(16+$.hY)+"\uce78\uc774 \ub418\uc5c8\uc2b5\ub2c8\ub2e4")
 p.aE()
 case 1:return A.u(q,r)}})
 return A.v($async$vB,r)},
@@ -102596,7 +102596,7 @@ aeh(){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=B.bp.h(0,h.gjY()).h(0,"list")
 f.toString
 s=t.p
 r=A.a([],s)
-for(q=A.jy(B.XO,0,t.eR),p=J.aP(q.a),q=q.b,o=new A.ig(p,q),n=f.a,f=f.b;o.q();){m=o.c
+for(q=A.jy(B.XT,0,t.eR),p=J.aP(q.a),q=q.b,o=new A.ig(p,q),n=f.a,f=f.b;o.q();){m=o.c
 m=m>=0?new A.R(q+m,p.gI()):A.a2(A.cc())
 l=m.b
 k=l.a
@@ -102606,13 +102606,13 @@ i.toString
 r.push(new A.c5(n,f+m.a*138,g,g,670,134,new A.yq(j,g,i,"\ubcf4\uc720 "+h.HN(k)+"/99\n"+l.b,g,h.SV(k,h.HO(k)),g),g))}if(h.a.f){f=h.oQ?g:h.gaut()
 q=A.a([],s)
 if(!h.oQ)B.b.F(q,A.a([A.aD("assets/ui/ad_icon.png",B.f,g,B.z,44,44),B.cf],s))
-s=h.oQ?"\ucd9c\uc9c4 \ubcf4\ub108\uc2a4\ub97c \ubc1b\uc558\uc5b4\uc694":"\ucd9c\uc9c4 \ubcf4\ub108\uc2a4: \uad11\uace0 \ubcf4\uace0 \ubc29\ud328 +1 \xb7 \ubb34\ub974\uae30 +1"
+s=h.oQ?"\ucd9c\uc9c4 \ubcf4\ub108\uc2a4\ub97c \ubc1b\uc558\uc2b5\ub2c8\ub2e4":"\ucd9c\uc9c4 \ubcf4\ub108\uc2a4: \uad11\uace0 \ubcf4\uace0 \ubc29\ud328 +1 \xb7 \ubb34\ub974\uae30 +1"
 q.push(A.C(s,g,g,g,A.L(g,g,B.I,g,g,g,g,g,g,g,g,A.Y("play._PlayState._campItemTab.1",26,!0),g,g,g,g,1.1,!0,g,g,g,g,g,g,g,g),g,g,B.j))
 r.push(A.as(A.bp("btn_price",A.b4(q,B.n,B.t,B.V),g,f,g,B.f,g,0.5),B.Fj))}return r},
 aDF(a){var s,r,q,p,o,n,m,l,k=this,j="busy"
 if(k.dx!=="pick")return
 k.aFM(a)
-B.b.n(B.hg,a)
+B.b.n(B.hh,a)
 A.ag("card_pick_a",40,1)
 if(a==="revive"){k.A=!0
 k.bq="lost"
@@ -102635,7 +102635,7 @@ k.aE()
 return}if(a==="guard_array"){k.bq=""
 k.dz=!0
 k.a6w()
-k.h2("\uc218\ud638\uc9c4! \uccab \uacf5\uaca9\uc744 \ub9c9\uc544\uc694")
+k.h2("\uc218\ud638\uc9c4! \uccab \uacf5\uaca9\uc744 \ub9c9\uc2b5\ub2c8\ub2e4")
 k.dA=!1
 k.dx=j
 k.aE()
@@ -102746,9 +102746,9 @@ return A.v($async$ut,r)},
 yL(){var s=0,r=A.w(t.H),q,p=this,o,n,m,l
 var $async$yL=A.r(function(a,b){if(a===1)return A.t(b,r)
 for(;;)switch(s){case 0:if(p.dx!=="player"){s=1
-break}if(p.dK){p.dD("\ud55c \uc218 \uc27c\uc740 \uc5f0\uc18d\uc73c\ub85c \uc4f8 \uc218 \uc5c6\uc5b4\uc694")
+break}if(p.dK){p.dD("\ud55c \uc218 \uc27c\uc740 \uc5f0\uc18d\uc73c\ub85c \uc4f8 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4")
 s=1
-break}if(A.j0(p.z,0)){p.dD("\uc7a5\uad70\uc77c \ub54c\ub294 \uc274 \uc218 \uc5c6\uc5b4\uc694")
+break}if(A.j0(p.z,0)){p.dD("\uc7a5\uad70\uc77c \ub54c\ub294 \uc274 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4")
 s=1
 break}o=$.jL
 n=o>0
@@ -102936,7 +102936,7 @@ p.dU=B.y
 p.B=A.a([],o)
 p.k1=0
 p.W=null
-p.h2("\ud55c \uc218 \ubb3c\ub800\uc5b4\uc694")
+p.h2("\ud55c \uc218 \ubb3c\ub800\uc2b5\ub2c8\ub2e4")
 p.dx=c.a?"busy":"player"
 p.aE()
 s=c.a?10:11
@@ -103311,7 +103311,7 @@ if(b6>0){a7=A.bn(b9,b9,6)
 a8=A.bz(50)
 a9=A.bL(B.rP,2)
 B.b.F(a6,A.a([a7,A.b1(B.f,A.C(""+b6,b9,b9,b9,A.L(b9,b9,B.q,b9,b9,b9,b9,b9,b9,b9,b9,b7*0.8,b9,b9,b9,b9,1,!0,b9,b9,b9,b9,b9,b9,b9,b9),b9,b9,b9),B.k,b9,new A.aa(34,1/0,0,1/0),new A.an(B.rx,b9,a9,a8,b9,b9,B.E),b9,34,b9,new A.al(5,0,5,0),b9,b9,b9)],c))}b.push(A.K(b9,A.cl(new A.fU(A.bR(b9,new A.dp(c5,new A.bs(new A.al(12,0,12,0),A.bk(B.f,A.b4(a6,B.n,B.t,B.V),B.T,b9),b9),b9,b9),B.J,!1,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,b9,a0,b9,b9,b9),b9),p*a),50,b9,530,b9,175,165))}if(r&&!b8.a.e&&!b8.u6){if(b8.k3==="new"){p=B.o8.h(0,b8.k2)
-p="\uc0c8 \ub9d0("+(p==null?"":p)+")\uc744 \ube48\uc790\ub9ac\ub85c \ub04c\uc5b4 \ub193\uc73c\uc138\uc694\n\ub2e4\ub978 \ub9d0 \uc790\ub9ac\ub294 \ubc14\uafc0 \uc218 \uc5c6\uc5b4\uc694"}else p="\ub9d0\uc744 \ub04c\uc5b4 \uc790\ub9ac\ub97c \uc815\ud558\uc138\uc694\n\uc5ec\uae30\uc11c \uc815\ud55c \uc790\ub9ac\ub85c \ubaa8\ub4e0 \uc2f8\uc6c0\uc744 \uc2dc\uc791\ud574\uc694"
+p="\uc0c8 \ub9d0("+(p==null?"":p)+")\uc744 \ube48\uc790\ub9ac\ub85c \ub04c\uc5b4 \ub193\uc73c\uc138\uc694\n\ub2e4\ub978 \ub9d0 \uc790\ub9ac\ub294 \ubc14\uafc0 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4"}else p="\ub9d0\uc744 \ub04c\uc5b4 \uc790\ub9ac\ub97c \uc815\ud558\uc138\uc694\n\uc5ec\uae30\uc11c \uc815\ud55c \uc790\ub9ac\ub85c \ubaa8\ub4e0 \uc2f8\uc6c0\uc744 \uc2dc\uc791\ud569\ub2c8\ub2e4"
 b.push(A.K(b9,A.bo(A.er(p,B.o,B.t_,B.R,A.Y("play._PlayState.build.2",30,!1),8),!0,b9),b9,b9,0,0,l.b+174*m,b9))}p=b8.a
 if(p.e){a=b8.gjY()
 p=p.f?"\uc774\uc804":"\ub2eb\uae30"
@@ -103364,7 +103364,7 @@ s=n.y
 s===$&&A.b()
 r=B.b.y0(s.Q,new A.aI9(n,a),new A.aIa(n))
 q=n.y.aER(n.z,r)
-if(q.a<0){n.h2("\ub418\uc0b4\ub9b4 \uc790\ub9ac\uac00 \uc5c6\uc5b4\uc694")
+if(q.a<0){n.h2("\ub418\uc0b4\ub9b4 \uc790\ub9ac\uac00 \uc5c6\uc2b5\ub2c8\ub2e4")
 return}n.A=!1
 n.bq=""
 n.y.ji(n.z)
@@ -103402,14 +103402,14 @@ s=A.aD("assets/ui/stat_lost.png",B.f,h,B.z,54,64)
 r=k?"\uae30\uc0ac \ud68c\uc0dd":"\uc783\uc740 \ub9d0 "+i.y.Q.length
 q=t.p
 r=A.b4(A.a([s,B.dg,A.C(r,h,h,h,A.L(h,h,B.D,h,h,h,h,h,h,h,h,A.Y("play._PlayState._lostOverlay.6",40,!0),h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)],q),B.n,B.ao,B.C)
-s=k?"\ub418\uc0b4\ub9b4 \ub9d0\uc744 \ud558\ub098 \uace0\ub974\uc138\uc694":"\uc774\ubc88 \ud310\uc5d0\uc11c \uc4f0\ub7ec\uc9c4 \ub0b4 \ub9d0\uc774\uc5d0\uc694"
+s=k?"\ub418\uc0b4\ub9b4 \ub9d0\uc744 \ud558\ub098 \uace0\ub974\uc138\uc694":"\uc774\ubc88 \ud310\uc5d0\uc11c \uc4f0\ub7ec\uc9c4 \ub0b4 \ub9d0\uc785\ub2c8\ub2e4"
 n=A.Y("play._PlayState._lostOverlay.7",26,!0)
 n=A.C(s,h,h,h,A.L(h,h,A.aF(4291343498),h,h,h,h,h,h,h,h,n,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
 s=l.length
 if(s===0){s=A.Y("play._PlayState._lostOverlay.8",28,!0)
-s=A.aS(A.C("\uc544\uc9c1 \uc783\uc740 \ub9d0\uc774 \uc5c6\uc5b4\uc694",h,h,h,A.L(h,h,A.aF(4291409303),h,h,h,h,h,h,h,h,s,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),h,h)}else s=A.aj2(h,new A.aG7(new A.aGa(i,g,k),l),s,h,B.aB,h,B.ar,new A.aG8())
+s=A.aS(A.C("\uc544\uc9c1 \uc783\uc740 \ub9d0\uc774 \uc5c6\uc2b5\ub2c8\ub2e4",h,h,h,A.L(h,h,A.aF(4291409303),h,h,h,h,h,h,h,h,s,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),h,h)}else s=A.aj2(h,new A.aG7(new A.aGa(i,g,k),l),s,h,B.aB,h,B.ar,new A.aG8())
 s=A.hv(s,1)
-m=k?"\uace0\ub978 \ub9d0\uc740 \ud310\uc73c\ub85c \ub3cc\uc544\uc640 \uc790\ub9ac\ub97c \uc815\ud574\uc694":"\uc783\uc740 \ub9d0\uc740 '\uae30\uc0ac \ud68c\uc0dd' \uce74\ub4dc\ub85c\ub9cc \ub3cc\uc544\uc640\uc694"
+m=k?"\uace0\ub978 \ub9d0\uc740 \ud310\uc73c\ub85c \ub3cc\uc544\uc640 \uc790\ub9ac\ub97c \uc815\ud569\ub2c8\ub2e4":"\uc783\uc740 \ub9d0\uc740 '\uae30\uc0ac \ud68c\uc0dd' \uce74\ub4dc\ub85c\ub9cc \ub3cc\uc544\uc635\ub2c8\ub2e4"
 j=A.Y("play._PlayState._lostOverlay.9",26,!0)
 j=A.C(m,h,h,h,A.L(h,h,A.aF(4290750332),h,h,h,h,h,h,h,h,j,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
 m=k?"\uce74\ub4dc \ub2e4\uc2dc \uace0\ub974\uae30":"\ub2eb\uae30"
@@ -103484,7 +103484,7 @@ break A}if("clear"===r){n=B.Pi
 break A}if("march"===r){n=B.Of
 break A}n=B.Nh
 break A}q=b*0.5
-return A.bo(A.bn(A.ah(B.f,A.a([B.a6W,new A.bs(new A.al(q,0,q,0),A.rY(A.bk(B.f,A.C(p,o,o,o,A.L(o,o,n,o,o,o,o,o,o,o,o,a,o,o,o,o,1.1,!0,o,o,o,o,o,o,o,o),o,o,o),B.T,new A.ce(p,t.kK)),B.U,A.wN(),new A.aGT()),o)],t.p),B.m,B.u),b,c),!0,o)},
+return A.bo(A.bn(A.ah(B.f,A.a([B.a6V,new A.bs(new A.al(q,0,q,0),A.rY(A.bk(B.f,A.C(p,o,o,o,A.L(o,o,n,o,o,o,o,o,o,o,o,a,o,o,o,o,1.1,!0,o,o,o,o,o,o,o,o),o,o,o),B.T,new A.ce(p,t.kK)),B.U,A.wN(),new A.aGT()),o)],t.p),B.m,B.u),b,c),!0,o)},
 au9(){return this.a_e(24,40,200)},
 SW(a){var s
 if(!a)s="\uad70\uc601 \ubc30\uce58"
@@ -103516,7 +103516,7 @@ j=!1
 if(m.ges())if(!m.a.e)if(!$.aI.n(0,"off"))if(!$.aI.n(0,"again")){j=$.bx
 j=!J.c(j.h(0,"1"),!0)}else j=!0
 if(!(j&&m.ki))B.b.F(k,A.a([A.as(m.aq4(),B.hM),i],s))
-if(m.bD>=1)k.push(B.a6X)
+if(m.bD>=1)k.push(B.a6W)
 return A.aN(0,A.ff(A.ah(B.p,k,B.m,B.u),B.Q2,!0),l)},
 aq4(){var s,r,q=null,p=A.b3x(this.bD),o=p.a
 A:{if("ad"===o){s=A.aD("assets/ui/ad_icon.png",B.f,q,B.z,44,44)
@@ -103633,14 +103633,14 @@ h=o+h+"_"+l+".png"}h=A.c7(h,B.f,e,e,e,B.G,B.P,!1,124,e,124)
 g=B.o8.h(0,l)
 if(g==null)g=n.a
 f=A.Y("play._PlayState._promoteOverlay.1",38,!0)
-c.push(new A.c5(72+m.a*198,490,e,e,180,270,A.bR(e,A.b1(e,A.bH(A.a([h,B.fn,A.C(g,e,e,e,new A.I(!0,B.R,e,e,e,e,f,e,e,e,e,e,1.1,e,e,e,e,e,e,e,e,e,e,e,e,e),e,e,B.j)],d),B.n,B.ao,B.C),B.k,e,e,new A.an(e,k,new A.cW(j,j,j,j),new A.cr(i,i,i,i),e,e,B.E),e,e,e,e,e,e,e),B.J,!1,e,e,e,e,e,e,e,e,e,e,e,e,e,new A.aGx(n,this),e,e,e),e))}return this.od("pop_promote",B.Fp,"\uc5b4\ub290 \ubcd1\uacfc\ub85c \uc2b9\uc9c4\ud560\uae4c\uc694?",c)},
+c.push(new A.c5(72+m.a*198,490,e,e,180,270,A.bR(e,A.b1(e,A.bH(A.a([h,B.fn,A.C(g,e,e,e,new A.I(!0,B.R,e,e,e,e,f,e,e,e,e,e,1.1,e,e,e,e,e,e,e,e,e,e,e,e,e),e,e,B.j)],d),B.n,B.ao,B.C),B.k,e,e,new A.an(e,k,new A.cW(j,j,j,j),new A.cr(i,i,i,i),e,e,B.E),e,e,e,e,e,e,e),B.J,!1,e,e,e,e,e,e,e,e,e,e,e,e,e,new A.aGx(n,this),e,e,e),e))}return this.od("pop_promote",B.Fp,"\uc5b4\ub290 \ubcd1\uacfc\ub85c \uc2b9\uc9c4\ud558\uaca0\uc2b5\ub2c8\uae4c?",c)},
 am4(){var s=null
-return this.od("pop_itemmax",B.FK,"\uc544\uc774\ud15c\uc740 \ucd5c\ub300 99\uac1c\uae4c\uc9c0\n\ubcf4\uc720\ud560 \uc218 \uc788\uc5b4\uc694.",A.a([A.K(s,A.dh("\ud655\uc778",36,90,new A.aG1(this),"btn_main",350),s,s,185,s,650,s)],t.p))},
+return this.od("pop_itemmax",B.FK,"\uc544\uc774\ud15c\uc740 \ucd5c\ub300 99\uac1c\uae4c\uc9c0\n\ubcf4\uc720\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",A.a([A.K(s,A.dh("\ud655\uc778",36,90,new A.aG1(this),"btn_main",350),s,s,185,s,650,s)],t.p))},
 aqE(){var s=null
-return this.od("pop_saved",B.FN,"\uad70\uc601 \ubc30\uce58\ub97c \uc800\uc7a5\ud588\uc5b4\uc694.",A.a([A.K(s,A.dh("\ud655\uc778",36,90,new A.aGA(this),"btn_main",350),s,s,185,s,630,s)],t.p))},
+return this.od("pop_saved",B.FN,"\uad70\uc601 \ubc30\uce58\ub97c \uc800\uc7a5\ud588\uc2b5\ub2c8\ub2e4.",A.a([A.K(s,A.dh("\ud655\uc778",36,90,new A.aGA(this),"btn_main",350),s,s,185,s,630,s)],t.p))},
 aoJ(){var s=this,r=null
 return s.od("pop_pause",B.FP,"\uc77c\uc2dc \uba48\ucda4",A.a([A.K(r,A.dh("\uacc4\uc18d\ud558\uae30",A.Y("play._PlayState._pauseOverlay.3",42,!0),120,new A.aGp(s),"btn_main",460),r,r,130,r,480,r),A.K(r,A.dh("\uc124\uc815",A.Y("play._PlayState._pauseOverlay.1",36,!0),104,new A.aGn(s),"btn_corner",460),r,r,130,r,628,r),A.K(r,A.dh("\ub098\uac00\uae30",A.Y("play._PlayState._pauseOverlay.2",36,!0),104,new A.aGo(s),"btn_sub",460),r,r,130,r,764,r)],t.p))},
-ai9(){var s=this,r=null,q=s.a.d?"\ub098\uac00\uba74 \uc774 \ud310\uc774 \ub05d\ub098\uc694.\n\ub098\uac08\uae4c\uc694?":"\ub098\uac00\uba74 \uc2a4\ud14c\uc774\uc9c0\uac00 \ub05d\ub098\uc694.\n\ub098\uac08\uae4c\uc694?"
+ai9(){var s=this,r=null,q=s.a.d?"\ub098\uac00\uba74 \uc774 \ud310\uc774 \ub05d\ub0a9\ub2c8\ub2e4.\n\ub098\uac00\uaca0\uc2b5\ub2c8\uae4c?":"\ub098\uac00\uba74 \uc2a4\ud14c\uc774\uc9c0\uac00 \ub05d\ub0a9\ub2c8\ub2e4.\n\ub098\uac00\uaca0\uc2b5\ub2c8\uae4c?"
 return s.od("pop_giveup",B.FL,q,A.a([A.K(r,A.dh("\ub098\uac00\uae30",34,92,s.gaBp(),"btn_sub",210),r,r,104,r,656,r),A.K(r,A.dh("\uacc4\uc18d\ud558\uae30",36,92,new A.aFX(s),"btn_main",286),r,r,330,r,656,r)],t.p))},
 Xq(a,b,c,d,e,a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=Date.now()<$.bY||h.c3,f=h.x2
 if(f==null)f=B.ab0
@@ -104917,7 +104917,7 @@ h=l+52
 m=m.b
 b=m+-21
 b6=A.ei(new A.f(h,b),new A.f(l+-52,m+21),b5.b)
-for(m=[B.a8Y,B.a8K,B.a8C],l=b6.a,a=b6.b,a0=0;a0<3;++a0){a2=m[a0]
+for(m=[B.a8Y,B.a8J,B.a8C],l=b6.a,a=b6.b,a0=0;a0<3;++a0){a2=m[a0]
 b7=a2.b
 $.S()
 b8=new A.aE(B.v,B.w,B.A,B.B,B.x)
@@ -105784,7 +105784,7 @@ e=B.c.R((s-1.5)/0.4,0,1)
 k=new A.aCP(g,s,b.b)
 d=b.c
 c=t.p
-m=A.a([B.a77,A.aN(0,A.r9(A.du(B.qa,A.aD(a2.a.gFz(),B.f,a,B.as,a,a),1.28-0.2*p),new A.f(n*12*o,m*9*o)),a),B.a7_,A.aN(0,A.dD(a,a,a,new A.a11(B.c.R(s-0.1,0,3.4),d,B.a4Z,a),B.O),a)],c)
+m=A.a([B.a76,A.aN(0,A.r9(A.du(B.qa,A.aD(a2.a.gFz(),B.f,a,B.as,a,a),1.28-0.2*p),new A.f(n*12*o,m*9*o)),a),B.a6Z,A.aN(0,A.dD(a,a,a,new A.a11(B.c.R(s-0.1,0,3.4),d,B.a4Z,a),B.O),a)],c)
 if(l>0&&j<1)m.push(A.aN(0,A.dD(a,a,a,new A.a4G(l,j,B.os,620,a),B.O),a))
 a2=B.c.R(h,0,1)
 m.push(A.K(a,A.cl(A.du(B.f,A.bn(A.ah(B.p,A.a([k.$1(!0),k.$1(!1)],c),B.m,B.u),190,190),0.4+0.6*h),a2),a,a,265,a,785+40*(1-h),a))
@@ -105890,7 +105890,7 @@ c.delete()}},
 cv(a){return a.b!==this.b}}
 A.a4G.prototype={
 ao(a,b){var s,r,q,p,o,n,m,l,k,j,i=this,h=i.d,g=i.e,f=-g,e=h.M(0,new A.f(g,f*0.4)),d=A.ei(e,h.M(0,new A.f(f,g*0.4)),i.b)
-for(h=[B.a8Q,B.a8N,B.a8D],g=a.a,f=e.a,s=e.b,r=d.a,q=d.b,p=i.c,o=1-p,p=1-0.7*p,n=0;n<3;++n){m=h[n]
+for(h=[B.a8P,B.a8M,B.a8D],g=a.a,f=e.a,s=e.b,r=d.a,q=d.b,p=i.c,o=1-p,p=1-0.7*p,n=0;n<3;++n){m=h[n]
 l=m.b
 $.S()
 k=new A.aE(B.v,B.w,B.A,B.B,B.x)
@@ -105911,7 +105911,7 @@ this.wI()},
 wI(){var s=0,r=A.w(t.H),q,p=this,o,n,m,l,k,j,i,h,g,f
 var $async$wI=A.r(function(a,b){if(a===1)return A.t(b,r)
 for(;;)switch(s){case 0:g=p.a.c
-f=B.b.n(B.hg,g)
+f=B.b.n(B.hh,g)
 if(!f){o=Date.now()
 n=$.bY
 m=$.bI
@@ -105940,7 +105940,7 @@ break}p.N(new A.aFe(p))
 A.ag("card_tick_a",0,0.8+0.1*B.h.R(B.h.bj(p.a.d,80),0,2))
 case 1:return A.u(q,r)}})
 return A.v($async$wI,r)},
-G(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.a.c,c=B.b.n(B.hg,d),b=B.Al.h(0,d)
+G(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.a.c,c=B.b.n(B.hh,d),b=B.Al.h(0,d)
 if(b==null)b=2
 s=f.a
 r=s.e
@@ -105984,7 +105984,7 @@ l=c?280:331
 j=f.a.f
 if(c)h="assets/ui/gem_item.png"
 else{h=B.a2l.h(0,b)
-h.toString}g=A.a([n,m,B.a78,k,q,A.K(e,A.aD(h,B.f,e,B.z,e,e),26,e,51.25,e,l+(j-458.28),125.49999999999999)],g)
+h.toString}g=A.a([n,m,B.a77,k,q,A.K(e,A.aD(h,B.f,e,B.z,e,e),26,e,51.25,e,l+(j-458.28),125.49999999999999)],g)
 q=f.a
 if(c){q=q.f
 n=B.a24.h(0,d)
@@ -106370,11 +106370,11 @@ for(s=a.length,r=0;r<a.length;a.length===s||(0,A.x)(a),++r)q.push(new A.co(136,n
 return A.b1S(A.b2U(q,22,30),null)},
 apw(){var s,r=null,q=$.ot||Date.now()<$.bY,p=t.p,o=A.a([A.hv(this.UX(A.bau()),1)],p)
 if(!q){s=A.Y("profile_dialog._ProfileDialogState._vipTab.1",26,!0)
-p=A.a([A.C("VIP \ub97c \ucc98\uc74c \uad6c\ub3c5\ud558\uba74 \uae08\uc7a5 \ucd08\uc0c1 7\uc7a5\uc774 \uc601\uad6c\ub85c \uc5f4\ub824\uc694.\n\uad6c\ub3c5\uc774 \ub05d\ub098\ub3c4 \uacc4\uc18d \uc4f8 \uc218 \uc788\uc5b4\uc694.",r,r,r,A.L(r,r,A.aF(4294173632),r,r,r,r,r,r,r,r,s,r,r,r,r,1.4,!0,r,r,r,r,r,r,r,r),B.o,r,B.j),B.i5],p)
+p=A.a([A.C("VIP \ub97c \ucc98\uc74c \uad6c\ub3c5\ud558\uba74 \uae08\uc7a5 \ucd08\uc0c1 7\uc7a5\uc774 \uc601\uad6c\ub85c \uc5f4\ub9bd\ub2c8\ub2e4.\n\uad6c\ub3c5\uc774 \ub05d\ub098\ub3c4 \uacc4\uc18d \uc4f8 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",r,r,r,A.L(r,r,A.aF(4294173632),r,r,r,r,r,r,r,r,s,r,r,r,r,1.4,!0,r,r,r,r,r,r,r,r),B.o,r,B.j),B.i5],p)
 p.push(A.bn(A.bp("btn_price",r,r,new A.aJk(this),"VIP \ubcf4\uae30",B.f,r,0.42),70,260))
 B.b.F(o,p)}return A.bH(o,B.n,B.t,B.C)},
 apd(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,c=null,b=t.p,a=A.a([],b)
-for(s=0;s<8;++s){r=B.hf[s]
+for(s=0;s<8;++s){r=B.hg[s]
 q=new A.af(12,12)
 p=new A.ba(B.MY,1.5,B.L,-1)
 o=r.a
@@ -106387,7 +106387,7 @@ n=!n
 l=!0
 if(n)if(!B.b.n($.qO,"pieces:"+o))if(o==="gold_dragon")l=$.ot||Date.now()<$.bY
 else l=!1
-if(!l){l=o==="gold_dragon"?"VIP \uccab \uad6c\ub3c5 \uc2dc \uc5f4\ub824\uc694 \u203a":"\uc0c1\uc810\uc5d0\uc11c \uc0ac\uba74 \uc5f4\ub824\uc694 \u203a"
+if(!l){l=o==="gold_dragon"?"VIP \uccab \uad6c\ub3c5 \uc2dc \uc5f4\ub9bd\ub2c8\ub2e4 \u203a":"\uc0c1\uc810\uc5d0\uc11c \uc0ac\uba74 \uc5f4\ub9bd\ub2c8\ub2e4 \u203a"
 k=A.Y("profile_dialog._ProfileDialogState._pieceTab.2",24,!0)
 j=A.aF(4293439600)
 m.push(A.bR(B.W,A.C(l,c,c,c,new A.I(!0,j,c,c,c,c,k,c,c,c,c,c,1.2,c,c,c,c,c,c,c,c,c,c,c,c,c),c,c,B.j),B.J,!1,c,c,c,c,c,c,c,c,c,c,c,c,c,new A.aJh(d,r),c,c,c))}m=A.b4(m,B.n,B.t,B.C)
@@ -106452,7 +106452,7 @@ A.mo(!1,!1)},
 m(){$.C7().L(this.gWV())
 this.aw()},
 apB(){if(this.c!=null)this.N(new A.aJx())},
-G(a){var s,r,q,p=null,o=A.a([B.a6V],t.p)
+G(a){var s,r,q,p=null,o=A.a([B.a6U],t.p)
 B.b.F(o,A.aXM(p,"ranking","\ubb34\ud55c \ubaa8\ub4dc \ub7ad\ud0b9"))
 o.push(A.as(A.aS(A.bk(B.f,A.er("\ubaa8\ub4e0 \uc7a5\uc218\uc758 \ucd5c\uace0 \uc6e8\uc774\ube0c",B.o,B.I,B.R,A.Y("ranking._RankingScreenState.build.1",26,!1),5),B.z,p),p,p),B.FU))
 for(s=[-1,1],r=0;r<2;++r){q=s[r]<0?20:670
@@ -106476,7 +106476,7 @@ n=r.length===0
 m=n?"\ub2c9\ub124\uc784 \uc5c6\uc74c":r
 l=A.Y(u.M,32,!1)
 m=A.C(m,g,g,g,A.L(g,g,n?B.Pl:B.R,g,g,g,g,g,g,g,g,l,g,g,g,g,1.2,!0,g,g,g,g,g,g,g,g),g,g,g)
-if(s<=0)l="\uc544\uc9c1 \ubb34\ud55c \ubaa8\ub4dc \uae30\ub85d\uc774 \uc5c6\uc5b4\uc694"
+if(s<=0)l="\uc544\uc9c1 \ubb34\ud55c \ubaa8\ub4dc \uae30\ub85d\uc774 \uc5c6\uc2b5\ub2c8\ub2e4"
 else{l=$.ij
 k=$.he
 k=k.length===0?0:A.aV(B.b.gX(k).h(0,f))
@@ -106497,13 +106497,13 @@ l=A.wv()
 m=q.length!==0
 i=m?36:0
 h=$.mp.length
-if(h===0){if(!$.uK)h="\uc804\uccb4 \ub7ad\ud0b9\uc740\n\uc548\ub4dc\ub85c\uc774\ub4dc \uc571\uacfc \uc6f9\uc5d0\uc11c \ubcfc \uc218 \uc788\uc5b4\uc694"
-else h=$.yR===0?"\ub7ad\ud0b9\uc744 \ubc1b\ub294 \uc911\uc774\uc5d0\uc694\n\uc778\ud130\ub137 \uc5f0\uacb0\uc744 \ud655\uc778\ud574 \uc8fc\uc138\uc694":"\uc544\uc9c1 \ub7ad\ud0b9\uc5d0 \uc624\ub978 \uc7a5\uc218\uac00 \uc5c6\uc5b4\uc694\n\uccab \ubc88\uc9f8 \uc8fc\uc778\uacf5\uc774 \ub418\uc5b4 \ubcf4\uc138\uc694"
+if(h===0){if(!$.uK)h="\uc804\uccb4 \ub7ad\ud0b9\uc740\n\uc548\ub4dc\ub85c\uc774\ub4dc \uc571\uacfc \uc6f9\uc5d0\uc11c \ubcfc \uc218 \uc788\uc2b5\ub2c8\ub2e4"
+else h=$.yR===0?"\ub7ad\ud0b9\uc744 \ubc1b\ub294 \uc911\uc785\ub2c8\ub2e4\n\uc778\ud130\ub137 \uc5f0\uacb0\uc744 \ud655\uc778\ud574 \uc8fc\uc2ed\uc2dc\uc624":"\uc544\uc9c1 \ub7ad\ud0b9\uc5d0 \uc624\ub978 \uc7a5\uc218\uac00 \uc5c6\uc2b5\ub2c8\ub2e4\n\uccab \ubc88\uc9f8 \uc8fc\uc778\uacf5\uc774 \ub418\uc5b4 \ubcf4\uc2ed\uc2dc\uc624"
 h=A.aS(A.C(h,g,g,g,A.L(g,g,B.R,g,g,g,g,g,g,g,g,A.Y("ranking._RankingScreenState._serverView.4",28,!1),g,g,g,g,1.5,!0,g,g,g,g,g,g,g,g),B.o,g,g),g,g)}else h=A.aUY(g,new A.aJw(this),h,B.Sn)
 k=A.a([o,A.K(g,A.b1(g,h,B.k,g,g,g,g,g,g,g,g,g,g),l.d-l.b-156-i,g,p.a,g,d.b+156,n.c-n.a)],k)
 if(m){d=A.wv()
 p=A.Y("ranking._RankingScreenState._serverView.8",24,!1)
-k.push(A.K(g,A.aS(A.C("\ub7ad\ud0b9\uc740 6\uc2dc\uac04\ub9c8\ub2e4 \uc0c8\ub85c \ubc1b\uc544\uc694 \xb7 \ub9c8\uc9c0\ub9c9 "+q,g,g,g,A.L(g,g,A.aF(e),g,g,g,g,g,g,g,g,p,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),g,g),g,g,0,0,d.d-32,g))}return k},
+k.push(A.K(g,A.aS(A.C("\ub7ad\ud0b9\uc740 6\uc2dc\uac04\ub9c8\ub2e4 \uc0c8\ub85c \ubc1b\uc2b5\ub2c8\ub2e4 \xb7 \ub9c8\uc9c0\ub9c9 "+q,g,g,g,A.L(g,g,A.aF(e),g,g,g,g,g,g,g,g,p,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),g,g),g,g,0,0,d.d-32,g))}return k},
 apA(a){var s=$.mp[a].h(0,"wave"),r=a
 for(;;){if(!(r>0&&J.c($.mp[r-1].h(0,"wave"),s)))break;--r}return r+1}}
 A.aJx.prototype={
@@ -106562,8 +106562,8 @@ s=1
 break}p.N(new A.aEI(p,o))
 case 1:return A.u(q,r)}})
 return A.v($async$wv,r)},
-G(a){var s,r=this,q=null,p=A.C("\ub2c9\ub124\uc784",q,q,q,A.L(q,q,B.D,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.1",40,!1),q,q,q,q,1.2,!0,q,q,q,q,q,q,q,q),q,q,q),o=A.C("\ub7ad\ud0b9\uc5d0 \ubcf4\uc774\ub294 \uc774\ub984\uc774\uc5d0\uc694\n2~8 \uae00\uc790, \ud55c\uae00\xb7\uc601\uc5b4\xb7\uc22b\uc790",q,q,q,A.L(q,q,B.I,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.2",26,!1),q,q,q,q,1.4,!0,q,q,q,q,q,q,q,q),B.o,q,q),n=A.bL(B.bv,2),m=A.bz(8),l=A.L(q,q,B.I,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.3",34,!1),q,q,q,q,q,!0,q,q,q,q,q,q,q,q),k=A.Y("ranking._NickDialogState.build.4",28,!1)
-k=A.b_R(q,B.pZ,q,q,q,q,"",q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.L(q,q,A.aF(4286213722),q,q,q,q,q,q,q,q,k,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),"\uc774\ub984\uc744 \uc801\uc5b4 \uc8fc\uc138\uc694",q,q,q,q,q,q,q,q,q,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q)
+G(a){var s,r=this,q=null,p=A.C("\ub2c9\ub124\uc784",q,q,q,A.L(q,q,B.D,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.1",40,!1),q,q,q,q,1.2,!0,q,q,q,q,q,q,q,q),q,q,q),o=A.C("\ub7ad\ud0b9\uc5d0 \ubcf4\uc774\ub294 \uc774\ub984\uc785\ub2c8\ub2e4\n2~8 \uae00\uc790, \ud55c\uae00\xb7\uc601\uc5b4\xb7\uc22b\uc790",q,q,q,A.L(q,q,B.I,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.2",26,!1),q,q,q,q,1.4,!0,q,q,q,q,q,q,q,q),B.o,q,q),n=A.bL(B.bv,2),m=A.bz(8),l=A.L(q,q,B.I,q,q,q,q,q,q,q,q,A.Y("ranking._NickDialogState.build.3",34,!1),q,q,q,q,q,!0,q,q,q,q,q,q,q,q),k=A.Y("ranking._NickDialogState.build.4",28,!1)
+k=A.b_R(q,B.pZ,q,q,q,q,"",q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,A.L(q,q,A.aF(4286213722),q,q,q,q,q,q,q,q,k,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),"\uc774\ub984\uc744 \uc801\uc5b4 \uc8fc\uc2ed\uc2dc\uc624",q,q,q,q,q,q,q,q,q,!0,!0,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q)
 s=t.p
 m=A.a([p,B.i5,o,B.l3,A.b1(q,new A.IM(r.d,k,B.afh,l,B.o,!0,B.adM,B.adN,8,new A.aEJ(r),B.D,!0,q),B.k,q,q,new A.an(B.iM,q,n,m,q,q,B.E),q,q,q,B.ty,q,q,q)],s)
 p=r.e
@@ -106724,13 +106724,13 @@ break A}if("restore"===p){s=q.r
 r=s?"\ud655\uc778 \uc911\u2026":"\uad6c\ub9e4 \ubcf5\uc6d0\ud558\uae30"
 r=A.dh(r,34,104,s?null:q.gaqf(),"btn_corner",560)
 s=q.e
-s=A.bH(A.a([r,q.mS(s.length===0?"\ub2e4\uc2dc \uc124\uce58\ud588\uc744 \ub54c \uc785\ubb38 \ud328\ud0a4\uc9c0\xb7VIP \uac19\uc740 \uc0c1\ud488\uc744 \ub418\ucc3e\uc544\uc694.":s),q.mS("\uacb0\uc81c\ud55c \uc0c1\ud488\uc740 \uad00\ub828 \ubc95\uc5d0 \ub530\ub77c 7\uc77c \uc548\uc5d0 \uc4f0\uc9c0 \uc54a\uc558\uc744 \ub54c \ud658\ubd88(\uccad\uc57d\ucca0\ud68c)\ud560 \uc218 \uc788\uc5b4\uc694. \ud658\ubd88\uc740 \uad6c\uae00 \ud50c\ub808\uc774\xb7\uc571\uc2a4\ud1a0\uc5b4\uc5d0\uc11c \uc2e0\uccad\ud574\uc694.")],t.p),B.n,B.t,B.C)
+s=A.bH(A.a([r,q.mS(s.length===0?"\ub2e4\uc2dc \uc124\uce58\ud588\uc744 \ub54c \uc785\ubb38 \ud328\ud0a4\uc9c0\xb7VIP \uac19\uc740 \uc0c1\ud488\uc744 \ub418\ucc3e\uc2b5\ub2c8\ub2e4.":s),q.mS("\uacb0\uc81c\ud55c \uc0c1\ud488\uc740 \uad00\ub828 \ubc95\uc5d0 \ub530\ub77c 7\uc77c \uc548\uc5d0 \uc4f0\uc9c0 \uc54a\uc558\uc744 \ub54c \ud658\ubd88(\uccad\uc57d\ucca0\ud68c)\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ud658\ubd88\uc740 \uad6c\uae00 \ud50c\ub808\uc774\xb7\uc571\uc2a4\ud1a0\uc5b4\uc5d0\uc11c \uc2e0\uccad\ud569\ub2c8\ub2e4.")],t.p),B.n,B.t,B.C)
 break A}if("guide"===p){s=q.aid()
 break A}if("support"===p){s=q.as8()
 break A}if("dev"===p){s=q.afU()
 break A}s=q.alH()
 break A}return s},
-afU(){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=t.p,e=A.a([h.mS("\uac1c\ubc1c\xb7\uc2dc\ud5d8\uc6a9\uc774\uc5d0\uc694. \uc2a4\ud1a0\uc5b4\uc5d0 \uc62c\ub9ac\ub294 \ube4c\ub4dc\uc5d0\ub294 \uc774 \ud56d\ubaa9\uc774 \uc5c6\uc5b4\uc694."),B.l3,A.C("\uc9c0\uae08 \uc5fd\uc804 "+A.f_($.cj)+" \xb7 \uae08\uc6d0\ubcf4 "+A.f_($.cm),g,g,g,A.L(g,g,B.D,g,g,g,g,g,g,g,g,A.Y("settings_dialog._SettingsState._devPage.2",28,!1),g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.fn,A.b4(A.a([h.Az("\uc5fd\uc804 +10,000",new A.aLx()),B.pq,h.Az("\uc5fd\uc804 +100,000",new A.aLy())],f),B.n,B.ao,B.C),B.cT,A.b4(A.a([h.Az("\uae08\uc6d0\ubcf4 +100",new A.aLz()),B.pq,h.Az("\uae08\uc6d0\ubcf4 +1,000",new A.aLA())],f),B.n,B.ao,B.C),B.cT,A.b4(A.a([A.dh("\uc5fd\uc804\xb7\uae08\uc6d0\ubcf4 0 \uc73c\ub85c",A.Y("settings_dialog._SettingsState._devPage.3",26,!0),80,new A.aLB(h),"btn_sub",560)],f),B.n,B.ao,B.C),B.GU,A.C("\uc2a4\ud14c\uc774\uc9c0 \ud074\ub9ac\uc5b4: \uace0\ub978 \uad00 \uc804\uae4c\uc9c0 \uae6c \uac83\uc73c\ub85c",g,g,g,A.L(g,g,B.D,g,g,g,g,g,g,g,g,A.Y("settings_dialog._SettingsState._devPage.4",28,!1),g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.cT,h.XS(B.dy,h.w,new A.aLC(h)),B.cT],f)
+afU(){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=t.p,e=A.a([h.mS("\uac1c\ubc1c\xb7\uc2dc\ud5d8\uc6a9\uc785\ub2c8\ub2e4. \uc2a4\ud1a0\uc5b4\uc5d0 \uc62c\ub9ac\ub294 \ube4c\ub4dc\uc5d0\ub294 \uc774 \ud56d\ubaa9\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."),B.l3,A.C("\uc9c0\uae08 \uc5fd\uc804 "+A.f_($.cj)+" \xb7 \uae08\uc6d0\ubcf4 "+A.f_($.cm),g,g,g,A.L(g,g,B.D,g,g,g,g,g,g,g,g,A.Y("settings_dialog._SettingsState._devPage.2",28,!1),g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.fn,A.b4(A.a([h.Az("\uc5fd\uc804 +10,000",new A.aLx()),B.pq,h.Az("\uc5fd\uc804 +100,000",new A.aLy())],f),B.n,B.ao,B.C),B.cT,A.b4(A.a([h.Az("\uae08\uc6d0\ubcf4 +100",new A.aLz()),B.pq,h.Az("\uae08\uc6d0\ubcf4 +1,000",new A.aLA())],f),B.n,B.ao,B.C),B.cT,A.b4(A.a([A.dh("\uc5fd\uc804\xb7\uae08\uc6d0\ubcf4 0 \uc73c\ub85c",A.Y("settings_dialog._SettingsState._devPage.3",26,!0),80,new A.aLB(h),"btn_sub",560)],f),B.n,B.ao,B.C),B.GU,A.C("\uc2a4\ud14c\uc774\uc9c0 \ud074\ub9ac\uc5b4: \uace0\ub978 \uad00 \uc804\uae4c\uc9c0 \uae6c \uac83\uc73c\ub85c",g,g,g,A.L(g,g,B.D,g,g,g,g,g,g,g,g,A.Y("settings_dialog._SettingsState._devPage.4",28,!1),g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.cT,h.XS(B.dy,h.w,new A.aLC(h)),B.cT],f)
 for(s=t.S,r=0;r<2;++r){q=B.a_Y[r]
 p=A.a([],f)
 for(o=A.jy(q,0,s),n=J.aP(o.a),o=o.b,m=new A.ig(n,o);m.q();){l={}
@@ -106742,11 +106742,11 @@ l.a=j
 i=A.a([],f)
 if(k.a>0)i.push(B.dg)
 i.push(new A.kS(1,B.d5,new A.co(g,76,new A.kh("btn_corner",""+j+"\uad00",g,new A.aLD(l,h),0.36,g,g,B.f,g),g),g))
-B.b.F(p,i)}B.b.F(e,A.a([A.b4(p,B.n,B.t,B.C),B.dH],f))}e.push(h.mS("\uc608: \ubcf4\ud1b5 \xb7 5\uad00 \u2192 \uc26c\uc6c0 10\uad00 \ubaa8\ub450\uc640 \ubcf4\ud1b5 1~4\uad00\uc744 \uae6c \uac83\uc73c\ub85c, \ubcf4\ud1b5 5\uad00\ubd80\ud130 \ud560 \uc218 \uc788\uc5b4\uc694. \uadf8 \uc704 \uae30\ub85d\uc740 \uc9c0\uc6cc\uc694."))
+B.b.F(p,i)}B.b.F(e,A.a([A.b4(p,B.n,B.t,B.C),B.dH],f))}e.push(h.mS("\uc608: \ubcf4\ud1b5 \xb7 5\uad00 \u2192 \uc26c\uc6c0 10\uad00 \ubaa8\ub450\uc640 \ubcf4\ud1b5 1~4\uad00\uc744 \uae6c \uac83\uc73c\ub85c, \ubcf4\ud1b5 5\uad00\ubd80\ud130 \ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uadf8 \uc704 \uae30\ub85d\uc740 \uc9c0\uc6c1\ub2c8\ub2e4."))
 f=h.x
 if(f.length!==0)e.push(new A.bs(B.tx,A.C(f,g,g,g,A.L(g,g,B.D,g,g,g,g,g,g,g,g,A.Y("settings_dialog._SettingsState._devPage.6",26,!1),g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),g))
 e.push(B.GU)
-e.push(h.mS("\uacc4\uc815 \ucd08\uae30\ud654: \uae6c \uc2a4\ud14c\uc774\uc9c0, \uc5fd\uc804\xb7\uae08\uc6d0\ubcf4\xb7\uacbd\ud5d8\uce58, \ub9d0\uacfc \uc544\uc774\ud15c, \uafb8\ubbf8\uae30, \uad6c\ub9e4(VIP \ud3ec\ud568)\xb7\uad11\uace0 \uae30\ub85d\uc744 \ucc98\uc74c \uc124\uce58\ud55c \uc0c1\ud0dc\ub85c \ub418\ub3cc\ub824\uc694. \uae00\uc790 \ud06c\uae30\xb7\uc18c\ub9ac \uc124\uc815\uc740 \uadf8\ub300\ub85c\uc608\uc694."))
+e.push(h.mS("\uacc4\uc815 \ucd08\uae30\ud654: \uae6c \uc2a4\ud14c\uc774\uc9c0, \uc5fd\uc804\xb7\uae08\uc6d0\ubcf4\xb7\uacbd\ud5d8\uce58, \ub9d0\uacfc \uc544\uc774\ud15c, \uafb8\ubbf8\uae30, \uad6c\ub9e4(VIP \ud3ec\ud568)\xb7\uad11\uace0 \uae30\ub85d\uc744 \ucc98\uc74c \uc124\uce58\ud55c \uc0c1\ud0dc\ub85c \ub418\ub3cc\ub9bd\ub2c8\ub2e4. \uae00\uc790 \ud06c\uae30\xb7\uc18c\ub9ac \uc124\uc815\uc740 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4."))
 e.push(B.l3)
 e.push(A.dh("\uacc4\uc815 \ucd08\uae30\ud654",A.Y(u.Z,34,!0),104,h.gafq(),"btn_sub",560))
 return A.bH(e,B.n,B.t,B.C)},
@@ -106826,7 +106826,7 @@ q=q?B.I:B.d0
 r.push(new A.kS(1,B.d5,A.bR(m,new A.co(m,96,new A.dp(p,new A.bs(B.SP,new A.hO(B.f,m,m,new A.nJ(B.T,B.f,A.C(o,m,m,m,new A.I(!0,q,m,m,m,m,n,m,m,m,m,m,1.1,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m),m),m),m),m,m),m),B.J,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,new A.aLO(c,s),m,m,m),m))
 B.b.F(k,r)}return A.b4(k,B.n,B.t,B.C)},
 asg(){var s=null,r=this.XS(B.vg,$.fu().a,new A.aM_(this)),q=A.bL(B.mn,2),p=A.bz(12),o=t.p
-return A.bH(A.a([r,B.l4,A.b1(s,A.bH(A.a([A.C("\ubbf8\ub9ac\ubcf4\uae30",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y(u.J,26,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),A.bn(s,8,s),A.C("\uc878  \ubcf4\uc720 2/4",s,s,s,A.L(s,s,B.eE,s,s,s,s,s,s,s,s,A.Y(u.O,30,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),A.C("\ud55c\uad70 \ucc99\ud6c4\ubcd1\uc774 \uc0b0 \uc5b4\uadc0\ub97c \ub9c9\uace0 \uc788\ub2e4.",s,s,s,A.L(s,s,B.eE,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._textPage.3",26,!1),s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s),A.C("\ucd5c\uace0 \uae30\ub85d 0 / 10 \uc6e8\uc774\ube0c \xb7 \ud3c9\uc815 \ubcf4\uc0c1 270",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._textPage.4",26,!1),s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s)],o),B.au,B.t,B.C),B.k,s,s,new A.an(B.Nd,s,q,p,s,s,B.E),s,s,s,B.h4,s,s,1/0),this.mS("\uc791\uc740 \uae00\uc790\ub97c \ud06c\uac8c \ud0a4\uc6cc\uc694. \uc81c\ubaa9\uacfc \ud070 \ubc84\ud2bc \uae00\uc790\ub294 \uadf8\ub300\ub85c\uc608\uc694.\n\ud734\ub300\ud3f0\uc758 \uae00\uc790 \ud06c\uae30 \uc124\uc815\uacfc\ub294 \ub530\ub85c \uc815\ud574\uc694.")],o),B.au,B.t,B.C)},
+return A.bH(A.a([r,B.l4,A.b1(s,A.bH(A.a([A.C("\ubbf8\ub9ac\ubcf4\uae30",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y(u.J,26,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),A.bn(s,8,s),A.C("\uc878  \ubcf4\uc720 2/4",s,s,s,A.L(s,s,B.eE,s,s,s,s,s,s,s,s,A.Y(u.O,30,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),A.C("\ud55c\uad70 \ucc99\ud6c4\ubcd1\uc774 \uc0b0 \uc5b4\uadc0\ub97c \ub9c9\uace0 \uc788\ub2e4.",s,s,s,A.L(s,s,B.eE,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._textPage.3",26,!1),s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s),A.C("\ucd5c\uace0 \uae30\ub85d 0 / 10 \uc6e8\uc774\ube0c \xb7 \ud3c9\uc815 \ubcf4\uc0c1 270",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._textPage.4",26,!1),s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s)],o),B.au,B.t,B.C),B.k,s,s,new A.an(B.Nd,s,q,p,s,s,B.E),s,s,s,B.h4,s,s,1/0),this.mS("\uc791\uc740 \uae00\uc790\ub97c \ud06c\uac8c \ud0a4\uc6c1\ub2c8\ub2e4. \uc81c\ubaa9\uacfc \ud070 \ubc84\ud2bc \uae00\uc790\ub294 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4.\n\ud734\ub300\ud3f0\uc758 \uae00\uc790 \ud06c\uae30 \uc124\uc815\uacfc\ub294 \ub530\ub85c \uc815\ud569\ub2c8\ub2e4.")],o),B.au,B.t,B.C)},
 BW(a,b){var s=null
 return A.b1(s,A.b4(A.a([A.C(a,s,s,s,A.L(s,s,B.eE,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._row.1",34,!1),s,s,s,s,1.1,!0,s,s,s,s,s,s,s,s),s,s,s),B.dI,b],t.p),B.n,B.t,B.C),B.k,s,B.qr,B.qt,s,s,s,s,s,s,s)},
 Yt(a,b){return A.bn(A.bp("tool_tile",null,null,b,a,B.f,null,0.56),84,84)},
@@ -106845,7 +106845,7 @@ o=A.b1(B.f,p,B.k,m,m,new A.an(B.cB,m,new A.cW(q,q,q,q),m,m,m,B.at),m,56,m,m,m,m,
 else{o=A.Y(u.d,28,!1)
 n=A.aF(4287396442)
 o=A.C("\uc900\ube44 \uc911",m,m,m,new A.I(!0,n,m,m,m,m,o,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m)}n=A.Y("settings_dialog._SettingsState._row.1",34,!1)
-k.push(A.b1(m,A.b4(A.a([A.C(r.b,m,m,m,new A.I(!0,B.eE,m,m,m,m,n,m,m,m,m,m,1.1,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m),B.dI,o],l),B.n,B.t,B.C),B.k,m,B.qr,B.qt,m,m,m,m,m,m,m))}k.push(this.mS("\uc9c0\uae08\uc740 \ud55c\uad6d\uc5b4\ub9cc \uc788\uc5b4\uc694."))
+k.push(A.b1(m,A.b4(A.a([A.C(r.b,m,m,m,new A.I(!0,B.eE,m,m,m,m,n,m,m,m,m,m,1.1,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m),B.dI,o],l),B.n,B.t,B.C),B.k,m,B.qr,B.qt,m,m,m,m,m,m,m))}k.push(this.mS("\uc9c0\uae08\uc740 \ud55c\uad6d\uc5b4\ub9cc \uc788\uc2b5\ub2c8\ub2e4."))
 return A.bH(k,B.n,B.t,B.C)},
 aid(){var s,r,q="again"
 if(!$.aI.n(0,"off"))if(!$.aI.n(0,q)){s=$.bx
@@ -106859,7 +106859,7 @@ s=A.dh(s,34,104,r?null:new A.aLF(this),"btn_corner",560)
 if(!$.aI.n(0,"off"))if(!$.aI.n(0,q)){r=$.bx
 r=!J.c(r.h(0,"1"),!0)}else r=!0
 else r=!1
-return A.bH(A.a([s,this.mS(r?"\uc26c\uc6c0 1\uad00\uc5d0\uc11c \uc548\ub0b4\ub97c \ud655\uc778\ud558\uc138\uc694.":"\uc548\ub0b4\ub97c \ucf1c\uace0 \uc26c\uc6c0 1\uad00\uc5d0\uc11c \ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc \ubcf4\uc138\uc694.")],t.p),B.n,B.t,B.C)},
+return A.bH(A.a([s,this.mS(r?"\uc26c\uc6c0 1\uad00\uc5d0\uc11c \uc548\ub0b4\ub97c \ud655\uc778\ud558\uc2ed\uc2dc\uc624.":"\uc548\ub0b4\ub97c \ucf1c\uace0 \uc26c\uc6c0 1\uad00\uc5d0\uc11c \ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc \ubcf4\uc2ed\uc2dc\uc624.")],t.p),B.n,B.t,B.C)},
 as8(){var s=this,r="btn_corner",q=A.a([A.dh("\ubb38\uc758\ud558\uae30 (\uba54\uc77c)",34,104,s.gamq(),r,560),B.pr,A.dh("\uac1c\uc778\uc815\ubcf4\ucc98\ub9ac\ubc29\uce68",34,104,new A.aLY(s),r,560)],t.p),p=s.f
 q.push(s.mS(p.length===0?"\ubb38\uc758 \uba54\uc77c: contact@wonderwheel.co.kr":p))
 return A.bH(q,B.n,B.t,B.C)},
@@ -106916,7 +106916,7 @@ A.aM0.prototype={
 $1(a){return a.a===this.a},
 $S:736}
 A.aM1.prototype={
-$0(){return B.a7Z},
+$0(){return B.a7X},
 $S:737}
 A.aLH.prototype={
 $0(){A.ag("button",40,1)
@@ -106971,7 +106971,7 @@ $0(){return this.b.afV(this.a.a)},
 $S:0}
 A.aLE.prototype={
 $0(){var s=this.a
-return s.x=B.dy[s.w]+" "+this.b+"\uad00\ubd80\ud130 \ud560 \uc218 \uc788\uac8c \ud588\uc5b4\uc694"},
+return s.x=B.dy[s.w]+" "+this.b+"\uad00\ubd80\ud130 \ud560 \uc218 \uc788\uac8c \ud588\uc2b5\ub2c8\ub2e4"},
 $S:0}
 A.aLr.prototype={
 $0(){this.b.$0()
@@ -106983,7 +106983,7 @@ $0(){},
 $S:0}
 A.aLu.prototype={
 $1(a){var s=null,r=t.p
-return A.aS(A.e1(!1,B.U,!0,s,new A.o1(600,s,B.je,A.bH(A.a([A.C("\uacc4\uc815\uc744 \ucd08\uae30\ud654\ud560\uae4c\uc694?",s,s,s,A.L(s,s,B.D,s,s,s,s,s,s,s,s,A.Y(u.R,38,!1),s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.fn,A.C("\ubaa8\ub4e0 \uc9c4\ud589\uacfc \uc7ac\ud654\uac00 \uc9c0\uc6cc\uc9c0\uace0 \ub418\ub3cc\ub9b4 \uc218 \uc5c6\uc5b4\uc694.",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._confirmReset.2",26,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.adt,A.b4(A.a([A.dh("\ucde8\uc18c",A.Y(u.W,34,!0),92,new A.aLs(a),"btn_sub",220),B.GT,A.dh("\ucd08\uae30\ud654",A.Y(u.Y,34,!0),92,new A.aLt(a),"btn_main",260)],r),B.n,B.ao,B.C)],r),B.n,B.t,B.V),s),B.k,s,0,s,s,s,s,s,B.b1),s,s)},
+return A.aS(A.e1(!1,B.U,!0,s,new A.o1(600,s,B.je,A.bH(A.a([A.C("\uacc4\uc815\uc744 \ucd08\uae30\ud654\ud558\uaca0\uc2b5\ub2c8\uae4c?",s,s,s,A.L(s,s,B.D,s,s,s,s,s,s,s,s,A.Y(u.R,38,!1),s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.fn,A.C("\ubaa8\ub4e0 \uc9c4\ud589\uacfc \uc7ac\ud654\uac00 \uc9c0\uc6cc\uc9c0\uace0 \ub418\ub3cc\ub9b4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",s,s,s,A.L(s,s,B.d0,s,s,s,s,s,s,s,s,A.Y("settings_dialog._SettingsState._confirmReset.2",26,!1),s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.adt,A.b4(A.a([A.dh("\ucde8\uc18c",A.Y(u.W,34,!0),92,new A.aLs(a),"btn_sub",220),B.GT,A.dh("\ucd08\uae30\ud654",A.Y(u.Y,34,!0),92,new A.aLt(a),"btn_main",260)],r),B.n,B.ao,B.C)],r),B.n,B.t,B.V),s),B.k,s,0,s,s,s,s,s,B.b1),s,s)},
 $S:738}
 A.aLs.prototype={
 $0(){return A.ci(this.a,!1).fc(!1)},
@@ -107060,10 +107060,10 @@ A.aLN.prototype={
 $0(){var s,r=this.b
 r.r=!1
 s=this.a.a
-r.e=s>0?"\uc0c1\ud488 "+s+"\uac1c\ub97c \ub418\ucc3e\uc558\uc5b4\uc694":"\ub418\ucc3e\uc744 \uad6c\ub9e4\uac00 \uc5c6\uc5b4\uc694"},
+r.e=s>0?"\uc0c1\ud488 "+s+"\uac1c\ub97c \ub418\ucc3e\uc558\uc2b5\ub2c8\ub2e4":"\ub418\ucc3e\uc744 \uad6c\ub9e4\uac00 \uc5c6\uc2b5\ub2c8\ub2e4"},
 $S:0}
 A.aLL.prototype={
-$0(){var s=this.b.gfe()==="mailto"?"\uba54\uc77c \uc571\uc744 \uc5f4 \uc218 \uc5c6\uc5b4\uc694. contact@wonderwheel.co.kr \ub85c \ubcf4\ub0b4 \uc8fc\uc138\uc694":"\uc8fc\uc18c\ub97c \uc5f4 \uc218 \uc5c6\uc5b4\uc694"
+$0(){var s=this.b.gfe()==="mailto"?"\uba54\uc77c \uc571\uc744 \uc5f4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. contact@wonderwheel.co.kr \ub85c \ubcf4\ub0b4 \uc8fc\uc2ed\uc2dc\uc624":"\uc8fc\uc18c\ub97c \uc5f4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4"
 return this.a.f=s},
 $S:0}
 A.vx.prototype={
@@ -107109,7 +107109,7 @@ aeq(){var s,r=this,q=null,p=r.KT(),o=r.gfI(),n=t.p
 o=A.a([p,A.as(r.as1(),o)],n)
 n=A.a([r.ahs()],n)
 for(s=0;s<5;++s)n.push(r.aep(B.v5[s]))
-n.push(r.Xx("\ub9d0\uacfc \uc544\uc774\ud15c",A.aD("assets/pieces/p_chariot.png",B.f,q,B.z,q,q),A.bp("btn_price",q,q,new A.aMc(r),"\uad70\uc601\uc73c\ub85c",B.f,q,0.42),"[\uad70\uc601]\uc5d0\uc11c \uc0ac\uc694"))
+n.push(r.Xx("\ub9d0\uacfc \uc544\uc774\ud15c",A.aD("assets/pieces/p_chariot.png",B.f,q,B.z,q,q),A.bp("btn_price",q,q,new A.aMc(r),"\uad70\uc601\uc73c\ub85c",B.f,q,0.42),"[\uad70\uc601]\uc5d0\uc11c \uc0bd\ub2c8\ub2e4"))
 B.b.F(o,r.W0(n))
 return o},
 gLp(){var s=this.y
@@ -107156,12 +107156,12 @@ for(o=p==="chu",n="assets/chars/"+p+"_",m=0;m<7;++m){l=B.X_[m]
 k=o?"\ucd08":"\ud55c"
 s.push(new A.bV(n+l.a+"_vip_full.webp",k+" "+l.b+" \xb7 "+l.c,-1))}}A.b6e(j,s,0)},
 atX(){var s=t.p,r=A.a([A.aN(0,new A.Gn(this.gLp(),this.gau1(),new A.zG(new A.aMI(this),12,!0,!0,!0,0,A.aXE(),null),null),null)],s)
-if(!$.aYl())B.b.F(r,A.a([B.a73,B.a75],s))
+if(!$.aYl())B.b.F(r,A.a([B.a72,B.a74],s))
 return A.ah(B.p,r,B.m,B.u)},
 atY(){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=Date.now()<$.bY,g=B.b.n($.hX,"vip_monthly_first"),f=j.x
-if(f===0)s=B.a7Q
-else{r=B.hh[f-1]
-s=new A.R(r.b,r.c)}q=f>0&&B.hh[f-1].a==="p09"
+if(f===0)s=B.a8_
+else{r=B.he[f-1]
+s=new A.R(r.b,r.c)}q=f>0&&B.he[f-1].a==="p09"
 f=j.k7("vip_title")
 r=t.p
 f=A.a([A.as(A.bo(A.bk(B.aS,A.er("VIP \uc6d4\uc815\uc561",B.c0,B.D,B.R,A.Y("shop._ShopState._vipBannerParts.1",40,!1),8),B.T,i),!0,i),f)],r)
@@ -107201,7 +107201,7 @@ break A}if("p04"===a){s=r.$2("assets/ui/undo_icon.png",72)
 break A}if("p06"===a){s=r.$2("assets/ui/kit/menu_attend.webp",80)
 break A}s=B.ps
 break A}return s},
-au0(a){var s,r,q,p,o,n=null,m=B.hh[a],l=this.x===a+1,k=l?B.cB:B.Q7,j=l?B.D:B.r_
+au0(a){var s,r,q,p,o,n=null,m=B.he[a],l=this.x===a+1,k=l?B.cB:B.Q7,j=l?B.D:B.r_
 j=A.bL(j,l?3:1.5)
 s=A.bz(12)
 r=l?B.Yl:n
@@ -107212,7 +107212,7 @@ return A.bR(n,A.b1(n,A.b4(A.a([q,B.dG,A.hv(A.bH(A.a([A.bk(B.aS,A.C(m.b,1,n,n,A.L
 wO(a){return this.arH(a)},
 arH(a){var s=0,r=A.w(t.H),q=this,p,o
 var $async$wO=A.r(function(b,c){if(b===1)return A.t(c,r)
-for(;;)switch(s){case 0:p=a==="board"?B.nI:B.hf
+for(;;)switch(s){case 0:p=a==="board"?B.nI:B.hg
 o=q.c
 o.toString
 s=2
@@ -107253,7 +107253,7 @@ as1(){var s,r=null,q=B.b.n($.hX,"starter_pack"),p=A.K(r,A.aD("assets/ui/starter_
 m=A.C("\ub530\ub85c \uc0ac\uba74 \uae08\uc6d0\ubcf4 145\uac1c \uac12",r,r,r,A.L(r,r,A.aF(4292462490),r,r,r,r,r,r,r,r,m,r,r,r,r,1.2,!0,r,r,r,r,r,r,r,r),r,r,B.j)
 s=t.p
 return A.ah(B.p,A.a([p,A.K(30,A.bH(A.a([o,B.cu,n,B.cT,B.H_,B.cu,m,B.dI,A.bn(q?this.wR("\ubcf4\uc720 \uc911",B.D):A.bp("btn_price",r,r,new A.aMF(this),B.kc.gr2(),B.f,r,0.5),80,1/0)],s),B.au,B.t,B.C),r,r,360,6,30,r)],s),B.m,B.u)},
-Yn(b4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=b4==="board",a3=a2?B.nI:B.hf,a4=B.b.y0(a3,new A.aMo(a2?a0.f:a0.r),new A.aMp(a3)),a5=a4.a,a6=A.Hs(b4,a5),a7=a2?$.e8:$.dF,a8=a2?a5:$.e8,a9=a2?$.dF:a5,b0=a0.KT(),b1=A.K(a1,B.Uw,330,a1,a0.gfI().a+6,a1,a0.gfI().b+32,330),b2=a0.gfI(),b3=a0.gfI()
+Yn(b4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=b4==="board",a3=a2?B.nI:B.hg,a4=B.b.y0(a3,new A.aMo(a2?a0.f:a0.r),new A.aMp(a3)),a5=a4.a,a6=A.Hs(b4,a5),a7=a2?$.e8:$.dF,a8=a2?a5:$.e8,a9=a2?$.dF:a5,b0=a0.KT(),b1=A.K(a1,B.Uw,330,a1,a0.gfI().a+6,a1,a0.gfI().b+32,330),b2=a0.gfI(),b3=a0.gfI()
 b3=A.K(a1,A.bR(a1,new A.CN(a8,a9,270,a1),B.J,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,new A.aMq(a0,b4),a1,a1,a1),a1,a1,b2.a+6+30,a1,b3.b+32+5,a1)
 b2=A.K(a1,new A.Jv(new A.aMr(a0,b4),a1),a1,a1,a0.gfI().a+6+330-34-8,a1,a0.gfI().b+32+8,a1)
 s=a0.gfI()
@@ -107275,7 +107275,7 @@ f=A.a([],i)
 for(e="assets/pieces/"+g+"_",d=0;d<7;++d){c=B.eY[d]
 b=a5==="default"?e+c+".png":"assets/skins/pieces_"+a5+"/"+g+"_"+c+".png"
 f.push(A.c7(b,B.f,a1,a1,a1,B.G,B.P,!1,38,a1,38))}l.push(new A.bs(B.Sk,A.b4(f,B.n,B.t,B.C),a1))}l.push(B.cU)
-B.b.F(j,l)}a2=a2?"\ubaa8\uc2b5\ub9cc \ubc14\ub00c\uace0 \uaddc\uce59\uc740 \uac19\uc544\uc694.":"\ubaa8\uc2b5\ub9cc \ubc14\ub00c\uace0 \uc6c0\uc9c1\uc784\uc740 \uac19\uc544\uc694."
+B.b.F(j,l)}a2=a2?"\ubaa8\uc2b5\ub9cc \ubc14\ub00c\uace0 \uaddc\uce59\uc740 \uac19\uc2b5\ub2c8\ub2e4.":"\ubaa8\uc2b5\ub9cc \ubc14\ub00c\uace0 \uc6c0\uc9c1\uc784\uc740 \uac19\uc2b5\ub2c8\ub2e4."
 l=A.Y("shop._ShopState._skinTab.3",22,!1)
 j.push(A.bk(B.f,A.C(a2,a1,a1,a1,A.L(a1,a1,A.aF(4292462490),a1,a1,a1,a1,a1,a1,a1,a1,l,a1,a1,a1,a1,1.3,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1),B.T,a1))
 m=A.a([A.hv(A.bk(B.bF,A.bn(A.bH(j,B.au,B.t,B.V),a1,n.c-6-m.a-360),B.T,a1),1),B.cu],i)
@@ -107340,7 +107340,7 @@ aub(a,b){var s=null,r=b.d,q=$.cj<r,p=!q||$.cm>=b.e,o=!q||!p
 q=!p?s:new A.aMP(this,a,b,o)
 return A.bn(A.bp("btn_price",new A.kr(o,o?r:b.e,s),s,q,s,B.f,s,0.5),80,310)}}
 A.aM9.prototype={
-$0(){var s=this.b?this.c+" \uc0c0\uc5b4\uc694":"\uc7ac\ud654\uac00 \ubaa8\uc790\ub77c\uc694"
+$0(){var s=this.b?this.c+" \uc0c0\uc2b5\ub2c8\ub2e4":"\uc7ac\ud654\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4"
 return this.a.d=s},
 $S:0}
 A.aMW.prototype={
@@ -107393,8 +107393,8 @@ $2(a,b){var s=null,r=new A.N(A.O(1/0,b.a,b.b),A.O(1/0,b.c,b.d)).geF(),q=A.bL(B.D
 return A.aS(A.b1(B.f,A.lH(p,r*0.56,1,s),B.k,s,s,new A.an(B.QB,s,q,s,s,s,B.at),s,r,s,s,s,s,r),s,s)},
 $S:740}
 A.aMI.prototype={
-$2(a,b){var s=null,r=b>0&&B.hh[b-1].a==="p09"?this.a.ga_6():s
-return A.bR(s,A.aD("assets/vip2/"+(b===0?"main":B.hh[b-1].a)+".webp",B.qa,s,B.as,s,s),B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,r,s,s,s)},
+$2(a,b){var s=null,r=b>0&&B.he[b-1].a==="p09"?this.a.ga_6():s
+return A.bR(s,A.aD("assets/vip2/"+(b===0?"main":B.he[b-1].a)+".webp",B.qa,s,B.as,s,s),B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,r,s,s,s)},
 $S:741}
 A.aMJ.prototype={
 $2(a,b){return A.aD(a,B.f,null,B.z,b,b)},
@@ -107425,7 +107425,7 @@ p=A.K(o,A.bR(o,A.a83("left",76,o),B.J,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,new A.aMw(i),
 i=A.K(o,A.bR(o,A.a83("right",76,o),B.J,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,new A.aMx(i),o,o,o),o,o,o,14,1080,o)
 m=B.AA.h(0,m+":"+f.a)
 if(m==null)m=f.c
-return A.e1(!1,B.U,!0,o,A.bk(B.f,A.bn(A.ah(B.p,A.a([B.a6U,l,n,g,q,p,i,A.K(o,A.C(m,2,B.bc,o,A.L(o,o,B.I,o,o,o,o,o,o,o,o,A.Y("shop._ShopState._skinZoom.3",26,!1),o,o,o,o,1.35,!0,o,o,o,o,o,A.a([new A.hg(B.F,B.i,6)],k),o,o),B.o,o,o),o,o,110,110,1090,o)],t.p),B.m,B.u),1280,720),B.z,o),B.k,B.a1,0,o,o,o,o,o,B.cP)},
+return A.e1(!1,B.U,!0,o,A.bk(B.f,A.bn(A.ah(B.p,A.a([B.a6T,l,n,g,q,p,i,A.K(o,A.C(m,2,B.bc,o,A.L(o,o,B.I,o,o,o,o,o,o,o,o,A.Y("shop._ShopState._skinZoom.3",26,!1),o,o,o,o,1.35,!0,o,o,o,o,o,A.a([new A.hg(B.F,B.i,6)],k),o,o),B.o,o,o),o,o,110,110,1090,o)],t.p),B.m,B.u),1280,720),B.z,o),B.k,B.a1,0,o,o,o,o,o,B.cP)},
 $S:229}
 A.aMu.prototype={
 $1(a){return a.a===this.a},
@@ -107474,7 +107474,7 @@ return A.u(null,r)}})
 return A.v($async$$0,r)},
 $S:7}
 A.aMM.prototype={
-$0(){return this.a.d="VIP \uac00 \uc2dc\uc791\ub410\uc5b4\uc694 \xb7 "+A.b1H()+"\uc77c"},
+$0(){return this.a.d="VIP \uac00 \uc2dc\uc791\ub418\uc5c8\uc2b5\ub2c8\ub2e4 \xb7 "+A.b1H()+"\uc77c"},
 $S:0}
 A.aMF.prototype={
 $0(){var s=0,r=A.w(t.H),q=this,p,o,n
@@ -107490,7 +107490,7 @@ return A.u(null,r)}})
 return A.v($async$$0,r)},
 $S:7}
 A.aME.prototype={
-$0(){return this.a.d="\uc785\ubb38 \ud328\ud0a4\uc9c0 \uad6c\ub9e4\uac00 \ub05d\ub0ac\uc5b4\uc694"},
+$0(){return this.a.d="\uc785\ubb38 \ud328\ud0a4\uc9c0 \uad6c\ub9e4\uac00 \ub05d\ub0ac\uc2b5\ub2c8\ub2e4"},
 $S:0}
 A.aMo.prototype={
 $1(a){return a.a===this.a},
@@ -107518,7 +107518,7 @@ $S:0}
 A.aMm.prototype={
 $0(){var s=this.c
 A.aVH(this.b,s.a)
-this.a.d=s.b+"\uc744(\ub97c) \uc0ac\uc6a9\ud574\uc694"},
+this.a.d=s.b+"\uc744(\ub97c) \uc0ac\uc6a9\ud569\ub2c8\ub2e4"},
 $S:0}
 A.aMb.prototype={
 $0(){var s=0,r=A.w(t.H),q=this,p,o,n,m
@@ -107535,7 +107535,7 @@ return A.u(null,r)}})
 return A.v($async$$0,r)},
 $S:7}
 A.aMa.prototype={
-$0(){return this.a.d=this.b.b+" \uad6c\ub9e4\uac00 \ub05d\ub0ac\uc5b4\uc694"},
+$0(){return this.a.d=this.b.b+" \uad6c\ub9e4\uac00 \ub05d\ub0ac\uc2b5\ub2c8\ub2e4"},
 $S:0}
 A.aMe.prototype={
 $0(){var s=0,r=A.w(t.H),q,p=this,o,n,m
@@ -107552,7 +107552,7 @@ case 1:return A.u(q,r)}})
 return A.v($async$$0,r)},
 $S:7}
 A.aMd.prototype={
-$0(){var s=A.bfU()?"\uae08\uc6d0\ubcf4 3\uac1c\ub97c \ubc1b\uc558\uc5b4\uc694":"\uc624\ub298\uc740 \ub2e4 \ubc1b\uc558\uc5b4\uc694"
+$0(){var s=A.bfU()?"\uae08\uc6d0\ubcf4 3\uac1c\ub97c \ubc1b\uc558\uc2b5\ub2c8\ub2e4":"\uc624\ub298\uc740 \ub2e4 \ubc1b\uc558\uc2b5\ub2c8\ub2e4"
 return this.a.d=s},
 $S:0}
 A.aMi.prototype={
@@ -107569,7 +107569,7 @@ $S:0}
 A.aMg.prototype={
 $0(){var s=this.c
 A.aVH(this.b,s.a)
-this.a.d=s.b+"\uc744(\ub97c) \uc0ac\uc6a9\ud574\uc694"},
+this.a.d=s.b+"\uc744(\ub97c) \uc0ac\uc6a9\ud569\ub2c8\ub2e4"},
 $S:0}
 A.aMk.prototype={
 $0(){var s=this,r=s.c
@@ -107809,7 +107809,7 @@ l=!l?B.MM:h
 c.push(new A.c5(m.a-o/2,m.b-100-n*0.5,h,h,h,h,A.c7(k,B.f,h,l,l==null?h:B.lL,B.G,B.P,!1,n,h,o),h))}c.push(A.K(h,A.bo(new A.hD(A.dD(h,h,h,new A.a0k(i,e),B.O),h),!0,h),1280,h,0,h,-100,720))
 if(i.Q>0&&!i.as)c.push(A.K(h,A.bo(new A.d3(e,new A.aNe(i),h,h,t.j3),!0,h),378.2706002034588,h,40,h,140.8646998982706,640))
 if(i.CW>=0)c.push(i.au7())
-f=A.a([B.a6T,A.as(A.hs(A.bk(B.f,A.bn(A.hs(A.Pw(new A.db(g.a/720*2-1,(g.b-100)/680*2-1),A.bR(B.W,A.ah(B.p,c,B.k,B.u),B.J,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,new A.aNf(i),h),B.h_,B.mR,f),B.m,h),680,720),B.P,h),B.m,h),B.Fd)],d)
+f=A.a([B.a6S,A.as(A.hs(A.bk(B.f,A.bn(A.hs(A.Pw(new A.db(g.a/720*2-1,(g.b-100)/680*2-1),A.bR(B.W,A.ah(B.p,c,B.k,B.u),B.J,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,new A.aNf(i),h),B.h_,B.mR,f),B.m,h),680,720),B.P,h),B.m,h),B.Fd)],d)
 B.b.F(f,A.aXM(h,"map","\ucc9c\ud558\ud1b5\uc77c"))
 d=A.b3M()
 f.push(A.as(i.ag1(),d))
@@ -107862,7 +107862,7 @@ s=J.c(a5.h(0,a4===0?r:""+a4+":"+r),!0)}q=A.b1w(a8,b.x)
 p=b.aeN(a8)
 a4=a3.b
 o=a3.e[a4-1]
-if(a7)n=B.a7Y
+if(a7)n=B.a7W
 else if(s){a5=$.bI
 r=a5==null
 if(r)m=$.aO==="han"?a0:a1
@@ -107871,7 +107871,7 @@ m=(m==="han"?a1:a0)==="han"?"\ud55c\uad70":"\ucd08\uad70"
 if(r)a5=$.aO==="han"?a0:a1
 a5=(a5==="han"?a1:a0)==="han"?B.dX:B.dY
 a5=new A.R(m+" \uc810\ub839",a5)
-n=a5}else n=B.a84
+n=a5}else n=B.a83
 a5=A.bz(12)
 r=s?0.9:0.4
 r=A.cl(A.aD("assets/bg/stages/stage"+B.e.dW(B.h.k(a8),2,"0")+".jpg",B.Io,a,B.as,a,a),r)
@@ -108003,7 +108003,7 @@ A.aN4.prototype={
 $0(){},
 $S:0}
 A.aN6.prototype={
-$0(){return this.a.y=B.dy[this.b-1]+" \uc81c10\uad00\uc744 \ud3c9\uc815\ud558\uba74 \uc5f4\ub824\uc694"},
+$0(){return this.a.y=B.dy[this.b-1]+" \uc81c10\uad00\uc744 \ud3c9\uc815\ud558\uba74 \uc5f4\ub9bd\ub2c8\ub2e4"},
 $S:0}
 A.aN7.prototype={
 $0(){var s=this.a
@@ -108021,8 +108021,8 @@ s.XT()
 s.w=s.e.a},
 $S:0}
 A.aNc.prototype={
-$1(a){var s=null,r=A.C("\uc81c3\uad00\uae4c\uc9c0 \ud3c9\uc815\ud588\uc5b4\uc694",s,s,s,A.L(s,s,B.D,s,s,s,s,s,s,s,s,A.Y(u._,34,!1),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),q=A.aD("assets/ui/starter_pack.png",B.f,s,B.z,230,230),p=A.C("\uc785\ubb38 \ud328\ud0a4\uc9c0 \xb7 "+B.kc.gr2(),s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("stage_select._StageSelectState._tellStarter.2",30,!1),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),o=A.Y("stage_select._StageSelectState._tellStarter.3",26,!1),n=t.p
-return A.jg("pop_starter",B.FI,A.aS(A.e1(!1,B.U,!0,s,new A.o1(600,s,B.je,A.bH(A.a([r,B.cU,q,p,B.dH,B.adr,B.dH,A.C("\uc0c1\uc810\uc5d0\uc11c \ud55c \ubc88\ub9cc \uc0b4 \uc218 \uc788\uc5b4\uc694.\n\uc774 \uc548\ub0b4\ub294 \ub2e4\uc2dc \ub098\uc624\uc9c0 \uc54a\uc544\uc694.",s,s,s,A.L(s,s,A.aF(4292462490),s,s,s,s,s,s,s,s,o,s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.l4,A.b4(A.a([A.dh("\ub2eb\uae30",A.Y(u.d8,34,!0),88,new A.aNa(a),"btn_sub",200),A.dh("\uc0c1\uc810 \ubcf4\uae30",A.Y(u.cT,34,!0),88,new A.aNb(this.a,a),"btn_main",296)],n),B.n,B.ec,B.C)],n),B.n,B.t,B.V),s),B.k,s,0,s,s,s,s,s,B.b1),s,s))},
+$1(a){var s=null,r=A.C("\uc81c3\uad00\uae4c\uc9c0 \ud3c9\uc815\ud588\uc2b5\ub2c8\ub2e4",s,s,s,A.L(s,s,B.D,s,s,s,s,s,s,s,s,A.Y(u._,34,!1),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),q=A.aD("assets/ui/starter_pack.png",B.f,s,B.z,230,230),p=A.C("\uc785\ubb38 \ud328\ud0a4\uc9c0 \xb7 "+B.kc.gr2(),s,s,s,A.L(s,s,B.I,s,s,s,s,s,s,s,s,A.Y("stage_select._StageSelectState._tellStarter.2",30,!1),s,s,s,s,1.2,!0,s,s,s,s,s,s,s,s),s,s,s),o=A.Y("stage_select._StageSelectState._tellStarter.3",26,!1),n=t.p
+return A.jg("pop_starter",B.FI,A.aS(A.e1(!1,B.U,!0,s,new A.o1(600,s,B.je,A.bH(A.a([r,B.cU,q,p,B.dH,B.adr,B.dH,A.C("\uc0c1\uc810\uc5d0\uc11c \ud55c \ubc88\ub9cc \uc0b4 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\uc774 \uc548\ub0b4\ub294 \ub2e4\uc2dc \ub098\uc624\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",s,s,s,A.L(s,s,A.aF(4292462490),s,s,s,s,s,s,s,s,o,s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),B.o,s,s),B.l4,A.b4(A.a([A.dh("\ub2eb\uae30",A.Y(u.d8,34,!0),88,new A.aNa(a),"btn_sub",200),A.dh("\uc0c1\uc810 \ubcf4\uae30",A.Y(u.cT,34,!0),88,new A.aNb(this.a,a),"btn_main",296)],n),B.n,B.ec,B.C)],n),B.n,B.t,B.V),s),B.k,s,0,s,s,s,s,s,B.b1),s,s))},
 $S:17}
 A.aNa.prototype={
 $0(){return A.ci(this.a,!1).cs()},
@@ -108717,29 +108717,29 @@ o.f=-1
 s=p.b.gnm()
 r=A.f_(p.c)
 q=p.d>1?" (2\ubc30)":""
-o.r=s+" "+r+" \ubc1b\uc558\uc5b4\uc694"+q},
+o.r=s+" "+r+" \ubc1b\uc558\uc2b5\ub2c8\ub2e4"+q},
 $S:0}
 A.aNM.prototype={
 $0(){var s=this.b
-s=B.b.n(A.mK(),s)?"\uc774\ubbf8 \ubc1b\uc558\uc5b4\uc694":""+B.bI[s].a+"\ubd84\uc5d0 \ub3c4\ucc29\ud574\uc694"
+s=B.b.n(A.mK(),s)?"\uc774\ubbf8 \ubc1b\uc558\uc2b5\ub2c8\ub2e4":""+B.bI[s].a+"\ubd84\uc5d0 \ub3c4\ucc29\ud569\ub2c8\ub2e4"
 return this.a.r=s},
 $S:0}
 A.aNN.prototype={
 $0(){return this.a.f=this.b},
 $S:0}
 A.aNE.prototype={
-$0(){return this.a.r="\ub3c4\ucc29\ud55c \ubcf4\uae09\uc744 \ubaa8\ub450 \ubc1b\uc558\uc5b4\uc694"},
+$0(){return this.a.r="\ub3c4\ucc29\ud55c \ubcf4\uae09\uc744 \ubaa8\ub450 \ubc1b\uc558\uc2b5\ub2c8\ub2e4"},
 $S:0}
 A.aNQ.prototype={
 $3(a,b,c){var s,r,q,p,o=null,n=A.aN(0,A.bR(B.W,o,B.J,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,new A.aNO(a),o,o,o),o),m=A.as(B.jB,$.aYn()),l=A.as(A.bR(o,B.ba,B.J,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,new A.aNP(),o,o,o),B.km),k=A.lI("\ubcf4\uae09 \uc218\ub808",B.km.cQ(B.AX)),j=A.ne(a,56,984,200)
-if(A.mK().length>=5)s="\uc624\ub298 \ubcf4\uae09\uc744 \ubaa8\ub450 \ubc1b\uc558\uc5b4\uc694 \xb7 \uc790\uc815\uc5d0 \ub2e4\uc2dc \uc2dc\uc791\ud574\uc694"
+if(A.mK().length>=5)s="\uc624\ub298 \ubcf4\uae09\uc744 \ubaa8\ub450 \ubc1b\uc558\uc2b5\ub2c8\ub2e4 \xb7 \uc790\uc815\uc5d0 \ub2e4\uc2dc \uc2dc\uc791\ud569\ub2c8\ub2e4"
 else{s=B.h.bj(A.Is(),60)
 if(A.b2b()>0){r=A.b2b()
 r=" \xb7 \ub2e4\uc74c \ubcf4\uae09\uae4c\uc9c0 "+(r>=60?""+B.h.bj(r+59,60)+"\ubd84":""+r+"\ucd08")}else r=""
 r="\uc624\ub298 \uc811\uc18d "+s+"\ubd84"+r
 s=r}r=this.a
 q=t.p
-s=A.a([l,k,j,A.K(o,A.aS(A.C(s,o,o,o,A.L(o,o,B.b6,o,o,o,o,o,o,o,o,24,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),B.o,o,B.j),o,o),o,o,16,o,258,688),A.K(o,A.aS(A.C("\ucf1c \ub454 \uc2dc\uac04\uc774 \uc313\uc774\uba74 \ubcf4\uae09\uc774 \uc640\uc694 \xb7 \uad11\uace0 \ubcf4\uba74 2\ubc30",o,o,o,A.L(o,o,B.bl,o,o,o,o,o,o,o,o,26,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),B.o,o,B.j),o,o),o,o,16,o,294,688),A.aN(0,A.bo(A.dD(o,o,o,new A.a41(B.nN,0,o),B.O),!0,o),o),r.aeo()],q)
+s=A.a([l,k,j,A.K(o,A.aS(A.C(s,o,o,o,A.L(o,o,B.b6,o,o,o,o,o,o,o,o,24,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),B.o,o,B.j),o,o),o,o,16,o,258,688),A.K(o,A.aS(A.C("\ucf1c \ub454 \uc2dc\uac04\uc774 \uc313\uc774\uba74 \ubcf4\uae09\uc774 \uc635\ub2c8\ub2e4 \xb7 \uad11\uace0 \ubcf4\uba74 2\ubc30",o,o,o,A.L(o,o,B.bl,o,o,o,o,o,o,o,o,26,o,o,o,o,1.2,!0,o,o,o,o,o,o,o,o),B.o,o,B.j),o,o),o,o,16,o,294,688),A.aN(0,A.bo(A.dD(o,o,o,new A.a41(B.nN,0,o),B.O),!0,o),o),r.aeo()],q)
 for(p=0;p<5;++p){l=B.nN[p]
 s.push(new A.c5(l.a-62,l.b-56,o,o,124,170,r.ane(p),o))}l=A.Ir()>0?"\ubaa8\ub450 \ubc1b\uae30 ("+A.Ir()+")":"\ubaa8\ub450 \ubc1b\uae30"
 s.push(A.K(o,A.bp("btn_main",o,o,A.Ir()>0?r.gas6():o,l,B.f,o,0.42),92,o,272,o,984,392))
@@ -109180,7 +109180,7 @@ $0(){return this.a.Tc("guest")},
 $S:0}
 A.a1i.prototype={
 G(a){var s=null,r=A.mQ("login_google",B.F7),q=A.bz(40),p=A.bL(B.r0,2),o=A.K(s,A.c7("assets/ui/google_g.png",B.f,s,s,s,B.G,s,!1,s,s,s),40,s,28,s,20,40),n=A.Y("title._LoginPanel.build.1",28,!0),m=t.p
-r=A.as(A.bR(B.W,A.bk(B.f,A.bn(A.eX(A.ah(B.p,A.a([o,A.aS(A.C("Google\ub85c \uacc4\uc18d\ud558\uae30",s,s,s,A.L(s,s,A.aF(4280163870),s,s,s,s,s,s,s,s,n,s,s,s,s,1,!0,s,s,s,s,s,s,s,s),s,s,B.j),s,s)],m),B.m,B.u),new A.an(B.Ql,s,p,q,B.XT,s,B.E),B.aa),80,500),B.P,s),B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,this.c,s,s,s),r)
+r=A.as(A.bR(B.W,A.bk(B.f,A.bn(A.eX(A.ah(B.p,A.a([o,A.aS(A.C("Google\ub85c \uacc4\uc18d\ud558\uae30",s,s,s,A.L(s,s,A.aF(4280163870),s,s,s,s,s,s,s,s,n,s,s,s,s,1,!0,s,s,s,s,s,s,s,s),s,s,B.j),s,s)],m),B.m,B.u),new A.an(B.Ql,s,p,q,B.XS,s,B.E),B.aa),80,500),B.P,s),B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,this.c,s,s,s),r)
 q=A.mQ("login_guest",B.F6)
 return A.ah(B.p,A.a([r,A.as(A.bp("btn_sub",s,s,this.d,"\uac8c\uc2a4\ud2b8\ub85c \uc2dc\uc791",B.f,s,0.36),q)],m),B.m,B.u)}}
 A.a6n.prototype={
@@ -109607,7 +109607,7 @@ $4(a,b,c,d){return new A.cT(b,!1,d,null)},
 $S:38}
 A.aTc.prototype={
 $3(a,b,c){var s=null,r=this.a,q=t.p
-return A.e1(!1,B.U,!0,s,new A.fU(A.bn(A.ah(B.p,A.a([A.aN(0,A.bR(B.W,s,B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aT7(a),s,s,s),s),A.aN(0,A.jg("pop_tutresume",B.kx,A.ah(B.p,A.a([A.as(A.bR(s,B.ba,B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aT8(),s,s,s),B.kx),A.lI("\ud29c\ud1a0\ub9ac\uc5bc\uc744 \uc774\uc5b4\uc11c \ud558\uc2dc\uaca0\uc5b4\uc694?",B.kx),r.$4(412,""+this.b+"\uc6e8\uc774\ube0c, \ud558\ub358 \uc790\ub9ac\ubd80\ud130 \uc774\uc5b4\uc11c \ud558\uc138\uc694",A.Y("tutorial.showTutResume.1",32,!0),B.b6),A.K(s,A.dh("\uc774\uc5b4\uc11c \ud558\uae30",42,116,new A.aT9(a),"btn_main",460),s,s,130,s,476,s),A.K(s,A.dh("\ucc98\uc74c\ubd80\ud130",36,104,new A.aTa(a),"btn_corner",460),s,s,130,s,608,s),A.K(s,A.dh("\uac74\ub108\ub6f0\uae30",36,100,new A.aTb(a),"btn_sub",460),s,s,130,s,728,s),r.$4(850,"\uc644\ub8cc \ubcf4\uc0c1\uc744 \ubc1b\uc73c\ub824\uba74 \uac74\ub108\ub6f0\uc9c0 \ub9c8\uc138\uc694",A.Y("tutorial.showTutResume.2",28,!0),B.b6)],q),B.k,B.u)),s)],q),B.m,B.u),1280,720),s),B.k,s,0,s,s,s,s,s,B.b1)},
+return A.e1(!1,B.U,!0,s,new A.fU(A.bn(A.ah(B.p,A.a([A.aN(0,A.bR(B.W,s,B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aT7(a),s,s,s),s),A.aN(0,A.jg("pop_tutresume",B.kx,A.ah(B.p,A.a([A.as(A.bR(s,B.ba,B.J,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aT8(),s,s,s),B.kx),A.lI("\ud29c\ud1a0\ub9ac\uc5bc\uc744 \uc774\uc5b4\uc11c \ud558\uc2dc\uaca0\uc2b5\ub2c8\uae4c?",B.kx),r.$4(412,""+this.b+"\uc6e8\uc774\ube0c, \ud558\ub358 \uc790\ub9ac\ubd80\ud130 \uc774\uc5b4\uc11c \ud558\uc2ed\uc2dc\uc624",A.Y("tutorial.showTutResume.1",32,!0),B.b6),A.K(s,A.dh("\uc774\uc5b4\uc11c \ud558\uae30",42,116,new A.aT9(a),"btn_main",460),s,s,130,s,476,s),A.K(s,A.dh("\ucc98\uc74c\ubd80\ud130",36,104,new A.aTa(a),"btn_corner",460),s,s,130,s,608,s),A.K(s,A.dh("\uac74\ub108\ub6f0\uae30",36,100,new A.aTb(a),"btn_sub",460),s,s,130,s,728,s),r.$4(850,"\uc644\ub8cc \ubcf4\uc0c1\uc744 \ubc1b\uc73c\ub824\uba74 \uac74\ub108\ub6f0\uc9c0 \ub9c8\uc2ed\uc2dc\uc624",A.Y("tutorial.showTutResume.2",28,!0),B.b6)],q),B.k,B.u)),s)],q),B.m,B.u),1280,720),s),B.k,s,0,s,s,s,s,s,B.b1)},
 $C:"$3",
 $R:3,
 $S:206}
@@ -109865,7 +109865,7 @@ q=new A.aJo(this)
 p=A.as(B.ba,B.kj)
 o=A.lI(A.ng(c)+" \uc2b9\uae09",B.kj)
 if(s!==r){s=""+b
-s=Date.now()<$.bY?s+"\uc131\uc774 \ub418\uba74 \uc7a5\uae30\ub9d0 \ud14c\uac00 \ubc14\ub00c\uc5b4\uc694":s+"\uc131\uc774 \ub418\uba74 \ubaa8\uc2b5\uacfc \uc7a5\uae30\ub9d0 \ud14c\uac00 \ubc14\ub00c\uc5b4\uc694"}else s=""+b+"\uc131 \ud6a8\uacfc\uac00 \ub354\ud574\uc838\uc694"
+s=Date.now()<$.bY?s+"\uc131\uc774 \ub418\uba74 \uc7a5\uae30\ub9d0 \ud14c\uac00 \ubc14\ub01d\ub2c8\ub2e4":s+"\uc131\uc774 \ub418\uba74 \ubaa8\uc2b5\uacfc \uc7a5\uae30\ub9d0 \ud14c\uac00 \ubc14\ub01d\ub2c8\ub2e4"}else s=""+b+"\uc131 \ud6a8\uacfc\uac00 \ub354\ud574\uc9d1\ub2c8\ub2e4"
 s=A.K(d,A.C(s,d,d,d,A.L(d,d,B.bl,d,d,d,d,d,d,d,d,26,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j),d,d,0,0,214,d)
 r=A.K(d,q.$2(c.c,!1),470,d,50,d,260,280)
 n=A.K(d,q.$2(b,!0),470,d,390,d,260,280)
@@ -109886,7 +109886,7 @@ e=A.a([B.LI,A.C(" "+A.BL(a1),d,d,d,A.L(d,d,B.I,d,d,d,d,d,d,d,d,30,d,d,d,d,1.3,!0
 if(a2>0)B.b.F(e,A.a([A.C(" + ",d,d,d,A.L(d,d,B.I,d,d,d,d,d,d,d,d,26,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j),B.tg,A.C(" "+A.BL(a2),d,d,d,A.L(d,d,B.I,d,d,d,d,d,d,d,d,30,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j)],k))
 e.push(A.C("  \uc2b9\uae09",d,d,d,A.L(d,d,B.I,d,d,d,d,d,d,d,d,30,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j))
 c=A.a([p,o,s,r,n,m,a,l,j,i,c,A.K(d,A.bp("btn_main",A.b4(e,B.n,B.t,B.V),d,g,d,B.f,d,0.5),92,d,272,d,1044,392),A.ne(a4,56,1044,200)],k)
-if(h)c.push(A.K(d,A.C("\uc7ac\ud654\uac00 \ubaa8\uc790\ub77c\uc694",d,d,d,A.L(d,d,B.Qv,d,d,d,d,d,d,d,d,26,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j),d,d,0,0,996,d))
+if(h)c.push(A.K(d,A.C("\uc7ac\ud654\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4",d,d,d,A.L(d,d,B.Qv,d,d,d,d,d,d,d,d,26,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),B.o,d,B.j),d,d,0,0,996,d))
 return A.ah(B.p,c,B.m,B.u)}}
 A.aJo.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l=null,k=A.bz(16),j=b?B.D:B.bv
@@ -109943,7 +109943,7 @@ return A.v($async$CA,r)},
 a6u(a){A.ag(A.b1F(a.a)?"buy":"deny",40,1)
 this.N(new A.aKG())},
 G(a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=null,d="btn_price",c=A.kt(),b=Date.now(),a=B.b.ij(c,0,new A.aKC(b),t.S),a0=A.aVD(),a1=$.vf===A.ks()?Math.max(0,10-$.qL):10,a2=A.as(B.ba,B.ks),a3=A.lI("\ubd80\ud65c \uc911\uc778 \ub9d0",B.ks),a4=A.K(e,A.C("\uad11\uace0 \ud558\ub8e8 10\ubc88 \uc911 "+A.l(a1)+"\ubc88 \ub0a8\uc74c \xb7 \uc5fd\uc804\uc740 \ub0a8\uc740 1\ubd84\ub2f9 100",e,e,e,A.L(e,e,B.m6,e,e,e,e,e,e,e,e,24,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j),e,e,0,0,244,e)
-if(c.length===0)a1=A.aS(A.C("\ubd80\ud65c \uc911\uc778 \ub9d0\uc774 \uc5c6\uc5b4\uc694",e,e,e,A.L(e,e,B.MR,e,e,e,e,e,e,e,e,26,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j),e,e)
+if(c.length===0)a1=A.aS(A.C("\ubd80\ud65c \uc911\uc778 \ub9d0\uc774 \uc5c6\uc2b5\ub2c8\ub2e4",e,e,e,A.L(e,e,B.MR,e,e,e,e,e,e,e,e,26,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j),e,e)
 else{s=t.p
 r=A.a([],s)
 for(q=c.length,a1=a1>0,p=0;p<c.length;c.length===q||(0,A.x)(c),++p){o=c[p]
@@ -109975,7 +109975,7 @@ a2=$.cm>=a0?new A.aKF(this):e
 a3=A.a([A.C("\ubaa8\ub450 \ubd80\ud65c  ",e,e,e,A.L(e,e,B.I,e,e,e,e,e,e,e,e,30,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j)],r)
 if(Date.now()<$.bY)a3.push(A.C("VIP \ubb34\ub8cc",e,e,e,A.L(e,e,B.D,e,e,e,e,e,e,e,e,30,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j))
 else B.b.F(a3,A.a([B.tg,A.C(" "+A.BL(a0),e,e,e,A.L(e,e,B.I,e,e,e,e,e,e,e,e,30,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j)],r))
-B.b.F(s,A.a([a1,A.K(e,A.bp("btn_main",A.b4(a3,B.n,B.t,B.V),e,a2,e,B.f,e,0.5),92,e,272,e,946,376)],r))}a1=Date.now()<$.bY?"VIP \ud61c\ud0dd: \ubaa8\ub450 \ubd80\ud65c\uc774 \ubb34\ub8cc\uc608\uc694":"VIP \ub294 \ubaa8\ub450 \ubd80\ud65c\uc774 \ubb34\ub8cc\uc608\uc694"
+B.b.F(s,A.a([a1,A.K(e,A.bp("btn_main",A.b4(a3,B.n,B.t,B.V),e,a2,e,B.f,e,0.5),92,e,272,e,946,376)],r))}a1=Date.now()<$.bY?"VIP \ud61c\ud0dd: \ubaa8\ub450 \ubd80\ud65c\uc774 \ubb34\ub8cc\uc785\ub2c8\ub2e4":"VIP \ub294 \ubaa8\ub450 \ubd80\ud65c\uc774 \ubb34\ub8cc\uc785\ub2c8\ub2e4"
 s.push(A.K(e,A.C(a1,e,e,e,A.L(e,e,B.D,e,e,e,e,e,e,e,e,26,e,e,e,e,1.3,!0,e,e,e,e,e,e,e,e),B.o,e,B.j),e,e,0,0,1056,e))
 return A.ah(B.p,s,B.m,B.u)}}
 A.aKI.prototype={
@@ -110010,7 +110010,7 @@ $S:0}
 A.aT3.prototype={
 $1(a){var s,r,q,p,o,n,m,l=null,k="btn_main",j=A.kt(),i=A.aVD(),h=A.b2F($.eF(),Date.now()),g=A.a1(j),f=g.i("ac<1>"),e=A.Z(new A.ac(j,new A.aT_(h),f),f.i("H.E")),d=new A.aT4()
 f=A.as(B.ba,B.kz)
-s=A.lI("\ubd80\ud65c \uc911\uc778 \ub9d0\uc774 \uc788\uc5b4\uc694",B.kz)
+s=A.lI("\ubd80\ud65c \uc911\uc778 \ub9d0\uc774 \uc788\uc2b5\ub2c8\ub2e4",B.kz)
 r=t.p
 q=A.a([],r)
 for(g=A.f7(j,0,A.k1(6,"count",t.S),g.c),p=g.$ti,g=new A.be(g,g.gE(0),p.i("be<ap.E>")),p=p.i("ap.E");g.q();){o=g.d
@@ -110021,9 +110021,9 @@ m=$.bI
 if(m==null)m=$.aO==="han"?"han":"chu"
 m=m==="han"?"e":"p"
 q.push(new A.bs(B.tE,new A.co(64,64,new A.nu(B.h6,A.C3(A.c7("assets/pieces/"+m+"_"+n+".png",B.f,l,l,l,B.G,B.z,!1,l,l,l),o),l),l),l))}g=A.K(l,A.b4(q,B.n,B.ao,B.C),l,l,0,0,420,l)
-q=e.length===0?"\ubaa8\ub450 \ub3cc\uc544\uc640 \ud568\uaed8 \ucd9c\uc9c4\ud574\uc694":A.l(d.$1(e))+" "+e.length+"\uac1c\ub97c \ube7c\uace0 \ucd9c\uc9c4\ud560\uae4c\uc694?"
+q=e.length===0?"\ubaa8\ub450 \ub3cc\uc544\uc640 \ud568\uaed8 \ucd9c\uc9c4\ud569\ub2c8\ub2e4":A.l(d.$1(e))+" "+e.length+"\uac1c\ub97c \ube7c\uace0 \ucd9c\uc9c4\ud558\uaca0\uc2b5\ub2c8\uae4c?"
 q=A.K(l,A.C(q,l,l,l,A.L(l,l,B.b6,l,l,l,l,l,l,l,l,28,l,l,l,l,1.3,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),l,l,80,80,506,l)
-p=h.length===0?"\ucd9c\uc9c4\ud560 \ub9d0\uc774 4\uac1c\ubcf4\ub2e4 \uc801\uc73c\uba74\n\uae34\uae09 \uc18c\uc9d1\uc73c\ub85c \ubb34\ub8cc\ub85c \ub3cc\uc544\uc640\uc694":"\uae34\uae09 \uc18c\uc9d1: "+A.l(d.$1(h))+" "+h.length+"\uac1c\ub294\n\ubb34\ub8cc\ub85c \ub3cc\uc544\uc640 \ud568\uaed8 \ucd9c\uc9c4\ud574\uc694"
+p=h.length===0?"\ucd9c\uc9c4\ud560 \ub9d0\uc774 4\uac1c\ubcf4\ub2e4 \uc801\uc73c\uba74\n\uae34\uae09 \uc18c\uc9d1\uc73c\ub85c \ubb34\ub8cc\ub85c \ub3cc\uc544\uc635\ub2c8\ub2e4":"\uae34\uae09 \uc18c\uc9d1: "+A.l(d.$1(h))+" "+h.length+"\uac1c\ub294\n\ubb34\ub8cc\ub85c \ub3cc\uc544\uc640 \ud568\uaed8 \ucd9c\uc9c4\ud569\ub2c8\ub2e4"
 p=A.K(l,A.C(p,l,l,l,A.L(l,l,B.bl,l,l,l,l,l,l,l,l,26,l,l,l,l,1.3,!0,l,l,l,l,l,l,l,l),B.o,l,B.j),l,l,80,80,554,l)
 o=$.cm>=i?new A.aT0(a):l
 n=A.a([A.C("\ubaa8\ub450 \ubd80\ud65c ",l,l,l,A.L(l,l,B.I,l,l,l,l,l,l,l,l,26,l,l,l,l,1.3,!0,l,l,l,l,l,l,l,l),B.o,l,B.j)],r)
@@ -110058,7 +110058,7 @@ s=j<2?l:new A.aSw(h)
 s=A.K(l,A.bR(l,A.aD(f.a,B.f,l,B.z,l,l),B.J,!1,l,l,l,l,s,l,l,l,l,l,l,l,l,l,l,l,l),1150,l,0,l,70,720)
 r=j>1
 q=t.p
-g=A.a([k,B.a70,s,A.K(l,A.C(r?e+"  "+(g+1)+" / "+j:e,l,l,l,B.ahk,l,l,B.j),l,l,24,l,24,l),A.ne(a,260,1174,200)],q)
+g=A.a([k,B.a7_,s,A.K(l,A.C(r?e+"  "+(g+1)+" / "+j:e,l,l,l,B.ahk,l,l,B.j),l,l,24,l,24,l),A.ne(a,260,1174,200)],q)
 if(d>=0)g.push(A.K(l,A.bls(d),l,l,40,40,868,l))
 if(r){k=A.K(l,A.bR(l,A.a83("left",76,l),B.J,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,new A.aSx(h),l,l,l),l,l,14,l,610,l)
 s=A.K(l,A.bR(l,A.a83("right",76,l),B.J,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,new A.aSy(h),l,l,l),l,l,l,14,610,l)
@@ -110105,7 +110105,7 @@ l=A.K(p,A.aS(A.bn(A.C3(A.aD("assets/pieces/"+A.RU("p",p)+"_"+n.b+".png",B.f,p,B.
 s=t.p
 r=A.K(p,A.b4(A.a([A.C("\ubc1b\ub294 \uc5fd\uc804 ",p,p,p,A.L(p,p,B.b6,p,p,p,p,p,p,p,p,26,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),B.o,p,B.j),B.LH,A.C(" "+A.BL(this.b),p,p,p,A.L(p,p,B.D,p,p,p,p,p,p,p,p,28,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),B.o,p,B.j)],s),B.n,B.ao,B.C),p,p,0,0,586,p)
 q=n.c
-n=q>=2?""+q+"\uc131 \uc2b9\uae09\uacfc \uc804\uacf5 "+n.d+"\uc740 \uc0ac\ub77c\uc838\uc694":"\ub300\uae30 \ub9d0\uc744 \ud310\ub9e4\ud574 \ubcf4\uc720 \uce78\uc744 \ube44\uc6cc\uc694"
+n=q>=2?""+q+"\uc131 \uc2b9\uae09\uacfc \uc804\uacf5 "+n.d+"\uc740 \uc0ac\ub77c\uc9d1\ub2c8\ub2e4":"\ub300\uae30 \ub9d0\uc744 \ud310\ub9e4\ud574 \ubcf4\uc720 \uce78\uc744 \ube44\uc6c1\ub2c8\ub2e4"
 return A.ah(B.p,A.a([o,m,l,r,A.K(p,A.C(n,p,p,p,A.L(p,p,B.bl,p,p,p,p,p,p,p,p,26,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),B.o,p,B.j),p,p,60,60,632,p),A.K(p,A.bp("btn_sub",p,p,new A.aST(a),"\ucde8\uc18c",B.f,p,0.3695652173913043),92,p,117,p,720,200),A.K(p,A.bp("btn_main",p,p,new A.aSU(a),"\ud310\ub9e4",B.f,p,0.3695652173913043),92,p,333,p,720,270)],s),B.m,B.u)},
 $S:146}
 A.aST.prototype={
@@ -110120,10 +110120,10 @@ i=h==null
 s=!i
 r=s&&$.cm<h
 q=A.as(B.ba,B.kw)
-p=A.lI(i?"\ubcf4\uc720 \uce78\uc774 \uac00\ub4dd \ucc3c\uc5b4\uc694":"\ubcf4\uc720 \uce78 \ud655\uc7a5",B.kw)
+p=A.lI(i?"\ubcf4\uc720 \uce78\uc774 \uac00\ub4dd \ucc3c\uc2b5\ub2c8\ub2e4":"\ubcf4\uc720 \uce78 \ud655\uc7a5",B.kw)
 o=!s||this.a?118:138
-if(i)n="\ubcf4\uc720 \uce78\uc744 \ub354 \ub298\ub9b4 \uc218 \uc5c6\uc5b4\uc694.\n\ub300\uae30 \uc911\uc778 \ub9d0\uc744 \ud310\ub9e4\ud574 \uce78\uc744 \ube44\uc6cc \uc8fc\uc138\uc694."
-else n=this.a?"\ub0b4 \ub9d0\uc758 \ubcf4\uc720 \uce78\uc774 \ubaa8\uc790\ub77c\uc694.\n\ubcf4\uc720 \uce78\uc744 \ud655\uc7a5\ud560\uae4c\uc694?":"\ubcf4\uc720 \uce78\uc744 \ud655\uc7a5\ud560\uae4c\uc694?"
+if(i)n="\ubcf4\uc720 \uce78\uc744 \ub354 \ub298\ub9b4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.\n\ub300\uae30 \uc911\uc778 \ub9d0\uc744 \ud310\ub9e4\ud574 \uce78\uc744 \ube44\uc6cc \uc8fc\uc2ed\uc2dc\uc624."
+else n=this.a?"\ub0b4 \ub9d0\uc758 \ubcf4\uc720 \uce78\uc774 \ubaa8\uc790\ub78d\ub2c8\ub2e4.\n\ubcf4\uc720 \uce78\uc744 \ud655\uc7a5\ud558\uaca0\uc2b5\ub2c8\uae4c?":"\ubcf4\uc720 \uce78\uc744 \ud655\uc7a5\ud558\uaca0\uc2b5\ub2c8\uae4c?"
 o=A.K(j,A.C(n,j,j,j,A.L(j,j,B.b6,j,j,j,j,j,j,j,j,30,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j),j,j,70,70,350+o,j)
 n=A.bz(14)
 m=A.bL(B.bv,2)
@@ -110135,7 +110135,7 @@ q=A.a([q,p,o,A.K(j,A.b1(j,A.b4(k,B.n,B.ao,B.C),B.k,j,j,new A.an(B.Nl,j,m,n,j,j,B
 if(s){s=A.C("\uac00\uc9c4 \uae08\uc6d0\ubcf4  ",j,j,j,A.L(j,j,B.bl,j,j,j,j,j,j,j,j,26,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j)
 p=A.BL($.cm)
 s=A.a([s,B.tf,A.C(" "+p,j,j,j,A.L(j,j,r?B.re:B.b6,j,j,j,j,j,j,j,j,28,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j)],l)
-if(r)s.push(A.C("   \uae08\uc6d0\ubcf4\uac00 \ubaa8\uc790\ub77c\uc694",j,j,j,A.L(j,j,B.re,j,j,j,j,j,j,j,j,26,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j))
+if(r)s.push(A.C("   \uae08\uc6d0\ubcf4\uac00 \ubaa8\uc790\ub78d\ub2c8\ub2e4",j,j,j,A.L(j,j,B.re,j,j,j,j,j,j,j,j,26,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j))
 q.push(A.K(j,A.b4(s,B.n,B.ao,B.C),j,j,0,0,708,j))}s=i?"\ub2eb\uae30":"\ucde8\uc18c"
 q.push(A.K(j,A.bp("btn_sub",j,j,new A.aSX(a),s,B.f,j,0.3695652173913043),92,j,84,j,776,220))
 if(i)i=A.a([A.C("\ub0b4 \ub9d0 \ubcf4\uae30",j,j,j,A.L(j,j,B.I,j,j,j,j,j,j,j,j,32,j,j,j,j,1.3,!0,j,j,j,j,j,j,j,j),B.o,j,B.j)],l)
@@ -116091,8 +116091,8 @@ B.qW=new A.hO(B.f,null,null,B.LD,null)
 B.bl=new A.h(1,0.9098039215686274,0.8117647058823529,0.6039215686274509,B.d)
 B.agl=new A.I(!0,B.bl,null,null,null,null,26,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.j=new A.jU(1)
-B.aj4=new A.jO("\ub0b4 \ub9d0 \ubbf8\ub9ac\ubcf4\uae30",null,B.agl,null,null,null,B.j,null,null,null)
-B.LA=new A.hO(B.f,null,null,B.aj4,null)
+B.aj3=new A.jO("\ub0b4 \ub9d0 \ubbf8\ub9ac\ubcf4\uae30",null,B.agl,null,null,null,B.j,null,null,null)
+B.LA=new A.hO(B.f,null,null,B.aj3,null)
 B.LB=new A.CZ(null,null,null,null,null,null,null,null,null)
 B.eB=new A.xk(0,"none")
 B.eC=new A.xk(1,"isTrue")
@@ -116572,9 +116572,9 @@ B.amL=new A.abY(1,"traversalOrder")
 B.MP=new A.h(0.7019607843137254,0.22745098039215686,0.08627450980392157,0.03137254901960784,B.d)
 B.Ny=new A.h(0.5490196078431373,0.22745098039215686,0.08627450980392157,0.03137254901960784,B.d)
 B.OR=new A.h(0,0.22745098039215686,0.08627450980392157,0.03137254901960784,B.d)
-B.XP=s([B.MP,B.Ny,B.OR],t.O)
+B.XO=s([B.MP,B.Ny,B.OR],t.O)
 B.uH=s([0,0.6,1],t.n)
-B.a7e=new A.j_(B.f,0.5,B.S,null,0,B.XP,B.uH,null)
+B.a7e=new A.j_(B.f,0.5,B.S,null,0,B.XO,B.uH,null)
 B.Jj=new A.an(null,null,null,null,null,B.a7e,B.at)
 B.aa=new A.Ra(0,"background")
 B.Rj=new A.h7(B.Jj,B.aa,null,null)
@@ -117080,6 +117080,18 @@ B.Wh=s(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
 B.uJ=s([2,5,8],t.t)
 B.Wj=s(["\uc6d4","\ud654","\uc218","\ubaa9","\uae08","\ud1a0","\uc77c"],t.s)
 B.jF=s([30,50,80],t.t)
+B.a8H=new A.bV("p01","\uad11\uace0 \uc5c6\uc74c","\ud310\uc774 \ub05d\ub098\ub3c4 \uad11\uace0 \uc5c6\uc774 \ubc14\ub85c \ub2e4\uc74c \ud310")
+B.a90=new A.bV("p09","\uc7a5\uc218 14\uba85 \uae08\uc7a5","\ucd08\xb7\ud55c \uc5b4\ub290 \ucabd\uc774\ub4e0 \uae08\uc7a5 \uc7a5\uc218\ub85c")
+B.a8T=new A.bV("p02","\uae08\uc6d0\ubcf4 120 \ubc14\ub85c","\uc0ac\ub294 \uc21c\uac04 \ubc14\ub85c \ubc1b\uc2b5\ub2c8\ub2e4")
+B.a8B=new A.bV("p05","\ud310 \ubcf4\uc0c1 2\ubc30","\uc5fd\uc804\xb7\uacbd\ud5d8\uce58\ub97c \ub450 \ubc30\ub85c")
+B.a8Z=new A.bV("p08","\ubaa8\ub450 \ubd80\ud65c \ubb34\ub8cc","\uc4f0\ub7ec\uc9c4 \ub9d0\uc744 \uae08\uc6d0\ubcf4 \uc5c6\uc774 \ud55c\uaebc\ubc88\uc5d0")
+B.a8O=new A.bV("p11","\ucc28 1\ub300 \ub354","\ucc28\ub97c \ud558\ub098 \ub354 \ub370\ub824\uac11\ub2c8\ub2e4")
+B.a8E=new A.bV("p03","\ub9e4\uc77c \uae08\uc6d0\ubcf4 10","30\uc77c\uc774\uba74 \uae08\uc6d0\ubcf4 300")
+B.a8L=new A.bV("p10","\ud669\uae08 \uc6a9\uad81 \ud310\xb7\ud669\uae08 \uc6a9 \ub9d0","VIP \uc804\uc6a9 \uafb8\ubbf8\uae30")
+B.a8F=new A.bV("p07","\ubcf4\uae09 2\ubc30 \xb7 \uad11\uace0 \uc5c6\uc774","\ubcf4\uae09 \uc218\ub808\ub97c \uad11\uace0 \uc5c6\uc774 \ub450 \ubc30\ub85c")
+B.a8X=new A.bV("p04","\ub9e4\uc77c \ubb34\ub974\uae30\xb7\ubc29\ud328 1\uac1c\uc529","\ub0a0\ub9c8\ub2e4 \ud558\ub098\uc529 \ub4e4\uc5b4\uc635\ub2c8\ub2e4")
+B.a8W=new A.bV("p06","\ucd9c\uc11d \ubcf4\uc0c1 2\ubc30","\ub9e4\uc77c \ucd9c\uc11d \uc120\ubb3c\uc744 \ub450 \ubc30\ub85c")
+B.he=s([B.a8H,B.a90,B.a8T,B.a8B,B.a8Z,B.a8O,B.a8E,B.a8L,B.a8F,B.a8X,B.a8W],t.wY)
 B.uK=s([3,2,1],t.t)
 B.Wk=s([3,2,1,0],t.t)
 B.jG=s([3,6,9],t.t)
@@ -117120,21 +117132,21 @@ B.d7=s([5,6,7,8],t.t)
 B.uL=s([0,4,12,1,5,13,3,7,15],t.t)
 B.a8G=new A.bV("king","\uc655","\uae08\uc7a5 \uad70\uc8fc")
 B.a92=new A.bV("guard","\uc0ac","\uae08\uc7a5 \ucc38\ubaa8")
-B.a8V=new A.bV("chariot","\ucc28","\uae08\uc7a5 \uc804\ucc28\ub300")
-B.a8O=new A.bV("horse","\ub9c8","\uae08\uc7a5 \uae30\ubcd1")
-B.a8T=new A.bV("elephant","\uc0c1","\uae08\uc7a5 \uc911\uc7a5\ubcd1")
-B.a8J=new A.bV("cannon","\ud3ec","\uae08\uc7a5 \ud654\ud3ec \uc7a5\uc778")
+B.a8U=new A.bV("chariot","\ucc28","\uae08\uc7a5 \uc804\ucc28\ub300")
+B.a8N=new A.bV("horse","\ub9c8","\uae08\uc7a5 \uae30\ubcd1")
+B.a8S=new A.bV("elephant","\uc0c1","\uae08\uc7a5 \uc911\uc7a5\ubcd1")
+B.a8I=new A.bV("cannon","\ud3ec","\uae08\uc7a5 \ud654\ud3ec \uc7a5\uc778")
 B.a91=new A.bV("soldier","\uc878","\uae08\uc7a5 \ubcf4\ubcd1")
-B.X_=s([B.a8G,B.a92,B.a8V,B.a8O,B.a8T,B.a8J,B.a91],t.wY)
+B.X_=s([B.a8G,B.a92,B.a8U,B.a8N,B.a8S,B.a8I,B.a91],t.wY)
 B.eH=new A.h(0.6,0,0,0,B.d)
 B.oo=new A.f(0,3)
 B.JC=new A.cG(0,B.a0,B.eH,B.oo,8)
 B.X1=s([B.JC],t.V)
 B.X3=s([1,1.6,2.4],t.n)
-B.a8R=new A.bV("ko","\ud55c\uad6d\uc5b4",!0)
-B.a8W=new A.bV("en","English",!1)
-B.a8S=new A.bV("ja","\u65e5\u672c\u8a9e",!1)
-B.X5=s([B.a8R,B.a8W,B.a8S],A.am("B<+(q,q,D)>"))
+B.a8Q=new A.bV("ko","\ud55c\uad6d\uc5b4",!0)
+B.a8V=new A.bV("en","English",!1)
+B.a8R=new A.bV("ja","\u65e5\u672c\u8a9e",!1)
+B.X5=s([B.a8Q,B.a8V,B.a8R],A.am("B<+(q,q,D)>"))
 B.X6=s([78,82,86],t.n)
 B.alr=new A.ja(0,1)
 B.alw=new A.ja(0.5,1)
@@ -117202,10 +117214,10 @@ B.adH=new A.eC("najeon","\ub098\uc804 \uc790\uac1c \ud310","\uac80\uc740 \uc63b\
 B.adC=new A.eC("royal_silk","\uc655\uc2e4 \ube44\ub2e8 \ubcd1\ud48d \ud310","\uc790\ub2e8 \ud2c0\uc5d0 \ubd09\ud669\uacfc \ubaa8\ub780 \uc790\uc218",64400,150)
 B.adJ=new A.eC("gold_dragon","\ud669\uae08 \uc6a9\uad81 \ud310","VIP \uc804\uc6a9 \xb7 \uae08\ubc15 \ubc14\ud0d5\uc5d0 \uae08\ub8e1 \ub124 \ub9c8\ub9ac",0,300)
 B.nI=s([B.adx,B.adD,B.adB,B.adv,B.adw,B.adH,B.adC,B.adJ],t.qk)
-B.a8L=new A.bV(0.16,0.14,0.32)
+B.a8K=new A.bV(0.16,0.14,0.32)
 B.a8A=new A.bV(0.86,0.32,0.25)
 B.a9_=new A.bV(0.62,0.82,0.22)
-B.XE=s([B.a8L,B.a8A,B.a9_],A.am("B<+(z,z,z)>"))
+B.XE=s([B.a8K,B.a8A,B.a9_],A.am("B<+(z,z,z)>"))
 B.ad9=new A.N(100,88)
 B.GQ=new A.N(98,100)
 B.GN=new A.N(100,90)
@@ -117231,10 +117243,6 @@ B.rJ=new A.h(0,0.22745098039215686,0.16470588235294117,0.09411764705882353,B.d)
 B.XL=s([B.rD,B.rJ],t.O)
 B.m8=new A.h(1,1,0.9490196078431372,0.6,B.d)
 B.nJ=s([B.m8,B.q],t.O)
-B.a7X=new A.R("shield","\ub9d0\uc744 \ud55c \ubc88 \uc9c0\ucf1c\uc694.")
-B.a7P=new A.R("undo","\ud55c \uc218 \ub418\ub3cc\ub824\uc694.")
-B.a7E=new A.R("pass","\ucc28\ub840\ub97c \ub118\uaca8\uc694.")
-B.XO=s([B.a7X,B.a7P,B.a7E],t.Wy)
 B.uN=s([1,1.07,1.12],t.n)
 B.adz=new A.eC("default","\ub098\ubb34 \ub9d0","\uae30\ubcf8 \ub9d0",0,0)
 B.adA=new A.eC("jade","\uc625 \ub9d0","\uccad\ub3d9 \ud14c\ub97c \ub450\ub978 \ubc31\uc625",3800,10)
@@ -117244,7 +117252,7 @@ B.adG=new A.eC("porcelain","\uccad\ud654 \ubc31\uc790 \ub9d0","\ud770 \ubc31\uc7
 B.adI=new A.eC("najeon","\uc790\uac1c \uce60\uae30 \ub9d0","\uac80\uc740 \uc63b\uce60\uc5d0 \ubb34\uc9c0\uac2f\ube5b \uc790\uac1c",38e3,100)
 B.adF=new A.eC("medallion","\uc7a5\uc218 \uba54\ub2ec \ub9d0","\uc7a5\uc218 \ucd08\uc0c1\uc744 \uc0c8\uae34 \uba54\ub2ec",56900,150)
 B.ady=new A.eC("gold_dragon","\ud669\uae08 \uc6a9 \ub9d0","VIP \uc804\uc6a9 \xb7 \uc6a9\uc744 \ub450\ub978 \uae08 \ud314\uac01",0,300)
-B.hf=s([B.adz,B.adA,B.adK,B.adE,B.adG,B.adI,B.adF,B.ady],t.qk)
+B.hg=s([B.adz,B.adA,B.adK,B.adE,B.adG,B.adI,B.adF,B.ady],t.qk)
 B.Zs=s(["s","s","ss","ss","ss","sss","sss","sss","ssss","sss"],t.s)
 B.aer=new A.dg("\uc0b0 \uc5b4\uadc0",10,3,99,B.Zs,!1)
 B.Zf=s(["s","s","ss","sh","se","ssh","ssh","she","sshe","gsshe"],t.s)
@@ -117271,7 +117279,11 @@ B.Pp=new A.h(1,0.8509803921568627,0.5098039215686274,0.16862745098039217,B.d)
 B.Ps=new A.h(1,0.7019607843137254,0.1411764705882353,0.17254901960784313,B.d)
 B.jI=s([B.rN,B.Pp,B.Ps],t.O)
 B.JD=new A.cG(0,B.a0,B.m3,B.oo,8)
-B.XT=s([B.JD],t.V)
+B.XS=s([B.JD],t.V)
+B.a8c=new A.R("shield","\ub9d0\uc744 \ud55c \ubc88 \uc9c0\ud0b5\ub2c8\ub2e4.")
+B.a7P=new A.R("undo","\ud55c \uc218 \ub418\ub3cc\ub9bd\ub2c8\ub2e4.")
+B.a7S=new A.R("pass","\ucc28\ub840\ub97c \ub118\uae41\ub2c8\ub2e4.")
+B.XT=s([B.a8c,B.a7P,B.a7S],t.Wy)
 B.Tu=new A.nN(1,0)
 B.Tw=new A.nN(1.15,34)
 B.Tv=new A.nN(1.3,40)
@@ -117293,7 +117305,7 @@ B.cw=new A.hn(8,"helperError")
 B.cx=new A.hn(9,"counter")
 B.dL=new A.hn(10,"container")
 B.Y2=s([B.bj,B.bE,B.aH,B.bM,B.bN,B.bO,B.aQ,B.bu,B.cw,B.cx,B.dL],A.am("B<hn>"))
-B.hg=s(["trap","shield_gift","guard_array","drum","regroup","pierce","spare_shield","loot_shield","promote","pursue","bind","presence","supply","revive"],t.s)
+B.hh=s(["trap","shield_gift","guard_array","drum","regroup","pierce","spare_shield","loot_shield","promote","pursue","bind","presence","supply","revive"],t.s)
 B.a0h=new A.yA(0,"defaultSource")
 B.a0i=new A.yA(1,"cache")
 B.Y3=s([B.a0h,B.a0i],A.am("B<yA>"))
@@ -117312,15 +117324,15 @@ B.alm=new A.oW(6,0.11)
 B.alk=new A.oW(8,0.12)
 B.alj=new A.oW(12,0.14)
 B.uR=s([B.ali,B.aln,B.all,B.alm,B.alk,B.alj],A.am("B<oW>"))
-B.a8b=new A.R("text","\uae00\uc790 \ud06c\uae30")
-B.a8a=new A.R("sound","\uc18c\ub9ac")
-B.a7T=new A.R("lang","\uc5b8\uc5b4")
+B.a8a=new A.R("text","\uae00\uc790 \ud06c\uae30")
+B.a89=new A.R("sound","\uc18c\ub9ac")
+B.a7R=new A.R("lang","\uc5b8\uc5b4")
 B.a8y=new A.R("account","\uacc4\uc815")
-B.a7R=new A.R("restore","\uad6c\ub9e4 \ubcf5\uc6d0")
-B.a87=new A.R("guide","\uc548\ub0b4 \ub2e4\uc2dc \ucf1c\uae30")
-B.a7V=new A.R("support","\uace0\uac1d \uc9c0\uc6d0")
-B.a7O=new A.R("info","\uc815\ubcf4")
-B.Y7=s([B.a8b,B.a8a,B.a7T,B.a8y,B.a7R,B.a87,B.a7V,B.a7O],t.Wy)
+B.a7O=new A.R("restore","\uad6c\ub9e4 \ubcf5\uc6d0")
+B.a86=new A.R("guide","\uc548\ub0b4 \ub2e4\uc2dc \ucf1c\uae30")
+B.a7U=new A.R("support","\uace0\uac1d \uc9c0\uc6d0")
+B.a7N=new A.R("info","\uc815\ubcf4")
+B.Y7=s([B.a8a,B.a89,B.a7R,B.a8y,B.a7O,B.a86,B.a7U,B.a7N],t.Wy)
 B.Yb=s([6,0,5,1,4,2,3],t.t)
 B.adR=new A.oC(1,"server")
 B.adS=new A.oC(2,"cache")
@@ -117368,18 +117380,6 @@ B.aj=new A.IL(1,"ltr")
 B.nL=s([B.b2,B.aj],A.am("B<IL>"))
 B.Og=new A.h(1,0.7215686274509804,1,0.7843137254901961,B.d)
 B.YB=s([B.Og,B.q,B.m8],t.O)
-B.a8H=new A.bV("p01","\uad11\uace0 \uc5c6\uc74c","\ud310\uc774 \ub05d\ub098\ub3c4 \uad11\uace0 \uc5c6\uc774 \ubc14\ub85c \ub2e4\uc74c \ud310")
-B.a90=new A.bV("p09","\uc7a5\uc218 14\uba85 \uae08\uc7a5","\ucd08\xb7\ud55c \uc5b4\ub290 \ucabd\uc774\ub4e0 \uae08\uc7a5 \uc7a5\uc218\ub85c")
-B.a8P=new A.bV("p02","\uae08\uc6d0\ubcf4 120 \ubc14\ub85c","\uc0ac\ub294 \uc21c\uac04 \ubc14\ub85c \ubc1b\uc544\uc694")
-B.a8B=new A.bV("p05","\ud310 \ubcf4\uc0c1 2\ubc30","\uc5fd\uc804\xb7\uacbd\ud5d8\uce58\ub97c \ub450 \ubc30\ub85c")
-B.a8Z=new A.bV("p08","\ubaa8\ub450 \ubd80\ud65c \ubb34\ub8cc","\uc4f0\ub7ec\uc9c4 \ub9d0\uc744 \uae08\uc6d0\ubcf4 \uc5c6\uc774 \ud55c\uaebc\ubc88\uc5d0")
-B.a8U=new A.bV("p11","\ucc28 1\ub300 \ub354","\ucc28\ub97c \ud558\ub098 \ub354 \ub370\ub824\uac00\uc694")
-B.a8E=new A.bV("p03","\ub9e4\uc77c \uae08\uc6d0\ubcf4 10","30\uc77c\uc774\uba74 \uae08\uc6d0\ubcf4 300")
-B.a8M=new A.bV("p10","\ud669\uae08 \uc6a9\uad81 \ud310\xb7\ud669\uae08 \uc6a9 \ub9d0","VIP \uc804\uc6a9 \uafb8\ubbf8\uae30")
-B.a8F=new A.bV("p07","\ubcf4\uae09 2\ubc30 \xb7 \uad11\uace0 \uc5c6\uc774","\ubcf4\uae09 \uc218\ub808\ub97c \uad11\uace0 \uc5c6\uc774 \ub450 \ubc30\ub85c")
-B.a8I=new A.bV("p04","\ub9e4\uc77c \ubb34\ub974\uae30\xb7\ubc29\ud328 1\uac1c\uc529","\ub0a0\ub9c8\ub2e4 \ud558\ub098\uc529 \ub4e4\uc5b4\uc640\uc694")
-B.a8X=new A.bV("p06","\ucd9c\uc11d \ubcf4\uc0c1 2\ubc30","\ub9e4\uc77c \ucd9c\uc11d \uc120\ubb3c\uc744 \ub450 \ubc30\ub85c")
-B.hh=s([B.a8H,B.a90,B.a8P,B.a8B,B.a8Z,B.a8U,B.a8E,B.a8M,B.a8F,B.a8I,B.a8X],t.wY)
 B.WJ=s([258,614,233,612,219,607,199,608,186,614,157,613,148,616,133,616,117,612,53,612,44,608,35,608,24,613,1,618,6,626,9,638,24,665,30,684,24,719,15,731,9,745,44,756,67,767,75,767,89,761,108,765,142,766,167,753,207,745,220,746,233,753,245,726,250,706,247,695,250,665,248,632],t.n)
 B.a_J=s([249,632,251,665,248,685,251,706,235,754,259,756,270,761,301,762,312,760,327,772,339,773,388,751,400,750,427,755,458,769,467,769,474,772,484,770,471,745,468,729,458,703,458,685,454,672,458,652,413,635,374,635,346,629,303,609,268,608,259,615],t.n)
 B.a_g=s([459,653,455,665,459,685,459,703,469,729,472,745,485,770,499,769,507,765,523,767,548,766,561,769,579,779,621,779,636,772,652,760,671,753,699,749,691,733,685,706,687,676,694,657,694,642,687,611,681,607,598,607,581,605,565,608,534,597,493,594,487,604,485,617,474,639],t.n)
@@ -117408,18 +117408,18 @@ B.YR=s([B.L1,B.L2,B.L3,B.dt],A.am("B<tb>"))
 B.eY=s(["king","guard","chariot","cannon","horse","elephant","soldier"],t.s)
 B.YU=s([0,0.0001,1],t.n)
 B.a7w=new A.R(1,2)
-B.a7J=new A.R(5,2)
+B.a7I=new A.R(5,2)
 B.a7m=new A.R(0,3)
 B.a7C=new A.R(2,3)
-B.a7G=new A.R(4,3)
-B.a7L=new A.R(6,3)
+B.a7F=new A.R(4,3)
+B.a7K=new A.R(6,3)
 B.a7n=new A.R(0,4)
 B.a7D=new A.R(2,4)
-B.a7H=new A.R(4,4)
-B.a7M=new A.R(6,4)
+B.a7G=new A.R(4,4)
+B.a7L=new A.R(6,4)
 B.a7x=new A.R(1,5)
-B.a7K=new A.R(5,5)
-B.YW=s([B.a7w,B.a7J,B.a7m,B.a7C,B.a7G,B.a7L,B.a7n,B.a7D,B.a7H,B.a7M,B.a7x,B.a7K],t.gX)
+B.a7J=new A.R(5,5)
+B.YW=s([B.a7w,B.a7I,B.a7m,B.a7C,B.a7F,B.a7K,B.a7n,B.a7D,B.a7G,B.a7L,B.a7x,B.a7J],t.gX)
 B.cg=new A.i_(1,"fuchsia")
 B.YX=s([B.aP,B.cg,B.a6,B.c7,B.br,B.c8],A.am("B<i_>"))
 B.HI=new A.AJ(0,"topLeft")
@@ -117441,19 +117441,19 @@ B.Ld=new A.F(1,-1)
 B.uW=s([B.La,B.Lz,B.Ld,B.y],t.T)
 B.a8p=new A.R(0.01339448,0.05994973)
 B.a8o=new A.R(0.13664115,0.13592082)
-B.a81=new A.R(0.24545546,0.14099516)
-B.a89=new A.R(0.32353151,0.12808021)
+B.a80=new A.R(0.24545546,0.14099516)
+B.a88=new A.R(0.32353151,0.12808021)
 B.a8n=new A.R(0.39093068,0.11726264)
 B.a7t=new A.R(0.448478,0.10808278)
-B.a7W=new A.R(0.49817452,0.10026175)
-B.a82=new A.R(0.54105583,0.09344429)
-B.a7S=new A.R(0.57812578,0.08748984)
+B.a7V=new A.R(0.49817452,0.10026175)
+B.a81=new A.R(0.54105583,0.09344429)
+B.a7Q=new A.R(0.57812578,0.08748984)
 B.a8h=new A.R(0.61050961,0.08224722)
 B.a8u=new A.R(0.63903989,0.07759639)
-B.a7U=new A.R(0.66416338,0.0734653)
+B.a7T=new A.R(0.66416338,0.0734653)
 B.a7A=new A.R(0.68675338,0.06974996)
 B.a8i=new A.R(0.70678034,0.06529512)
-B.uX=s([B.a8p,B.a8o,B.a81,B.a89,B.a8n,B.a7t,B.a7W,B.a82,B.a7S,B.a8h,B.a8u,B.a7U,B.a7A,B.a8i],t.UO)
+B.uX=s([B.a8p,B.a8o,B.a80,B.a88,B.a8n,B.a7t,B.a7V,B.a81,B.a7Q,B.a8h,B.a8u,B.a7T,B.a7A,B.a8i],t.UO)
 B.Z4=s([0.05,0.27,0.49],t.n)
 B.Z7=s([35,30,20,25,30,35,30,25,25],t.n)
 B.Wb=s(["Sc","shh","shC","Shhc","Shcc","shcr","sHhcc","shhCc","Shccr","ggSHR"],t.s)
@@ -117472,8 +117472,8 @@ B.WI=s(["sr","shC","SHr","Shcr","shCr","SHrr","sHErr","SHErr","SHERr","ggsHccRr"
 B.aek=new A.dg("\uad6c\ub984 \uc808\ubcbd",10,0.93,1,B.WI,!0)
 B.Y8=s(["sr","shC","SHr","sHcr","shrr","SHrr","SHErr","shERr","shERR","ggShhccRr"],t.s)
 B.aeh=new A.dg("\ub208 \ub36e\uc778 \ub2a5\uc120",10,0.89,1,B.Y8,!0)
-B.XS=s(["Sr","ShC","shR","shCr","shrr","shRr","SheRr","sHeRr","sHeRR","ggsHhccRr"],t.s)
-B.aej=new A.dg("\uad81\uad90 \uacc4\ub2e8",10,0.84,1,B.XS,!0)
+B.XR=s(["Sr","ShC","shR","shCr","shrr","shRr","SheRr","sHeRr","sHeRR","ggsHhccRr"],t.s)
+B.aej=new A.dg("\uad81\uad90 \uacc4\ub2e8",10,0.84,1,B.XR,!0)
 B.YE=s(["Sr","shr","ShR","ShCr","Shrr","ShRr","shERr","sHERr","sHERR","ggshhCcRr"],t.s)
 B.aen=new A.dg("\ud55c\ub098\ub77c \uad81\uad90",10,0.8,1,B.YE,!0)
 B.Za=s([B.ae1,B.ae2,B.aem,B.aee,B.aet,B.ae6,B.aek,B.aeh,B.aej,B.aen],t.Ro)
@@ -118269,13 +118269,13 @@ B.aba=new A.fY(B.dq,B.kH)
 B.p1=new A.fY(B.c2,B.hV)
 B.a1R=new A.d0([B.kU,B.Kx,B.kX,B.qA,B.acJ,B.qA,B.GI,B.qB,B.GJ,B.qH,B.Gx,B.qI,B.l_,B.ab9,B.l0,B.ab8,B.kY,B.abb,B.kZ,B.aba,B.hZ,B.p1,B.i1,B.kI],t.Fp)
 B.k2={soldier:0,guard:1,elephant:2,horse:3,cannon:4,chariot:5}
-B.a7I=new A.R(5400,15)
-B.a7N=new A.R(7300,20)
+B.a7H=new A.R(5400,15)
+B.a7M=new A.R(7300,20)
 B.a7q=new A.R(10900,30)
 B.a7r=new A.R(12700,35)
 B.a7s=new A.R(14500,40)
 B.a7z=new A.R(25400,70)
-B.f_=new A.ab(B.k2,[B.a7I,B.a7N,B.a7q,B.a7r,B.a7s,B.a7z],A.am("ab<q,+(n,n)>"))
+B.f_=new A.ab(B.k2,[B.a7H,B.a7M,B.a7q,B.a7r,B.a7s,B.a7z],A.am("ab<q,+(n,n)>"))
 B.o4=new A.ab(B.k2,[6,6,10,10,15,15],t.eL)
 B.dA=new A.ab(B.k2,[4,2,2,2,2,2],t.eL)
 B.a1S=new A.ab(B.k2,[1,1,1.5,1.5,2,2],A.am("ab<q,z>"))
@@ -118302,7 +118302,7 @@ B.dx=s([2,32,32,32,32],t.n)
 B.v4=s([2,54,54,54,54],t.n)
 B.uU=s([2,56,56,56,56],t.n)
 B.a_k=s([2,72,72,72,72],t.n)
-B.XR=s([2,50,50,50,50],t.n)
+B.XQ=s([2,50,50,50,50],t.n)
 B.uV=s([2,27,27,27,27],t.n)
 B.aC=s([2,24,24,24,24],t.n)
 B.hj=s([2,22,22,22,22],t.n)
@@ -118310,13 +118310,13 @@ B.a_V=s([2,64,64,64,64],t.n)
 B.d9=s([2,44,44,44,44],t.n)
 B.a_E=s([2,62,62,62,62],t.n)
 B.X7=s([2,96,96,96,96],t.n)
-B.he=s([2,38,38,38,38],t.n)
+B.hf=s([2,38,38,38,38],t.n)
 B.hn=s([2,36,36,36,36],t.n)
 B.Xt=s([2,25,25,25,25],t.n)
 B.a_t=s([2,20,20,20,20],t.n)
 B.Xg=s([2,42,42,42,42],t.n)
 B.XD=s([2,23,23,23,23],t.n)
-B.a1Y=new A.ab(B.a3Z,[B.by,B.by,B.am,B.by,B.by,B.am,B.bT,B.b7,B.am,B.by,B.by,B.be,B.dx,B.v4,B.bT,B.by,B.uU,B.uU,B.a_k,B.XR,B.uV,B.bT,B.aC,B.hj,B.a_V,B.am,B.am,B.am,B.d9,B.a_E,B.X7,B.bT,B.am,B.hj,B.be,B.be,B.be,B.be,B.be,B.be,B.b7,B.dx,B.dx,B.am,B.am,B.am,B.he,B.am,B.am,B.he,B.bT,B.aC,B.am,B.uV,B.hn,B.hn,B.Xt,B.he,B.by,B.am,B.be,B.bT,B.am,B.am,B.am,B.am,B.am,B.am,B.d9,B.be,B.aC,B.bT,B.by,B.aC,B.aC,B.aC,B.am,B.bT,B.by,B.hj,B.bT,B.b7,B.be,B.b7,B.b7,B.by,B.dx,B.am,B.dx,B.be,B.be,B.be,B.be,B.he,B.b7,B.b7,B.b7,B.d9,B.bT,B.b7,B.be,B.b7,B.hn,B.be,B.b7,B.b7,B.d9,B.am,B.by,B.dx,B.aC,B.aC,B.a_t,B.hn,B.dx,B.bT,B.aC,B.hj,B.am,B.am,B.b7,B.am,B.bT,B.aC,B.be,B.d9,B.aC,B.b7,B.hj,B.aC,B.am,B.aC,B.d9,B.aC,B.Xg,B.by,B.by,B.am,B.aC,B.aC,B.XD,B.aC,B.am,B.d9,B.aC,B.aC,B.aC,B.b7,B.b7,B.b7,B.aC,B.by,B.he,B.v4,B.b7,B.b7,B.b7,B.bT,B.dx,B.aC,B.bT,B.be,B.am,B.d9,B.aC,B.d9,B.hn,B.by,B.aC,B.aC],A.am("ab<q,X<z>>"))
+B.a1Y=new A.ab(B.a3Z,[B.by,B.by,B.am,B.by,B.by,B.am,B.bT,B.b7,B.am,B.by,B.by,B.be,B.dx,B.v4,B.bT,B.by,B.uU,B.uU,B.a_k,B.XQ,B.uV,B.bT,B.aC,B.hj,B.a_V,B.am,B.am,B.am,B.d9,B.a_E,B.X7,B.bT,B.am,B.hj,B.be,B.be,B.be,B.be,B.be,B.be,B.b7,B.dx,B.dx,B.am,B.am,B.am,B.hf,B.am,B.am,B.hf,B.bT,B.aC,B.am,B.uV,B.hn,B.hn,B.Xt,B.hf,B.by,B.am,B.be,B.bT,B.am,B.am,B.am,B.am,B.am,B.am,B.d9,B.be,B.aC,B.bT,B.by,B.aC,B.aC,B.aC,B.am,B.bT,B.by,B.hj,B.bT,B.b7,B.be,B.b7,B.b7,B.by,B.dx,B.am,B.dx,B.be,B.be,B.be,B.be,B.hf,B.b7,B.b7,B.b7,B.d9,B.bT,B.b7,B.be,B.b7,B.hn,B.be,B.b7,B.b7,B.d9,B.am,B.by,B.dx,B.aC,B.aC,B.a_t,B.hn,B.dx,B.bT,B.aC,B.hj,B.am,B.am,B.b7,B.am,B.bT,B.aC,B.be,B.d9,B.aC,B.b7,B.hj,B.aC,B.am,B.aC,B.d9,B.aC,B.Xg,B.by,B.by,B.am,B.aC,B.aC,B.XD,B.aC,B.am,B.d9,B.aC,B.aC,B.aC,B.b7,B.b7,B.b7,B.aC,B.by,B.hf,B.v4,B.b7,B.b7,B.b7,B.bT,B.dx,B.aC,B.bT,B.be,B.am,B.d9,B.aC,B.d9,B.hn,B.by,B.aC,B.aC],A.am("ab<q,X<z>>"))
 B.a1Z=new A.d0([0,"FontWeight.w100",1,"FontWeight.w200",2,"FontWeight.w300",3,"FontWeight.w400",4,"FontWeight.w500",5,"FontWeight.w600",6,"FontWeight.w700",7,"FontWeight.w800",8,"FontWeight.w900"],t.TM)
 B.a44={undo:0,shield:1,pass:2}
 B.Ai=new A.ab(B.a44,["\ubb34\ub974\uae30","\ubc29\ud328","\ud55c \uc218 \uc27c"],t.u)
@@ -118663,7 +118663,7 @@ B.YJ=s([8589934850,8589934850,8589934851,null],t.Z)
 B.Ax=new A.d0(["*",B.WB,"+",B.WC,"-",B.WD,".",B.WE,"/",B.WF,"0",B.WG,"1",B.WH,"2",B.WM,"3",B.WO,"4",B.WP,"5",B.WQ,"6",B.WR,"7",B.WS,"8",B.WT,"9",B.WV,"Alt",B.YG,"AltGraph",B.Wq,"ArrowDown",B.Wr,"ArrowLeft",B.Ws,"ArrowRight",B.Wt,"ArrowUp",B.Wu,"Clear",B.Wz,"Control",B.YH,"Delete",B.Wp,"End",B.Wv,"Enter",B.Wo,"Home",B.Ww,"Insert",B.WA,"Meta",B.YI,"PageDown",B.Wx,"PageUp",B.Wy,"Shift",B.YJ],A.am("d0<q,X<n?>>"))
 B.WU=s([B.vo,null,null,B.A4],t.L)
 B.ZN=s([B.zR,null,null,B.A5],t.L)
-B.XQ=s([B.zS,null,null,B.A6],t.L)
+B.XP=s([B.zS,null,null,B.A6],t.L)
 B.YK=s([B.zT,null,null,B.e7],t.L)
 B.VW=s([B.zU,null,null,B.A7],t.L)
 B.a_u=s([B.zV,null,null,B.nZ],t.L)
@@ -118693,7 +118693,7 @@ B.Xc=s([B.hw,B.hw,B.jU,null],t.L)
 B.Yi=s([B.hr,null,null,B.hy],t.L)
 B.Zt=s([B.hs,null,null,B.hA],t.L)
 B.Xd=s([B.dz,B.dz,B.e6,null],t.L)
-B.a2k=new A.d0(["*",B.WU,"+",B.ZN,"-",B.XQ,".",B.YK,"/",B.VW,"0",B.a_u,"1",B.a_7,"2",B.X4,"3",B.a_R,"4",B.a_6,"5",B.X0,"6",B.Wg,"7",B.Xo,"8",B.ZP,"9",B.ZT,"Alt",B.Xa,"AltGraph",B.a_v,"ArrowDown",B.Yd,"ArrowLeft",B.Ye,"ArrowRight",B.Yf,"ArrowUp",B.a_C,"Clear",B.a_4,"Control",B.Xb,"Delete",B.Zd,"End",B.Yg,"Enter",B.WY,"Home",B.Yh,"Insert",B.a_5,"Meta",B.Xc,"PageDown",B.Yi,"PageUp",B.Zt,"Shift",B.Xd],A.am("d0<q,X<k?>>"))
+B.a2k=new A.d0(["*",B.WU,"+",B.ZN,"-",B.XP,".",B.YK,"/",B.VW,"0",B.a_u,"1",B.a_7,"2",B.X4,"3",B.a_R,"4",B.a_6,"5",B.X0,"6",B.Wg,"7",B.Xo,"8",B.ZP,"9",B.ZT,"Alt",B.Xa,"AltGraph",B.a_v,"ArrowDown",B.Yd,"ArrowLeft",B.Ye,"ArrowRight",B.Yf,"ArrowUp",B.a_C,"Clear",B.a_4,"Control",B.Xb,"Delete",B.Zd,"End",B.Yg,"Enter",B.WY,"Home",B.Yh,"Insert",B.a_5,"Meta",B.Xc,"PageDown",B.Yi,"PageUp",B.Zt,"Shift",B.Xd],A.am("d0<q,X<k?>>"))
 B.a4q={pierce:0,spare:1,loot:2,pursue:3,bind:4}
 B.Ay=new A.ab(B.a4q,["item_pierce_use","item_spare_shield_use","item_loot_shield_use","item_pursue_use","item_bind_use"],t.u)
 B.a3X={default:0,lacquer:1,silk:2,jade:3,gold_dragon:4,najeon:5,celadon:6,royal_silk:7}
@@ -118704,7 +118704,7 @@ B.My=new A.h(1,0.34901960784313724,0.7019607843137254,1,B.d)
 B.Np=new A.h(1,1,0.8,0.2,B.d)
 B.a2m=new A.d0([1,B.Pn,2,B.My,3,B.Np],t.pl)
 B.a3T={"board:default":0,"board:lacquer":1,"board:jade":2,"board:silk":3,"board:celadon":4,"board:najeon":5,"board:royal_silk":6,"board:gold_dragon":7,"pieces:default":8,"pieces:jade":9,"pieces:lacquer":10,"pieces:bronze":11,"pieces:porcelain":12,"pieces:najeon":13,"pieces:jade_seal":14,"pieces:medallion":15,"pieces:gold_dragon":16}
-B.AA=new A.ab(B.a3T,["\ud55c\uc9c0\uc5d0 \uba39\uc73c\ub85c \uadf8\uc740 \uc904, \uccad\ub3d9 \ubaa8\uc11c\ub9ac\uc758 \ub098\ubb34 \ud2c0. \ucc98\uc74c\ubd80\ud130 \uc4f0\ub294 \ud310\uc774\uc5d0\uc694.","\uac80\uc740 \uc63b\uce60 \ubc14\ud0d5\uc5d0 \uae08\uac00\ub8e8\uac00 \ubfcc\ub824\uc838 \uc788\uace0 \uc904\uc740 \uae08\ube5b\uc774\uc5d0\uc694. \ucc28\ubd84\ud558\uace0 \ubb35\uc9c1\ud55c \ud310.","\ub9d1\uc740 \uccad\uc625\uc744 \uae4e\uc740 \ub3cc\ud310\uc5d0 \uc9d9\uc740 \ub179\uc0c9 \uc904. \ubc1d\uace0 \uc2dc\uc6d0\ud55c \ub290\ub08c\uc774\uc5d0\uc694.","\uad6c\ub984 \ubb34\ub2ac\ub97c \uc9e0 \uc9c4\ud64d \ube44\ub2e8\uc5d0 \uae08\ube5b \uc904. \uc655\uc2e4\uc758 \ubd84\uc704\uae30\uac00 \ub098\uc694.","\ube59\ub82c\uc774 \uac04 \uace0\ub824\uccad\uc790 \ubc14\ud0d5. \ud14c\ub450\ub9ac\uc5d0 \ud559\uacfc \ubc84\ub4e4, \uc5f0\uaf43\uc744 \uc0c1\uac10\uc73c\ub85c \uc0c8\uacbc\uc5b4\uc694.","\uac80\uc740 \uc63b\uce60\uc5d0 \uc790\uac1c\ub97c \ubc15\uc740 \ud310. \ud14c\ub450\ub9ac\uc5d0 \uc790\uac1c \ud559\uacfc \uc18c\ub098\ubb34, \ub9e4\ud654\uac00 \ube5b\ub098\uc694.","\uc790\ub2e8 \ub098\ubb34 \ud2c0\uc5d0 \uc9c4\ud64d \ube44\ub2e8\uc744 \uba54\uc6b0\uace0 \ubd09\ud669\uacfc \ubaa8\ub780\uc744 \uae08\uc2e4\ub85c \uc218\ub193\uc558\uc5b4\uc694.","VIP \ub9cc \uc4f0\ub294 \ud310. \ub450\ub4dc\ub9b0 \uae08\ubc15 \ubc14\ud0d5\uc5d0 \ubd89\uc740 \uc63b\uce60 \ud14c\ub450\ub9ac, \uae08\ub8e1 \ub124 \ub9c8\ub9ac\uc640 \ube44\ucde8 \uad6c\uc2ac. \uac00\uc7a5 \ud654\ub824\ud55c \ud310.","\ub098\ubb34 \ud314\uac01 \ub9d0\ud310\uc5d0 \uae00\uc790\ub97c \uc0c8\uacbc\uc5b4\uc694. \ucc98\uc74c\ubd80\ud130 \uc4f0\ub294 \ub9d0\uc774\uc5d0\uc694.","\uccad\ub3d9 \ud14c\ub97c \ub450\ub978 \ubc31\uc625 \ub9d0. \ucd08\ub294 \uc9d9\uc740 \ub179\uc0c9, \ud55c\uc740 \uc9c4\ud64d \uae00\uc790\uc608\uc694.","\uac80\uc740 \uc63b\uce60 \ub9d0\uc5d0 \uae08 \ud14c\ub450\ub9ac. \ucd08\ub294 \ube44\ucde8\uc0c9, \ud55c\uc740 \uc8fc\ud64d \uae00\uc790\uc608\uc694.","\uc624\ub798\ub41c \uccad\ub3d9 \ub3d9\uc804 \ubaa8\uc591. \ucd08\ub294 \uccad\ub85d \ub179\uc774 \uc2a8 \uccad\ub3d9\uc5d0 \uc740 \uae00\uc790, \ud55c\uc740 \ubd89\uc740 \uccad\ub3d9\uc5d0 \uae08 \uae00\uc790.","\ud770 \ubc31\uc790\uc5d0 \uc720\uc57d\uc73c\ub85c \uc4f4 \uae00\uc790. \ucd08\ub294 \ub179\uc0c9, \ud55c\uc740 \ubd89\uc740 \uc9c4\uc0ac \uad6c\ub984 \ud14c\ub97c \ub458\ub800\uc5b4\uc694.","\uac80\uc740 \uc63b\uce60 \ud314\uac01\uc5d0 \uae08\ud14c, \ubb34\uc9c0\uac2f\ube5b \uc790\uac1c\ub85c \uae00\uc790\uc640 \uad6c\ub984\uc744 \ubc15\uc558\uc5b4\uc694.","\ud574\ud0dc \uc190\uc7a1\uc774\uac00 \ub2ec\ub9b0 \uc625 \ub3c4\uc7a5. \ucd08\ub294 \ub179\uc625, \ud55c\uc740 \ubd89\uc740 \uc625\uc774\uc5d0\uc694.","\uadf8 \ubcd1\uacfc\uc758 \uc7a5\uc218 \ucd08\uc0c1\uc744 \uc0c8\uae34 \uba54\ub2ec. \ucd08\ub294 \ub179\uc0c9 \ubc95\ub791, \ud55c\uc740 \uc9c4\ud64d\uacfc \uae08.","VIP \ub9cc \uc4f0\ub294 \ub9d0. \uc6a9\uc744 \ub450\ub978 \uae08 \ud314\uac01 \ub9d0. \uac80\uc740 \ubc95\ub791 \uc18d\uc5d0 \ucd08\ub85d\xb7\ubd89\uc740 \uae00\uc790\uac00 \ube5b\ub098\uc694."],t.u)
+B.AA=new A.ab(B.a3T,["\ud55c\uc9c0\uc5d0 \uba39\uc73c\ub85c \uadf8\uc740 \uc904, \uccad\ub3d9 \ubaa8\uc11c\ub9ac\uc758 \ub098\ubb34 \ud2c0. \ucc98\uc74c\ubd80\ud130 \uc4f0\ub294 \ud310\uc785\ub2c8\ub2e4.","\uac80\uc740 \uc63b\uce60 \ubc14\ud0d5\uc5d0 \uae08\uac00\ub8e8\uac00 \ubfcc\ub824\uc838 \uc788\uace0 \uc904\uc740 \uae08\ube5b\uc785\ub2c8\ub2e4. \ucc28\ubd84\ud558\uace0 \ubb35\uc9c1\ud55c \ud310.","\ub9d1\uc740 \uccad\uc625\uc744 \uae4e\uc740 \ub3cc\ud310\uc5d0 \uc9d9\uc740 \ub179\uc0c9 \uc904. \ubc1d\uace0 \uc2dc\uc6d0\ud55c \ub290\ub08c\uc785\ub2c8\ub2e4.","\uad6c\ub984 \ubb34\ub2ac\ub97c \uc9e0 \uc9c4\ud64d \ube44\ub2e8\uc5d0 \uae08\ube5b \uc904. \uc655\uc2e4\uc758 \uae30\ud488\uc774 \ub0a9\ub2c8\ub2e4.","\ube59\ub82c\uc774 \uac04 \uace0\ub824\uccad\uc790 \ubc14\ud0d5. \ud14c\ub450\ub9ac\uc5d0 \ud559\uacfc \ubc84\ub4e4, \uc5f0\uaf43\uc744 \uc0c1\uac10\uc73c\ub85c \uc0c8\uacbc\uc2b5\ub2c8\ub2e4.","\uac80\uc740 \uc63b\uce60\uc5d0 \uc790\uac1c\ub97c \ubc15\uc740 \ud310. \ud14c\ub450\ub9ac\uc5d0 \uc790\uac1c \ud559\uacfc \uc18c\ub098\ubb34, \ub9e4\ud654\uac00 \ube5b\ub0a9\ub2c8\ub2e4.","\uc790\ub2e8 \ub098\ubb34 \ud2c0\uc5d0 \uc9c4\ud64d \ube44\ub2e8\uc744 \uba54\uc6b0\uace0 \ubd09\ud669\uacfc \ubaa8\ub780\uc744 \uae08\uc2e4\ub85c \uc218\ub193\uc558\uc2b5\ub2c8\ub2e4.","VIP \ub9cc \uc4f0\ub294 \ud310. \ub450\ub4dc\ub9b0 \uae08\ubc15 \ubc14\ud0d5\uc5d0 \ubd89\uc740 \uc63b\uce60 \ud14c\ub450\ub9ac, \uae08\ub8e1 \ub124 \ub9c8\ub9ac\uc640 \ube44\ucde8 \uad6c\uc2ac. \uac00\uc7a5 \ud654\ub824\ud55c \ud310.","\ub098\ubb34 \ud314\uac01 \ub9d0\ud310\uc5d0 \uae00\uc790\ub97c \uc0c8\uacbc\uc2b5\ub2c8\ub2e4. \ucc98\uc74c\ubd80\ud130 \uc4f0\ub294 \ub9d0\uc785\ub2c8\ub2e4.","\uccad\ub3d9 \ud14c\ub97c \ub450\ub978 \ubc31\uc625 \ub9d0. \ucd08\ub294 \uc9d9\uc740 \ub179\uc0c9, \ud55c\uc740 \uc9c4\ud64d \uae00\uc790\uc785\ub2c8\ub2e4.","\uac80\uc740 \uc63b\uce60 \ub9d0\uc5d0 \uae08 \ud14c\ub450\ub9ac. \ucd08\ub294 \ube44\ucde8\uc0c9, \ud55c\uc740 \uc8fc\ud64d \uae00\uc790\uc785\ub2c8\ub2e4.","\uc624\ub798\ub41c \uccad\ub3d9 \ub3d9\uc804 \ubaa8\uc591. \ucd08\ub294 \uccad\ub85d \ub179\uc774 \uc2a8 \uccad\ub3d9\uc5d0 \uc740 \uae00\uc790, \ud55c\uc740 \ubd89\uc740 \uccad\ub3d9\uc5d0 \uae08 \uae00\uc790.","\ud770 \ubc31\uc790\uc5d0 \uc720\uc57d\uc73c\ub85c \uc4f4 \uae00\uc790. \ucd08\ub294 \ub179\uc0c9, \ud55c\uc740 \ubd89\uc740 \uc9c4\uc0ac \uad6c\ub984 \ud14c\ub97c \ub458\ub800\uc2b5\ub2c8\ub2e4.","\uac80\uc740 \uc63b\uce60 \ud314\uac01\uc5d0 \uae08\ud14c, \ubb34\uc9c0\uac2f\ube5b \uc790\uac1c\ub85c \uae00\uc790\uc640 \uad6c\ub984\uc744 \ubc15\uc558\uc2b5\ub2c8\ub2e4.","\ud574\ud0dc \uc190\uc7a1\uc774\uac00 \ub2ec\ub9b0 \uc625 \ub3c4\uc7a5. \ucd08\ub294 \ub179\uc625, \ud55c\uc740 \ubd89\uc740 \uc625\uc785\ub2c8\ub2e4.","\uadf8 \ubcd1\uacfc\uc758 \uc7a5\uc218 \ucd08\uc0c1\uc744 \uc0c8\uae34 \uba54\ub2ec. \ucd08\ub294 \ub179\uc0c9 \ubc95\ub791, \ud55c\uc740 \uc9c4\ud64d\uacfc \uae08.","VIP \ub9cc \uc4f0\ub294 \ub9d0. \uc6a9\uc744 \ub450\ub978 \uae08 \ud314\uac01 \ub9d0. \uac80\uc740 \ubc95\ub791 \uc18d\uc5d0 \ucd08\ub85d\xb7\ubd89\uc740 \uae00\uc790\uac00 \ube5b\ub0a9\ub2c8\ub2e4."],t.u)
 B.a3G={soldier:0,guard:1,elephant:2,horse:3,cannon:4,chariot:5,king:6}
 B.a2N=new A.ab(B.a3G,[6,8,11,13,15,26,55],t.eL)
 B.a3t={title_rod:0,title_knot:1,btn_main:2,btn_sub:3,btn_corner:4,btn_price:5,tab_on:6,tab_off:7,wallet_bar:8,chip_hanji:9,list_row:10,list_thumb:11,frame_list:12,frame_product:13,list_fill:14,hanji_fill:15,piece_badge:16,divider:17,profile_ring:18,lv_plate:19,vip_dragon:20,vip_plate:21,result_scroll:22,result_scroll_gray:23,reward_card:24,level_badge:25,rank_scroll:26,rank_tassel:27,card_frame:28,rail_panel:29,levelup_laurel:30,ribbon_clear:31,ribbon_lvup:32,menu_achieve:33,menu_attend:34,menu_supply:35,btn_gold:36,tool_tile:37,wave_plate:38,wave_boss:39,switch_on:40,switch_off:41,supply_cart:42,ic_text:43,ic_sound:44,ic_lang:45,ic_account:46,ic_restore:47,ic_support:48,ic_info:49,ic_dev:50,ic_left:51,ic_right:52,ic_lock:53,ic_check:54,ic_ring:55,ic_zoom:56,ic_pause:57,ic_up:58}
@@ -119257,24 +119257,20 @@ B.a6O=new A.z4(1,"scroll")
 B.a6P=new A.z4(3,"scale")
 B.a6Q=new A.z4(4,"unknown")
 B.a6R=new A.Gy(null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.O0=new A.h(1,0.2,0.2,0.30196078431372547,B.d)
-B.Ho=new A.I(!0,B.O0,null,null,null,null,44,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aj3=new A.jO("\uc5ec\uae30\uc5d0 \uad11\uace0\uac00\n\ub098\uc640\uc694",null,B.Ho,B.o,null,null,null,null,null,null)
-B.a6S=new A.c5(0,170,0,null,null,null,B.aj3,null)
 B.IA=new A.ps("assets/bg/title_bg.jpg",0.6,6,!0,null)
-B.a6T=new A.c5(0,0,0,0,null,null,B.IA,null)
+B.a6S=new A.c5(0,0,0,0,null,null,B.IA,null)
 B.Iz=new A.ps("assets/bg/stages/stage05.jpg",0.15,0,!1,null)
-B.a6U=new A.c5(0,0,0,0,null,null,B.Iz,null)
+B.a6T=new A.c5(0,0,0,0,null,null,B.Iz,null)
 B.Ix=new A.ps("assets/bg/title_bg.jpg",0.6,0,!0,null)
-B.a6V=new A.c5(0,0,0,0,null,null,B.Ix,null)
+B.a6U=new A.c5(0,0,0,0,null,null,B.Ix,null)
 B.Vv=new A.Th(null)
-B.a6W=new A.c5(0,0,0,0,null,null,B.Vv,null)
+B.a6V=new A.c5(0,0,0,0,null,null,B.Vv,null)
 B.HG=new A.Yh(!0,null)
-B.a6X=new A.c5(14,84,null,null,null,null,B.HG,null)
+B.a6W=new A.c5(14,84,null,null,null,null,B.HG,null)
 B.MT=new A.h(1,0.4,0.4,0.45098039215686275,B.d)
 B.Hn=new A.I(!0,B.MT,null,null,null,null,22,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aj5=new A.jO("\uad11\uace0 (\ubaa9\uc5c5)",null,B.Hn,null,null,null,null,null,null,null)
-B.a6Z=new A.c5(16,12,null,null,null,null,B.aj5,null)
+B.a6Y=new A.c5(16,12,null,null,null,null,B.aj5,null)
 B.Qw=new A.h(0.6,0.03137254901960784,0.01568627450980392,0.011764705882352941,B.d)
 B.r6=new A.h(0,0.03137254901960784,0.01568627450980392,0.011764705882352941,B.d)
 B.PS=new A.h(0.9019607843137255,0.03137254901960784,0.01568627450980392,0.011764705882352941,B.d)
@@ -119283,22 +119279,22 @@ B.a03=s([0,0.2,0.55,0.86],t.n)
 B.VL=new A.de(B.ap,B.az,B.S,B.a_2,B.a03,null)
 B.Jl=new A.an(null,null,null,null,null,B.VL,B.E)
 B.Ri=new A.h7(B.Jl,B.aa,null,null)
-B.a7_=new A.c5(0,0,0,0,null,null,B.Ri,null)
+B.a6Z=new A.c5(0,0,0,0,null,null,B.Ri,null)
 B.kg=new A.af(280,30)
 B.II=new A.cr(B.kg,B.kg,B.kg,B.kg)
 B.JB=new A.cG(0,B.a0,B.t1,B.i,24)
 B.XU=s([B.JB],t.V)
 B.Jf=new A.an(null,null,null,B.II,B.XU,null,B.E)
 B.Rk=new A.h7(B.Jf,B.aa,null,null)
-B.a70=new A.c5(80,1090,null,null,560,60,B.Rk,null)
+B.a7_=new A.c5(80,1090,null,null,560,60,B.Rk,null)
 B.NC=new A.h(0,0.07058823529411765,0.043137254901960784,0.027450980392156862,B.d)
 B.YN=s([B.NC,B.iM],t.O)
 B.VQ=new A.de(B.ap,B.az,B.S,B.YN,null,null)
 B.J7=new A.an(null,null,null,null,null,B.VQ,B.E)
 B.Rl=new A.h7(B.J7,B.aa,null,null)
-B.a71=new A.c5(0,310,0,null,null,72,B.Rl,null)
+B.a70=new A.c5(0,310,0,null,null,72,B.Rl,null)
 B.TL=new A.ep(!0,B.jD,null)
-B.a72=new A.c5(118,704,null,null,108,108,B.TL,null)
+B.a71=new A.c5(118,704,null,null,108,108,B.TL,null)
 B.Iy=new A.ps("assets/bg/title_bg.jpg",0.68,0,!0,null)
 B.EO=new A.c5(0,0,0,0,null,null,B.Iy,null)
 B.QH=new A.h(0.7529411764705882,0.0784313725490196,0.050980392156862744,0.03137254901960784,B.d)
@@ -119308,7 +119304,7 @@ B.VC=new A.de(B.ap,B.az,B.S,B.a_X,null,null)
 B.Ja=new A.an(null,null,null,null,null,B.VC,B.E)
 B.Rh=new A.h7(B.Ja,B.aa,null,null)
 B.TF=new A.ep(!0,B.Rh,null)
-B.a73=new A.c5(0,0,0,null,null,120,B.TF,null)
+B.a72=new A.c5(0,0,0,null,null,120,B.TF,null)
 B.Mo=new A.h(0.9411764705882353,0.0784313725490196,0.050980392156862744,0.03137254901960784,B.d)
 B.XV=s([B.rT,B.Mo],t.O)
 B.Z3=s([0,0.7],t.n)
@@ -119316,14 +119312,18 @@ B.VG=new A.de(B.ap,B.az,B.S,B.XV,B.Z3,null)
 B.Ji=new A.an(null,null,null,null,null,B.VG,B.E)
 B.Rg=new A.h7(B.Ji,B.aa,null,null)
 B.TH=new A.ep(!0,B.Rg,null)
-B.a75=new A.c5(0,null,0,0,null,170,B.TH,null)
+B.a74=new A.c5(0,null,0,0,null,170,B.TH,null)
 B.Pq=new A.h(1,0.03137254901960784,0.01568627450980392,0.011764705882352941,B.d)
 B.QN=new A.lZ(B.Pq,!0,null,null)
-B.a77=new A.c5(0,0,0,0,null,null,B.QN,null)
+B.a76=new A.c5(0,0,0,0,null,null,B.QN,null)
 B.Uu=new A.dp("card_frame",null,null,null)
 B.TK=new A.ep(!0,B.Uu,null)
-B.a78=new A.c5(0,0,0,0,null,null,B.TK,null)
-B.a79=new A.c5(0,0,0,0,null,null,B.ba,null)
+B.a77=new A.c5(0,0,0,0,null,null,B.TK,null)
+B.a78=new A.c5(0,0,0,0,null,null,B.ba,null)
+B.O0=new A.h(1,0.2,0.2,0.30196078431372547,B.d)
+B.Ho=new A.I(!0,B.O0,null,null,null,null,44,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.aj4=new A.jO("\uc5ec\uae30\uc5d0 \uad11\uace0\uac00\n\ub098\uc635\ub2c8\ub2e4",null,B.Ho,B.o,null,null,null,null,null,null)
+B.a79=new A.c5(0,170,0,null,null,null,B.aj4,null)
 B.oB=new A.v0(0,"platformDefault")
 B.EP=new A.v0(1,"inAppWebView")
 B.EQ=new A.v0(2,"inAppBrowserView")
@@ -119347,25 +119347,25 @@ B.a7p=new A.R(0,!0)
 B.F1=new A.R(1650,5)
 B.dh=new A.IS(2,"collapsed")
 B.a7B=new A.R(B.dh,B.dh)
-B.a7F=new A.R(3,"VIP")
+B.a7E=new A.R(3,"VIP")
 B.F2=new A.R(660,2)
-B.a7Q=new A.R("VIP \ud558\ub098\ub85c \uc5f4\ud55c \uac00\uc9c0","\uc606\uc73c\ub85c \ub118\uae30\uba74 \ud61c\ud0dd\uc774 \ucc28\ub840\ub85c \ub098\uc640\uc694")
 B.F3=new A.R(990,3)
-B.a7Y=new A.R("\ud3c9\uc815",B.rN)
-B.a7Z=new A.R("","\uc124\uc815")
-B.a8_=new A.R(B.O,0)
-B.a80=new A.R(2,"\uc7a5\uae30 \ub9d0")
-B.a83=new A.R("dev","\uac1c\ubc1c: \uce58\ud2b8 \ubc0f \uc124\uc815")
+B.a7W=new A.R("\ud3c9\uc815",B.rN)
+B.a7X=new A.R("","\uc124\uc815")
+B.a7Y=new A.R(B.O,0)
+B.a7Z=new A.R(2,"\uc7a5\uae30 \ub9d0")
+B.a8_=new A.R("VIP \ud558\ub098\ub85c \uc5f4\ud55c \uac00\uc9c0","\uc606\uc73c\ub85c \ub118\uae30\uba74 \ud61c\ud0dd\uc774 \ucc28\ub840\ub85c \ub098\uc635\ub2c8\ub2e4")
+B.a82=new A.R("dev","\uac1c\ubc1c: \uce58\ud2b8 \ubc0f \uc124\uc815")
 B.PX=new A.h(1,0.4196078431372549,0.3843137254901961,0.34509803921568627,B.d)
-B.a84=new A.R("\uc7a0\uae40",B.PX)
-B.a85=new A.R("ad",0)
-B.a86=new A.R(1,"\uc7a5\uae30\ud310")
+B.a83=new A.R("\uc7a0\uae40",B.PX)
+B.a84=new A.R("ad",0)
+B.a85=new A.R(1,"\uc7a5\uae30\ud310")
 B.l6=new A.IS(0,"left")
 B.l7=new A.IS(1,"right")
-B.a88=new A.R(B.l6,B.l7)
+B.a87=new A.R(B.l6,B.l7)
 B.kO=new A.dG(4,"scrollLeft")
 B.kP=new A.dG(8,"scrollRight")
-B.a8c=new A.R(B.kO,B.kP)
+B.a8b=new A.R(B.kO,B.kP)
 B.a8d=new A.R(B.kP,B.kO)
 B.a8e=new A.R(!1,!1)
 B.a8f=new A.R(!1,null)
@@ -119383,9 +119383,9 @@ B.a8x=new A.R(B.l7,B.l6)
 B.a8z=new A.R(0,"\uae08\uc6d0\ubcf4")
 B.a8C=new A.bV(2,0,1)
 B.a8D=new A.bV(3,0,1)
-B.a8K=new A.bV(6,2,0.9)
-B.a8N=new A.bV(10,4,0.9)
-B.a8Q=new A.bV(34,18,0.55)
+B.a8J=new A.bV(6,2,0.9)
+B.a8M=new A.bV(10,4,0.9)
+B.a8P=new A.bV(34,18,0.55)
 B.a8Y=new A.bV(16,8,0.5)
 B.a9i=new A.i(0,0,720,1280)
 B.a9j=new A.i(0,100,720,780)
@@ -119720,20 +119720,20 @@ B.adX=new A.lm("...",-1,"","","",-1,-1,"","...")
 B.aj2=new A.jO("\uc804\uba74 \uad11\uace0 (\ubaa9\uc5c5)",null,B.Hn,null,null,null,null,null,null,null)
 B.a7a=new A.c5(16,12,null,null,null,null,B.aj2,null)
 B.aj6=new A.jO("\ud310\uacfc \ud310 \uc0ac\uc774\uc5d0\n\ub098\uc624\ub294 \uad11\uace0",null,B.Ho,B.o,null,null,null,null,null,null)
-B.a76=new A.c5(0,230,0,null,null,null,B.aj6,null)
-B.a_D=s([B.a7a,B.a76],t.p)
+B.a75=new A.c5(0,230,0,null,null,null,B.aj6,null)
+B.a_D=s([B.a7a,B.a75],t.p)
 B.adY=new A.hi(B.p,B.u,B.m,B.a_D,null)
 B.XI=s([B.mq,B.iJ],t.O)
 B.VK=new A.de(B.ap,B.az,B.S,B.XI,null,null)
 B.Jb=new A.an(null,null,null,null,null,B.VK,B.E)
 B.Re=new A.h7(B.Jb,B.aa,null,null)
-B.a74=new A.c5(0,0,0,null,null,160,B.Re,null)
+B.a73=new A.c5(0,0,0,null,null,160,B.Re,null)
 B.Xm=s([B.iJ,B.mk],t.O)
 B.VE=new A.de(B.ap,B.az,B.S,B.Xm,null,null)
 B.J9=new A.an(null,null,null,null,null,B.VE,B.E)
 B.Rd=new A.h7(B.J9,B.aa,null,null)
-B.a6Y=new A.c5(0,640,0,0,null,null,B.Rd,null)
-B.Z9=s([B.a74,B.a6Y],t.p)
+B.a6X=new A.c5(0,640,0,0,null,null,B.Rd,null)
+B.Z9=s([B.a73,B.a6X],t.p)
 B.adZ=new A.hi(B.p,B.u,B.m,B.Z9,null)
 B.GZ=new A.zN("",null)
 B.aev=new A.vB(2,"moreButton")
