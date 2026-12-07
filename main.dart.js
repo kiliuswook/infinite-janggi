@@ -100518,8 +100518,10 @@ q.dD(r)}return}if(r==="gift"){if(B.b.n(q.fx,s))q.zw(s)
 else if(s.a>=0)q.dD("\ubc29\ud328 \uc5c6\ub294 \ub0b4 \ub9d0\uc744 \uace0\ub974\uc138\uc694 (\uc655 \ube7c\uace0)")
 return}if(r==="trap"){if(B.b.n(q.fx,s)){q.bF=s
 q.N5(q.bb(s))
-q.aD()}else if(s.a>=0)q.dD(q.z.aa(s)?"\ube48\uc790\ub9ac\uc5d0\ub9cc \ub193\uc744 \uc218 \uc788\uc5b4\uc694":"\uc655 \uc601\uc5ed\uc5d0\ub294 \ub193\uc744 \uc218 \uc5c6\uc5b4\uc694")
-return}if(r==="setup"){r=q.Cj()
+q.aD()}else if(s.a>=0){if(!q.z.aa(s)){r=q.y
+r===$&&A.b()
+r=!(r.b?!0:r.f>=r.e)}else r=!0
+q.dD(r?"\ube48\uc790\ub9ac\uc5d0\ub9cc \ub193\uc744 \uc218 \uc788\uc5b4\uc694":"\uc655 \uc6e8\uc774\ube0c\uc5d0\ub294 \uc655 \uc601\uc5ed\uc5d0 \ub193\uc744 \uc218 \uc5c6\uc5b4\uc694")}return}if(r==="setup"){r=q.Cj()
 if((r==null?null:r.a)==="place")return
 if(q.hO>=0){if(B.b.n(q.gSb(),s))q.ayb(s)
 else q.hO=-1
@@ -101799,9 +101801,11 @@ o.f=m+1
 p.uv(!0)
 case 1:return A.u(q,r)}})
 return A.v($async$v5,r)},
-aFA(){var s,r,q=A.a([],t.T)
-for(s=0;s<9;++s)for(r=0;r<7;++r)if(!this.z.aa(new A.F(r,s))&&A.lf(new A.F(r,s))<0&&!B.b.n(this.ad,new A.F(r,s)))q.push(new A.F(r,s))
-return q},
+aFA(){var s,r,q,p=A.a([],t.T)
+for(s=0;s<9;++s)for(r=0;r<7;++r){if(!this.z.aa(new A.F(r,s))){q=this.y
+q===$&&A.b()
+q=(!(q.b?!0:q.f>=q.e)||A.lf(new A.F(r,s))<0)&&!B.b.n(this.ad,new A.F(r,s))}else q=!1
+if(q)p.push(new A.F(r,s))}return p},
 az2(){var s,r=this
 if(r.dx!=="trap")return
 s=r.bF
