@@ -34,9 +34,49 @@
   <!-- 처음 화면의 스플래시 영상이 누름을 가로채지 않게 (누르면 건너뛰기는 게임이 받는다) -->
   <style>video { pointer-events: none; }
     /* 로딩 동안 화면 전체를 원더휠 로고 영상과 같은 흰색으로 (위아래 단 없이, 2026-12-09) */
-    html, body { margin: 0; height: 100%; background: #ffffff; }</style>
+    html, body { margin: 0; height: 100%; background: #ffffff; }
+    /* 불러오기 화면 (원더 2026-12-09 B-6e 수묵 산수): 바탕은 화면 끝까지, 글·말은 게임 화면(720x1280) 칸 안 */
+    @font-face { font-family: "JanggiLoad"; src: url("assets/assets/fonts/NotoSerifKR-Bold-subset.ttf"); font-display: swap; }
+    #ij-load { position: fixed; inset: 0; z-index: 10; overflow: hidden; background: #ece1cb url("loading/ink.webp") center / cover no-repeat; transition: opacity .35s ease; }
+    #ij-load.out { opacity: 0; pointer-events: none; }
+    #ij-load .g { position: absolute; left: 50%; top: 50%; width: 720px; height: 1280px; transform-origin: 0 0; }
+    #ij-load .g > * { position: absolute; }
+    #ij-load .logo { left: 110px; top: 300px; width: 500px; opacity: 0; transition: opacity .5s ease; }
+    #ij-load .seal { left: 560px; top: 478px; width: 58px; opacity: 0; transform: scale(1.7) rotate(-4deg); transition: opacity .18s ease-out, transform .18s cubic-bezier(.2,.8,.3,1); }
+    #ij-load.on .logo { opacity: 1; }
+    #ij-load.on .seal { opacity: 1; transform: scale(1) rotate(-4deg); transition-delay: .55s; }
+    #ij-load .glow { left: 20px; top: 960px; width: 680px; height: 220px; background: radial-gradient(ellipse at center, rgba(240,228,205,.92) 0%, rgba(240,228,205,.75) 45%, rgba(240,228,205,0) 72%); }
+    #ij-load .pcs { left: 60px; top: 1010px; width: 600px; display: flex; justify-content: space-between; }
+    #ij-load .pcs img { width: 74px; height: 74px; filter: grayscale(1) brightness(.55); transition: filter .25s, transform .25s; }
+    #ij-load .pcs img.lit { filter: drop-shadow(0 0 10px #ffc83a); }
+    #ij-load .pcs img.now { transform: scale(1.15); }
+    #ij-load .msg { left: 0; top: 1110px; width: 720px; text-align: center; font: 700 30px "JanggiLoad", serif; color: #3a2a1c; white-space: nowrap; }
+  </style>
 </head>
 <body>
+  <div id="ij-load"><div class="g">
+    <img class="logo" src="loading/logo_ink.webp" alt="">
+    <img class="seal" src="loading/logo_seal.png" alt="">
+    <div class="glow"></div>
+    <div class="pcs"><img src="loading/p_soldier.webp" alt=""><img src="loading/p_elephant.webp" alt=""><img src="loading/p_horse.webp" alt=""><img src="loading/p_cannon.webp" alt=""><img src="loading/p_chariot.webp" alt=""><img src="loading/p_guard.webp" alt=""><img src="loading/p_king.webp" alt=""></div>
+    <div class="msg">전장에 진입 중입니다</div>
+  </div></div>
+  <script>
+    // 불러오기 화면: 장기말이 0.4초마다 하나씩 금빛으로 켜지고(마지막 楚 는 게임이 뜰 때), 게임 첫 화면이 그려지면 남은 말을 켜고 사라진다
+    (function () {
+      var el = document.getElementById('ij-load'), g = el.querySelector('.g'), pcs = el.querySelectorAll('.pcs img'), n = 0, done = false;
+      function fit() { var s = Math.min(innerWidth / 720, innerHeight / 1280); g.style.transform = 'scale(' + s + ') translate(-360px,-640px)'; }
+      fit(); addEventListener('resize', fit);
+      requestAnimationFrame(function () { el.classList.add('on'); });
+      function light() { if (n >= pcs.length) return; if (n > 0) pcs[n - 1].classList.remove('now'); pcs[n].classList.add('lit', 'now'); n++; }
+      var timer = setInterval(function () { if (n < pcs.length - 1) light(); }, 400);
+      setTimeout(light, 250);
+      addEventListener('flutter-first-frame', function () {
+        if (done) return; done = true; clearInterval(timer);
+        var rest = setInterval(function () { if (n < pcs.length) light(); else { clearInterval(rest); setTimeout(function () { el.classList.add('out'); setTimeout(function () { el.remove(); }, 400); }, 220); } }, 70);
+      });
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
