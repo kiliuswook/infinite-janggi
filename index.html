@@ -32,7 +32,9 @@
   <title>무한 장기</title>
   <link rel="manifest" href="manifest.json">
   <!-- 처음 화면의 스플래시 영상이 누름을 가로채지 않게 (누르면 건너뛰기는 게임이 받는다) -->
-  <style>video { pointer-events: none; }</style>
+  <style>video { pointer-events: none; }
+    /* 로딩 동안 화면 전체를 원더휠 로고 영상과 같은 흰색으로 (위아래 단 없이, 2026-12-09) */
+    html, body { margin: 0; height: 100%; background: #ffffff; }</style>
 </head>
 <body>
   <!--
