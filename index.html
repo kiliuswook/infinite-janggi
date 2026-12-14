@@ -70,6 +70,10 @@
       function fit() { // 게임 화면 폭에 맞춘 크기와 화면 높이를 덮는 크기 중 큰 쪽 (원더 2026-12-09 '위아래 단')
         var gw = Math.min(innerWidth, innerHeight * 720 / 1280), s = Math.max(gw / VW, innerHeight / VH);
         [v, im].forEach(function (e) { e.style.width = VW * s + 'px'; e.style.height = VH * s + 'px'; });
+        // 넓은 화면(PC)에서는 영상 양옆이 비어 보인다: 먹물이 영상 끝에서 칼같이 잘려 세로 검은 선처럼 보였다(원더 2026-12-14).
+        // 영상 좌우 끝 7% 를 바탕색 쪽으로 흐리게 이어 준다. 폰처럼 영상이 화면 폭을 다 덮으면 그대로.
+        var m = VW * s < innerWidth - 1 ? 'linear-gradient(to right, transparent, #000 7%, #000 93%, transparent)' : 'none';
+        [v, im].forEach(function (e) { e.style.webkitMaskImage = m; e.style.maskImage = m; });
       }
       fit(); addEventListener('resize', fit);
       function failed() { if (!fail) { fail = performance.now(); im.style.display = 'block'; } } // 저전력 모드처럼 저절로 재생이 막히면 멈춘 로고
