@@ -116154,21 +116154,25 @@ if(!l){n=q.hP$
 m.push(A.a8(0,A.cd(p,p,p,new A.tW(o,n,!0,new A.jT(A.a([$.q6(),n],t.bA))),B.N),p,0,0,0))}r=A.a_(B.l,m,B.o,B.n)
 return new A.cH($.q6(),new A.aWv(q,o),r,p,t.GV)}}
 A.aWw.prototype={
-$0(){var s,r,q,p,o,n=this.a.a,m=n.e,l=n.d
-if(l>=0)return A.b4C(n.c,l,m)
-l=$.iU()
-if(l==="r"||l==="m"||l==="n"){l=m.a
-s=m.b
-r=0+l
-q=0+s
-p=l*0.1
-o=s*0.1
-return new A.b6(new A.fm("assets/cards/tier_bg_rvc.webp",new A.d(0,0,r,q),B.ad,B.e),new A.fm(n.c,new A.d(p,o,p+l*0.8,o+s*0.9),B.ad,B.a4),new A.fm("assets/cards/tier_frame_rv5.webp",new A.d(0,0,r,q),B.K,B.e))}l=m.a
-s=0+l
-r=0+m.b
-q=l*0.09
-p=l*0.145
-return new A.b6(new A.fm("assets/cards/tier_bg_v3.webp",new A.d(0,0,s,r),B.ad,B.e),new A.fm(n.c,new A.d(q,p,q+l*0.82,p+l*1.23),B.q,B.e),new A.fm("assets/cards/tier_frame_v3.webp",new A.d(0,0,s,r),B.K,B.e))},
+$0(){var s,r,q,p,o,n,m,l=this.a.a,k=l.e,j=l.d
+if(j>=0)return A.b4C(l.c,j,k)
+j=$.iU()
+if(j==="r"||j==="m"||j==="n"){j=j==="n"
+s=j?"nvc":"rvc"
+r=k.a
+q=k.b
+p=0+r
+o=0+q
+l=l.c
+n=r*0.1
+m=q*0.1
+j=j?"nv5":"rv5"
+return new A.b6(new A.fm("assets/cards/tier_bg_"+s+".webp",new A.d(0,0,p,o),B.ad,B.e),new A.fm(l,new A.d(n,m,n+r*0.8,m+q*0.9),B.ad,B.a4),new A.fm("assets/cards/tier_frame_"+j+".webp",new A.d(0,0,p,o),B.K,B.e))}j=k.a
+s=0+j
+r=0+k.b
+q=j*0.09
+p=j*0.145
+return new A.b6(new A.fm("assets/cards/tier_bg_v3.webp",new A.d(0,0,s,r),B.ad,B.e),new A.fm(l.c,new A.d(q,p,q+j*0.82,p+j*1.23),B.q,B.e),new A.fm("assets/cards/tier_frame_v3.webp",new A.d(0,0,s,r),B.K,B.e))},
 $S:839}
 A.aWu.prototype={
 $0(){return this.a.d=this.b},
@@ -116230,17 +116234,17 @@ p=c&&$.xF()
 q.push(e.un("VIP \ubb34\uc9c0\uac1c",p,new A.aCi(),160))
 q=A.B(d,A.aC(q,B.m,B.co,B.y,d),d,d,20,d,96,680)
 p=A.a([],a1)
-for(o=["","r","m","n"],s=0;s<4;++s){r=o[s]
+for(o=["n","r","m",""],s=0;s<4;++s){r=o[s]
 n=B.Cs.h(0,r)
 n.toString
 m=$.iU()
-l=r==="m"?150:110
+l=r==="m"||r==="r"?150:110
 p.push(e.un(n,r===m,new A.aCj(r),l))}p=A.B(d,A.aC(p,B.m,B.co,B.y,d),d,d,20,d,172,680)
 o=c?"VIP ":""
 n=A.af_(e.d,e.e)
 m=e.f
 l=$.iU()
-l=l!=="r"?"("+A.k(B.Cs.h(0,l))+" \uc2dc\uc548)":""
+l=l!=="n"?"("+A.k(B.Cs.h(0,l))+" \uc2dc\uc548)":""
 l=A.B(d,A.aO(A.D(o+n+"  "+m+"\uc131  "+l,d,d,B.ayd,d,B.k),d,d),56,d,20,d,240,680)
 m=A.B(d,B.a1T,28,d,204,d,826,312)
 n=e.aBv(e.f)
@@ -126288,7 +126292,7 @@ B.a3z=new A.bW("assets/ui/kit/ic_pause.webp",128,128,0,0)
 B.a3C=new A.bW("assets/ui/kit/ic_up.webp",128,128,0,0)
 B.fi=new A.a0(B.ag8,[B.a31,B.a2W,B.a3H,B.a3v,B.a3P,B.a3_,B.a3K,B.a3A,B.a2Z,B.a3Q,B.a37,B.a3o,B.a3J,B.a3r,B.a30,B.a3i,B.a3R,B.a3b,B.a3B,B.a3d,B.a3f,B.a3O,B.a3h,B.a3k,B.a3F,B.a3a,B.a3c,B.a3I,B.a3D,B.a3p,B.a3m,B.a3w,B.a2X,B.a38,B.a3M,B.a3e,B.a3u,B.a3L,B.a3g,B.a39,B.a2Y,B.a3l,B.a34,B.a35,B.a33,B.a3x,B.a32,B.a3y,B.a3q,B.a3N,B.a3E,B.a36,B.a3G,B.a3s,B.a3j,B.a3n,B.a3t,B.a3z,B.a3C],A.ay("a0<j,bW>"))
 B.agU={"":0,a:1,b:2,c:3,r:4,m:5,n:6}
-B.Cs=new A.a0(B.agU,["\uc608\uc804","A\uc548","B\uc548","C\uc548","\uc9c0\uae08","\uc7ac\ub8cc \uc0c9","\uc790\uac1c"],t.l)
+B.Cs=new A.a0(B.agU,["\uc608\uc804","A\uc548","B\uc548","C\uc548","\ub9ac\ub274\uc5bc","\uc7ac\ub8cc \uc0c9","\uc9c0\uae08"],t.l)
 B.agr={revive_plus:0,ambush:1,all_out:2}
 B.afj=new A.a0(B.agr,[4,4,5],t.e)
 B.agQ={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
@@ -128921,9 +128925,9 @@ A:{if("a"===p){q="a"
 break A}if("b"===p){q="b"
 break A}if("c"===p){q="c"
 break A}if("m"===p){q="m"
-break A}if("n"===p){q="n"
+break A}if("r"===p){q="r"
 break A}if("old"===p){q=""
-break A}q="r"
+break A}q="n"
 break A}return q})
 r($,"baF","xF",()=>A.ml().gmv().h(0,"viplight")!=="gold")
 s($,"byu","o3",()=>A.kv(0))
