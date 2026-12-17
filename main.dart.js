@@ -110694,7 +110694,7 @@ r=m.d
 if(r!=null){q=m.hP$
 q=A.a([A.cd(l,l,l,new A.tX(r,q,!1,new A.jU(A.a([$.q6(),q],t.bA))),B.N)],t.p)
 if(!B.b.n(B.aH,m.a.c))q.push(A.ag(A.b4L(m.gll(),g,B.auX).c.a,B.e,l,B.K,l,l))
-if(B.b.n(B.aH,m.a.c)&&$.D8()==="b")q.push(A.bex(m.gll(),j,!0))
+if(B.b.n(B.aH,m.a.c)&&$.D8().length!==0)q.push(A.bex(m.gll(),j,!0))
 r=A.a_(B.l,q,B.n,B.a3)}else if(B.b.n(B.aH,m.a.c))r=$.D8().length===0?A.ag(m.gll(),B.a4,l,B.a9,l,l):A.bex(m.gll(),j,!1)
 else r=A.D2(m.gll(),g)
 q=t.p
@@ -116325,7 +116325,7 @@ a0=i===g.f?B.y:B.bs
 c.push(A.b7(f,A.bv(A.a([b,B.fU,A.D(""+i+"\uc131",f,f,new A.G(!0,a0,f,f,f,f,28,f,f,f,f,f,1.2,f,f,f,f,f,f,f,f,f,f,f,f,f),f,B.k)],a),B.m,B.p,B.w),B.H,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,new A.aCn(g,i),f,f,f,f))}l.push(A.B(f,A.ay(c,B.m,B.bW,B.w,f),246,f,20,f,920,680))
 if(g.r===2){c=A.a([],a)
 for(b=["","a","b"],s=0;s<3;++s){r=b[s]
-a=B.ae5.h(0,r)
+a=B.ae6.h(0,r)
 a.toString
 c.push(g.ni(a,r===$.D8(),new A.aCo(r),216))}c=A.ay(c,B.m,B.bW,B.w,f)}else if($.hU()==="n"){c=A.a([],a)
 for(b=["","a","b","c","d","e","f"],s=0;s<7;++s){r=b[s]
@@ -125623,7 +125623,7 @@ B.BX=new A.a0(B.ags,[B.cK,B.bh,B.iv,B.kW,B.kX,B.fv,B.px],t.w)
 B.agH={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Esc:49,Escape:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.ae4=new A.a0(B.agH,[458907,458873,458978,458982,458833,458832,458831,458834,458881,458879,458880,458805,458801,458794,458799,458800,786544,786543,786980,786986,786981,786979,786983,786977,786982,458809,458806,458853,458976,458980,458890,458876,458875,458828,458791,458782,458783,458784,458785,458786,458787,458788,458789,458790,65717,786616,458829,458792,458798,458793,458793,458810,458819,458820,458821,458856,458857,458858,458859,458860,458861,458862,458811,458863,458864,458865,458866,458867,458812,458813,458814,458815,458816,458817,458818,458878,18,19,392961,392970,392971,392972,392973,392974,392975,392976,392962,392963,392964,392965,392966,392967,392968,392969,392977,392978,392979,392980,392981,392982,392983,392984,392985,392986,392987,392988,392989,392990,392991,458869,458826,16,458825,458852,458887,458889,458888,458756,458757,458758,458759,458760,458761,458762,458763,458764,458765,458766,458767,458768,458769,458770,458771,458772,458773,458774,458775,458776,458777,458778,458779,458780,458781,787101,458896,458897,458898,458899,458900,786836,786834,786891,786847,786826,786865,787083,787081,787084,786611,786609,786608,786637,786610,786612,786819,786615,786613,786614,458979,458983,24,458797,458891,458835,458850,458841,458842,458843,458844,458845,458846,458847,458848,458849,458839,458939,458968,458969,458885,458851,458836,458840,458855,458963,458962,458961,458960,458964,458837,458934,458935,458838,458868,458830,458827,458877,458824,458807,458854,458822,23,458915,458804,21,458823,458871,786850,458803,458977,458981,787103,458808,65666,458796,17,20,458795,22,458874,65667,786994],t.e)
 B.p5={"":0,a:1,b:2}
-B.ae5=new A.a0(B.p5,["\uacc4\ub7b5 \uc9c0\uae08","\uacc4\ub7b5 A \uc790\uac1c \ud14c","\uacc4\ub7b5 B \uc790\uac1c \ucc3d"],t.l)
+B.ae6=new A.a0(B.p5,["\uacc4\ub7b5 \uc608\uc804","\uacc4\ub7b5 A \uc9c0\uae08","\uacc4\ub7b5 B \uc790\uac1c \ucc3d"],t.l)
 B.ahi={"*":0,"#":1,"!":2}
 B.SP=new A.c(1,0.4549019607843137,0.8431372549019608,0.6078431372549019,B.c)
 B.Xz=new A.c(1,1,0.5411764705882353,0.45098039215686275,B.c)
@@ -126657,13 +126657,13 @@ B.id={"":0,a:1,b:2,c:3}
 B.aev=new A.a0(B.id,["\ubc84\ud2bc\uc74c\ub9cc(\uc9c0\uae08)","\ucd9c\uc11d\ud328 \ub2ec\uadf8\ub77d","\ub300\ub098\ubb34 \ud48d\uacbd","\ub0ae\uc740 \ubd81+\ub2ec\uadf8\ub77d"],t.l)
 B.ahe={"":0,a:1}
 B.aeC=new A.a0(B.ahe,["\uc5c6\uc74c","\uc794\uc794\ud788 \ud0c0\ub2e5"],t.l)
-B.ae6=new A.a0(B.p5,["\uc5c6\uc74c","\ubd88\uaf43\uc774 \ud384\ub7ed","\ubd80\ub4dc\ub7ec\uc6b4 \ubc14\ub78c"],t.l)
+B.ae5=new A.a0(B.p5,["\uc5c6\uc74c","\ubd88\uaf43\uc774 \ud384\ub7ed","\ubd80\ub4dc\ub7ec\uc6b4 \ubc14\ub78c"],t.l)
 B.aes=new A.a0(B.id,["\uc9c0\uae08(\uce74\ub4dc+\uc120\ubb3c)","\ub099\uad00 \ucff5","\ub098\ubb34\ud328\uc5d0 \ud0c1","\ub099\uad00+\ubd81+\uc794\ud5a5"],t.l)
 B.aew=new A.a0(B.id,["\uc9c0\uae08(\uce74\ub4dc+\uc120\ubb3c)","\uc5fd\uc804 \uc9e4\ub791 \u2192 \ub099\uad00","\uc7ac\uac00 \uac77\ud788\uace0 \ub099\uad00","\uc5fd\uc804 \uaff0\ubbf8 \u2192 \ud0c1"],t.l)
 B.ae7=new A.a0(B.p5,["\uc9c0\uae08(\uc548 \ub428 \uc18c\ub9ac)","\ud328\uac00 \ub35c\ucee5","\ub0ae\uac8c \ud22d"],t.l)
 B.aeu=new A.a0(B.id,["\uc5c6\uc74c(\uc9c0\uae08)","\uc0c1\uc790+\ubd81\uacfc \uc9d5","\uc0c1\uc790+\uae08\ube5b","\uc0c1\uc790+\ub098\ubc1c"],t.l)
 B.aet=new A.a0(B.id,["\uc5c6\uc74c(\uc9c0\uae08)","\ubd81 \uc5f0\ud0c0 \u2192 \uc9d5\xb7\ub098\ubc1c","\ubd81 \uc5f0\ud0c0 \u2192 \ud070 \uc9d5","\uae08\ube5b \uc885 \uce35\uce35\uc774"],t.l)
-B.afF=new A.a0(B.ah6,[B.aev,B.aeC,B.ae6,B.aes,B.aew,B.ae7,B.aeu,B.aet],A.aw("a0<j,aZ<j,j>>"))
+B.afF=new A.a0(B.ah6,[B.aev,B.aeC,B.ae5,B.aes,B.aew,B.ae7,B.aeu,B.aet],A.aw("a0<j,aZ<j,j>>"))
 B.ahh={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
 B.dl=new A.a0(B.ahh,["MM","DE","FR","TL","YE","CD"],t.l)
 B.ahw={king:0,guard:1,chariot:2,cannon:3,horse:4,elephant:5}
@@ -129046,9 +129046,9 @@ break A}if("0"===p){q=""
 break A}q="e"
 break A}return q})
 r($,"bq6","D8",()=>{var q,p=A.jQ().gjB().h(0,"itemtier")
-A:{if("a"===p){q="a"
+A:{if("0"===p){q=""
 break A}if("b"===p){q="b"
-break A}q=""
+break A}q="a"
 break A}return q})
 r($,"baN","tB",()=>A.jQ().gjB().h(0,"viplight")!=="gold")
 s($,"byH","o3",()=>A.kw(0))
