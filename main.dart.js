@@ -30506,7 +30506,7 @@ A.bNl()
 $.al.rx$.push(new A.bcy())
 return A.u(null,r)}})
 return A.v($async$Fq,r)},
-bJ5(){var s,r,q,p,o,n
+bJ5(){var s,r,q,p,o,n,m
 $.CK=!0
 $.er=A.a([],t.d)
 $.jM=$.iO=null
@@ -30525,17 +30525,16 @@ if(q){q=A.a([],o)
 for(p=1;p<10;++p)q.push(p)}else{q=A.a([],o)
 for(p=1;p<=s;++p)q.push(p)}$.ua=q
 q=$.zx()
-n=q!=="inf"
-$.lb=!n||q==="infskip"?A.a([],o):A.a([0],o)
-$.Le=n&&q!=="infskip"
-n=q==="gate"
-$.f2=n?5:0
+$.lb=q==="inf"||q==="infskip"?A.a([],o):A.a([0],o)
+n=$.Le=!0
+m=q==="gate"
+$.f2=m?5:0
 $.u8=0
 $.u5=A.a([0,0,0],o)
 o=q==="gift"
 if(o)A.bp7(63)
 if(q==="infskip")r=A.d4(["off","menu"],r)
-else if(n||o){r=A.d4(["menu","skipTip","skipAsked","mapGo","map2","campBuy","campPlace","campStart"],r)
+else if(!m?o:n){r=A.d4(["menu","skipTip","skipAsked","mapGo","map2","campBuy","campPlace","campStart"],r)
 r.A(0,B.Aq)}else{r=A.d4(["menu","skipTip","skipAsked","mapGo","map2","campBuy","campPlace","campStart"],r)
 r.A(0,B.Aq)
 r.uz(["infOpen","infGo","infMap","infinite","infiniteKing"])}$.a7=r},
